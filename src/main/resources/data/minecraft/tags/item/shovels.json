@@ -1,7 +1,7 @@
 {
 	"replace": false,
 	"values": [
-		"sgjourney:naquadah_shovel",
-		"sgjourney:trinium_shovel"
+		"doomgate:naquadah_shovel",
+		"doomgate:trinium_shovel"
 	]
 }

@@ -1,8 +1,0 @@
-{
-	"replace": false,
-	"values":
-	[
-		"sgjourney:raw_naquadria",
-		{"id": "#c:raw_materials/naquadria", "required": false}
-	]
-}

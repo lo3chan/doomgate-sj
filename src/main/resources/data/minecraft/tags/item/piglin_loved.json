@@ -2,10 +2,10 @@
 	"replace": false,
 	"values":
 	[
-		"sgjourney:golden_idol",
-		"sgjourney:system_lord_helmet",
-		"sgjourney:system_lord_chestplate",
-		"sgjourney:system_lord_leggings",
-		"sgjourney:system_lord_boots"
+		"doomgate:golden_idol",
+		"doomgate:system_lord_helmet",
+		"doomgate:system_lord_chestplate",
+		"doomgate:system_lord_leggings",
+		"doomgate:system_lord_boots"
 	]
 }

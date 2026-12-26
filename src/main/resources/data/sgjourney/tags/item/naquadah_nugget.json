@@ -1,8 +1,0 @@
-{
-	"replace": false,
-	"values":
-	[
-		"sgjourney:naquadah_nugget",
-		{"id": "#c:nuggets/naquadah", "required": false}
-	]
-}

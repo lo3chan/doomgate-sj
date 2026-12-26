@@ -1,0 +1,8 @@
+{
+	"replace": false,
+	"values":
+	[
+		"doomgate:raw_trinium",
+		{"id": "#c:raw_materials/trinium", "required": false}
+	]
+}

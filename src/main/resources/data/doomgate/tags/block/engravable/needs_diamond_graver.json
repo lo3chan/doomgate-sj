@@ -1,0 +1,21 @@
+{
+	"replace": false,
+	"values":
+	[
+		"doomgate:universe_stargate",
+		"doomgate:universe_ring",
+		"doomgate:universe_dhd",
+		
+		"doomgate:milky_way_stargate",
+		"doomgate:milky_way_ring",
+		"doomgate:milky_way_dhd",
+		
+		"doomgate:classic_stargate",
+		"doomgate:classic_ring",
+		"doomgate:classic_dhd",
+		
+		"doomgate:andromeda_stargate",
+		"doomgate:andromeda_ring",
+		"doomgate:andromeda_dhd"
+	]
+}

@@ -1,0 +1,9 @@
+{
+	"parent": "minecraft:block/slab_top",
+	"textures":
+	{
+		"bottom": "doomgate:block/cut_naquadah_block",
+		"side": "doomgate:block/cut_naquadah_block",
+		"top": "doomgate:block/cut_naquadah_block"
+	}
+}

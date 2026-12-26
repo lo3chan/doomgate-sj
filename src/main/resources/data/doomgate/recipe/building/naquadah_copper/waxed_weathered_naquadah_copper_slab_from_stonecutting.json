@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:stonecutting",
+	
+	"ingredient":
+	{
+		"item": "doomgate:waxed_weathered_naquadah_copper_block"
+	},
+	"result": { "id": "doomgate:waxed_weathered_naquadah_copper_slab", "count": 2 }
+}

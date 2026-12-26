@@ -1,0 +1,64 @@
+package io.github.lo3chan.doomgate.common.sgjourney;
+
+import com.mojang.serialization.Codec;
+import com.mojang.serialization.codecs.RecordCodecBuilder;
+import net.minecraft.core.Registry;
+import net.minecraft.core.RegistryAccess;
+import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.MutableComponent;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.MinecraftServer;
+import net.minecraft.world.level.Level;
+import io.github.lo3chan.doomgate.StargateJourney;
+import io.github.lo3chan.doomgate.client.resourcepack.symbols.ClientSymbols;
+import io.github.lo3chan.doomgate.common.data.Universe;
+import io.github.lo3chan.doomgate.common.misc.Conversion;
+import org.jetbrains.annotations.NotNull;
+
+import javax.annotation.Nullable;
+
+public record Symbols(ResourceKey<ClientSymbols> clientSymbols)
+{
+	public static final ResourceLocation UNIVERSAL_LOCATION = StargateJourney.sgjourneyLocation("universal");
+	
+	public static final ResourceLocation SYMBOLS_LOCATION = StargateJourney.sgjourneyLocation("symbols");
+	public static final ResourceKey<Registry<Symbols>> REGISTRY_KEY = ResourceKey.createRegistryKey(SYMBOLS_LOCATION);
+	public static final Codec<ResourceKey<Symbols>> RESOURCE_KEY_CODEC = ResourceKey.codec(REGISTRY_KEY);
+	
+	public static final Codec<Symbols> CODEC = RecordCodecBuilder.create(instance -> instance.group(
+			ClientSymbols.RESOURCE_KEY_CODEC.fieldOf("client_symbols").forGetter(symbols -> symbols.clientSymbols)
+	).apply(instance, Symbols::new));
+	
+	@Override
+	public @NotNull String toString()
+	{
+		return clientSymbols.location().toString();
+	}
+	
+	public static ResourceKey<Symbols> defaultSymbols()
+	{
+		return Conversion.locationToSymbols(UNIVERSAL_LOCATION);
+	}
+	
+	public static boolean isValid(MinecraftServer server, ResourceKey<Symbols> symbols)
+	{
+		if(symbols == null)
+			return false;
+		
+		RegistryAccess registries = server.registryAccess();
+		Registry<Symbols> symbolRegistry = registries.registryOrThrow(Symbols.REGISTRY_KEY);
+		
+		return symbolRegistry.containsKey(symbols);
+	}
+	
+	public static ResourceKey<Symbols> fromDimension(MinecraftServer server, ResourceKey<Level> dimension)
+	{
+		return Universe.get(server).getSymbols(dimension);
+	}
+	
+	public static MutableComponent makeComponent(@Nullable ResourceKey<Symbols> symbols)
+	{
+		return Component.literal(symbols != null ? symbols.location().toString() : "-");
+	}
+}

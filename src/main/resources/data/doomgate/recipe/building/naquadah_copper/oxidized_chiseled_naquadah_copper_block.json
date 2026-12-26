@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "building",
+	"pattern":
+	[
+		"S",
+		"S"
+	],
+	"key":
+	{
+		"S": { "item": "doomgate:oxidized_polished_naquadah_copper_slab" }
+	},
+	"result": { "id": "doomgate:oxidized_chiseled_naquadah_copper_block" }
+}

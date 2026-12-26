@@ -1,0 +1,10 @@
+{
+	"variants": 
+	{
+		"facing=north": { "model": "doomgate:block/andromeda_dhd"},
+		"facing=south": { "model": "doomgate:block/andromeda_dhd", "y": 180 },
+		"facing=west": { "model": "doomgate:block/andromeda_dhd", "y": 270 },
+		"facing=east": { "model": "doomgate:block/andromeda_dhd", "y": 90 }
+	}
+}
+

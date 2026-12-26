@@ -1,0 +1,8 @@
+{
+	"replace": false,
+	"values":
+	[
+		"doomgate:refined_naquadah",
+		{"id": "#c:refined_ores/naquadah", "required": false}
+	]
+}

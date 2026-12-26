@@ -1,0 +1,7 @@
+{
+	"parent": "minecraft:block/cube_all",
+	"textures":
+	{
+		"all": "doomgate:block/cut_naquadah_iron_block"
+	}
+}

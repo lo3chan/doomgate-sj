@@ -1,0 +1,9 @@
+{
+	"variants": 
+	{
+		"facing=north": { "model": "doomgate:block/pegasus_dhd"},
+		"facing=south": { "model": "doomgate:block/pegasus_dhd", "y": 180 },
+		"facing=west": { "model": "doomgate:block/pegasus_dhd", "y": 270 },
+		"facing=east": { "model": "doomgate:block/pegasus_dhd", "y": 90 }
+	}
+}

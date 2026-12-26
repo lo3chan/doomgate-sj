@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:stonecutting",
+	
+	"ingredient":
+	{
+		"item": "doomgate:trinium_block"
+	},
+	"result": { "id": "doomgate:trinium_slab", "count": 2 }
+}

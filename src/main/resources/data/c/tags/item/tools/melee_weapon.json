@@ -1,10 +1,10 @@
 {
 	"replace": false,
 	"values": [
-		"sgjourney:naquadah_sword",
-		"sgjourney:trinium_sword",
-		"sgjourney:naquadah_axe",
-		"sgjourney:trinium_axe",
-		"sgjourney:matok"
+		"doomgate:naquadah_sword",
+		"doomgate:trinium_sword",
+		"doomgate:naquadah_axe",
+		"doomgate:trinium_axe",
+		"doomgate:matok"
 	]
 }

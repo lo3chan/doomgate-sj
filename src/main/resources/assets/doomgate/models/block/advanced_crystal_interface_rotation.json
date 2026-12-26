@@ -1,0 +1,10 @@
+{
+	"parent": "doomgate:block/interface_template",
+	"textures":
+	{
+		"bottom": "doomgate:block/advanced_crystal_interface_back_rotation",
+		"side": "doomgate:block/advanced_crystal_interface_side_rotation",
+		"top": "doomgate:block/advanced_crystal_interface_top",
+		"front": "doomgate:block/advanced_crystal_interface_front"
+	}
+}

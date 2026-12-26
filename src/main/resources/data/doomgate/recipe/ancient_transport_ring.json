@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		"NMN",
+		"M M",
+		"NMN"
+	],
+	"key":
+	{
+		"N": { "tag": "doomgate:naquadah_iron_alloy" },
+		"M": { "item": "doomgate:matter_projector" }
+	},
+	"result": { "id": "doomgate:ancient_transport_ring" }
+}

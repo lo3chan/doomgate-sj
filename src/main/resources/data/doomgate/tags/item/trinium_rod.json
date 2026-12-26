@@ -1,0 +1,8 @@
+{
+	"replace": false,
+	"values":
+	[
+		"doomgate:trinium_rod",
+		{"id": "#c:rods/trinium", "required": false}
+	]
+}

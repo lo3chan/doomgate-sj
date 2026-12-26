@@ -1,0 +1,25 @@
+package io.github.lo3chan.doomgate.common.sgjourney.stargate.milky_way;
+
+import net.minecraft.server.MinecraftServer;
+import io.github.lo3chan.doomgate.common.config.CommonStargateConfig;
+import io.github.lo3chan.doomgate.common.sgjourney.StargateInfo;
+import io.github.lo3chan.doomgate.common.sgjourney.stargate.SGJourneyStargate;
+import io.github.lo3chan.doomgate.common.sgjourney.stargate.StargateType;
+
+public abstract class MilkyWayStargate extends SGJourneyStargate
+{
+	public static final StargateInfo.ChevronLockSpeed CHEVRON_LOCK_SPEED = CommonStargateConfig.milky_way_chevron_lock_speed.get();
+	
+	public MilkyWayStargate(StargateType<?> type, MinecraftServer server)
+	{
+		super(type, server);
+	}
+	
+	
+	
+	@Override
+	public StargateInfo.ChevronLockSpeed getChevronLockSpeed(boolean doKawoosh)
+	{
+		return doKawoosh ? CHEVRON_LOCK_SPEED : StargateInfo.ChevronLockSpeed.FAST;
+	}
+}

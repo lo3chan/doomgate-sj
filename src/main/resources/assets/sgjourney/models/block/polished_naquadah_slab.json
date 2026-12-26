@@ -1,9 +1,0 @@
-{
-	"parent": "minecraft:block/slab",
-	"textures":
-	{
-		"bottom": "sgjourney:block/polished_naquadah_block",
-		"side": "sgjourney:block/polished_naquadah_slab_side",
-		"top": "sgjourney:block/polished_naquadah_block"
-	}
-}

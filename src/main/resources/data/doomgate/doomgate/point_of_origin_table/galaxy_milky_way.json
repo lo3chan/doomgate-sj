@@ -1,0 +1,25 @@
+{
+	"points_of_origin":
+	[
+		{ "point_of_origin": "doomgate:abel", "weight": 1 },
+		{ "point_of_origin": "doomgate:aida", "weight": 1 },
+		{ "point_of_origin": "doomgate:ankh", "weight": 1 },
+		{ "point_of_origin": "doomgate:dain", "weight": 1 },
+		{ "point_of_origin": "doomgate:aurum", "weight": 1 },
+		{ "point_of_origin": "doomgate:coatepec", "weight": 1 },
+		{ "point_of_origin": "doomgate:destiny", "weight": 1 },
+		{ "point_of_origin": "doomgate:hammer", "weight": 1 },
+		{ "point_of_origin": "doomgate:mathematical_compass", "weight": 1 },
+		{ "point_of_origin": "doomgate:petu", "weight": 1 },
+		{ "point_of_origin": "doomgate:phoenix", "weight": 1 },
+		{ "point_of_origin": "doomgate:reflection", "weight": 1 },
+		{ "point_of_origin": "doomgate:thorn", "weight": 1 },
+		{ "point_of_origin": "doomgate:triforce", "weight": 1 },
+		{ "point_of_origin": "doomgate:ursa_major", "weight": 1 },
+		{ "point_of_origin": "doomgate:ursa_minor", "weight": 1 },
+		{ "point_of_origin": "doomgate:vertuga", "weight": 1 },
+		{ "point_of_origin": "doomgate:wheel", "weight": 1 },
+		
+		{ "point_of_origin": "doomgate:gamekeeper", "weight": 1 }
+	]
+}

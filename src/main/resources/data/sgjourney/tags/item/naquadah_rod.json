@@ -1,8 +1,0 @@
-{
-	"replace": false,
-	"values":
-	[
-		"sgjourney:naquadah_rod",
-		{"id": "#c:rods/naquadah", "required": false}
-	]
-}

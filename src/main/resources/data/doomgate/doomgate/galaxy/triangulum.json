@@ -1,0 +1,6 @@
+{
+	"name": "galaxy.doomgate.triangulum",
+	"type": "doomgate:dwarf_galaxy",
+	"default_symbols": "doomgate:galaxy_triangulum",
+	"symbol_prefix": 23
+}

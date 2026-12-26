@@ -1,0 +1,12 @@
+{
+    "parent": "block/cube",
+    "textures": {
+        "particle": "doomgate:block/ancient_transport_rings_side",
+        "down": "doomgate:block/ancient_transport_rings_bottom",
+        "up": "doomgate:block/ancient_transport_rings_top",
+        "north": "doomgate:block/ancient_transport_rings_side",
+        "east": "doomgate:block/ancient_transport_rings_side",
+        "south": "doomgate:block/ancient_transport_rings_side",
+        "west": "doomgate:block/ancient_transport_rings_side"
+    }
+}

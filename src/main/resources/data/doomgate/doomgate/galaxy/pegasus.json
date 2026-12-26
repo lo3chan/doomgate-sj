@@ -1,0 +1,7 @@
+{
+	"name": "galaxy.doomgate.pegasus",
+	"type": "doomgate:dwarf_galaxy",
+	"default_symbols": "doomgate:galaxy_pegasus",
+	"symbol_prefix": 18,
+	"point_of_origin_table": "doomgate:galaxy_pegasus"
+}

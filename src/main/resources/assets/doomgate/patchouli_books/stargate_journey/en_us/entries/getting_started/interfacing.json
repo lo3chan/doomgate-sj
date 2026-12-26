@@ -1,0 +1,13 @@
+{
+	"name": "Interfacing with Stargates",
+	"icon": "doomgate:basic_interface",
+	"sortnum": 5,
+	"category": "doomgate:getting_started",
+	"pages":
+	[
+		{
+			"type": "patchouli:text",
+			"text": "TODO"
+		}
+	]
+}

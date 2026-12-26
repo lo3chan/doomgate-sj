@@ -2,7 +2,7 @@
 	"replace": false,
 	"values":
 	[
-		"sgjourney:goauld_carcass",
-		"sgjourney:cooked_goauld"
+		"doomgate:goauld_carcass",
+		"doomgate:cooked_goauld"
 	]
 }

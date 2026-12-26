@@ -1,0 +1,10 @@
+{
+  "defaults": {
+  },
+    "variants": {
+        "facing=north": { "model": "doomgate:block/golden_idol" },
+        "facing=south": { "model": "doomgate:block/golden_idol", "y": 180 },
+        "facing=west": { "model": "doomgate:block/golden_idol", "y": 270 },
+        "facing=east": { "model": "doomgate:block/golden_idol", "y": 90 }
+    }
+}

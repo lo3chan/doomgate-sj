@@ -1,0 +1,40 @@
+{
+	"parent": "doomgate:adventure/visit_pegasus",
+	"display": 
+	{
+		"icon": 
+		{
+			"id": "doomgate:polished_naquadah_iron_block"
+		},
+		"title": 
+		{
+			"translate": "advancements.doomgate.adventure.visit_lantea.title"
+		},
+		"description": 
+		{
+			"translate": "advancements.doomgate.adventure.visit_lantea.description"
+		},
+		"frame": "goal",
+		"show_toast": false,
+		"announce_to_chat": true,
+		"hidden": true,
+		"background": "doomgate:textures/gui/advancements/backgrounds/sandstone_hieroglyphs.png"
+	},
+	"criteria": 
+	{
+		"entered_lantea": 
+		{
+			"trigger": "minecraft:changed_dimension",
+			"conditions": 
+			{
+				"to": "doomgate:lantea"
+			}
+		}
+	},
+	"requirements": 
+	[
+		[
+			"entered_lantea"
+		]
+	]
+}

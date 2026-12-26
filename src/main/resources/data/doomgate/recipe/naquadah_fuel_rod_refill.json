@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		"N",
+		"N",
+		"F"
+	],
+	
+	"key": 
+	{
+		"F": { "item": "doomgate:naquadah_fuel_rod" },
+		"N": { "tag": "doomgate:refined_naquadah" }
+	},
+	
+	"result": { "id": "doomgate:naquadah_fuel_rod" }
+}

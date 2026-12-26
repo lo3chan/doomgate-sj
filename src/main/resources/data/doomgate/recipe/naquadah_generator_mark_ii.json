@@ -1,0 +1,21 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		"NNN",
+		"CGC",
+		"AAA"
+	],
+	
+	"key": 
+	{
+		"G": { "item": "doomgate:naquadah_generator_mark_i" },
+		"C": { "item": "doomgate:naquadah_generator_core" },
+		"N": { "item": "doomgate:naquadah" },
+		"A": { "tag": "doomgate:naquadah_iron_alloy" }
+		
+	},
+	
+	"result": { "id": "doomgate:naquadah_generator_mark_ii" }
+}

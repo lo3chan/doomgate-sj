@@ -1,0 +1,9 @@
+{
+	"parent": "minecraft:block/stairs",
+	"textures":
+	{
+		"bottom": "doomgate:block/exposed_naquadah_copper_block_top",
+		"side": "doomgate:block/exposed_naquadah_copper_block",
+		"top": "doomgate:block/exposed_naquadah_copper_block_top"
+	}
+}

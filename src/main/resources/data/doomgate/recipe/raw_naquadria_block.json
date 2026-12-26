@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+
+  "pattern": [
+    "TTT",
+    "TIT",
+    "TTT"
+  ],
+  "key": {
+    "I": {"item": "doomgate:raw_naquadria"},
+    "T": {"tag": "doomgate:raw_naquadria"}
+  },
+  "result": {
+    "id": "doomgate:raw_naquadria_block"
+  }
+}

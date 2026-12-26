@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": 
+	[
+		{ "item": "doomgate:naquadah_iron_block" }
+	],
+	"result": { "id": "doomgate:naquadah_iron_alloy", "count": 9 }
+}

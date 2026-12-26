@@ -1,0 +1,43 @@
+{
+	"parent": "doomgate:technology/obtain_crystal",
+	"display": 
+	{
+		"icon": 
+		{
+			"id": "doomgate:classic_dhd"
+		},
+		"title": 
+		{
+			"translate": "advancements.doomgate.technology.obtain_classic_dhd.title"
+		},
+		"description": 
+		{
+			"translate": "advancements.doomgate.technology.obtain_classic_dhd.description"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": true,
+		"hidden": false,
+		"background": "doomgate:textures/gui/advancements/backgrounds/sandstone_hieroglyphs.png"
+	},
+	"criteria": 
+	{
+		"got_classic_dhd": 
+		{
+			"trigger": "minecraft:inventory_changed",
+			"conditions": 
+			{
+				"items":
+				[
+          			{"items":["doomgate:classic_dhd"]}
+        		]
+			}
+		}
+	},
+	"requirements": 
+	[
+		[
+			"got_classic_dhd"
+		]
+	]
+}

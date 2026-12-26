@@ -1,0 +1,21 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		"OZO",
+		"CTC",
+		"OLO"
+	],
+	
+	"key":
+	{
+		"T": { "item": "doomgate:advanced_transfer_crystal" },
+		"C": { "item": "doomgate:advanced_control_crystal" },
+		"L": { "item": "doomgate:large_naquadah_cable" },
+		"Z": { "item": "doomgate:zpm_holder" },
+		"O": { "item": "minecraft:orange_terracotta" }
+	},
+	
+	"result": { "id": "doomgate:zpm_hub" }
+}

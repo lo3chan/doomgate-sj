@@ -1,0 +1,9 @@
+{
+	"variants":
+	{
+		"facing=north": { "model": "doomgate:block/advanced_crystallizer" },
+		"facing=south": { "model": "doomgate:block/advanced_crystallizer", "y": 180 },
+		"facing=west": { "model": "doomgate:block/advanced_crystallizer", "y": 270 },
+		"facing=east": { "model": "doomgate:block/advanced_crystallizer", "y": 90 }
+	}
+}

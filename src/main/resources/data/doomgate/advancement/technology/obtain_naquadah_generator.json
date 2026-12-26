@@ -1,0 +1,43 @@
+{
+	"parent": "doomgate:technology/obtain_refined_naquadah",
+	"display": 
+	{
+		"icon": 
+		{
+			"id": "doomgate:naquadah_generator_mark_i"
+		},
+		"title": 
+		{
+			"translate": "advancements.doomgate.technology.obtain_naquadah_generator.title"
+		},
+		"description": 
+		{
+			"translate": "advancements.doomgate.technology.obtain_naquadah_generator.description"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": true,
+		"hidden": false,
+		"background": "doomgate:textures/gui/advancements/backgrounds/sandstone_hieroglyphs.png"
+	},
+	"criteria": 
+	{
+		"got_naquadah_generator":
+		{
+			"trigger": "minecraft:inventory_changed",
+			"conditions": 
+			{
+				"items":
+				[
+					{"items": "#doomgate:naquadah_generator"}
+        		]
+			}
+		}
+	},
+	"requirements": 
+	[
+		[
+			"got_naquadah_generator"
+		]
+	]
+}

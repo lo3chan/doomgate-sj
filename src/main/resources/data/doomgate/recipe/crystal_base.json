@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		" D ",
+		"DND",
+		" D "
+	],
+	
+	"key": 
+	{
+		"D": { "tag": "doomgate:crafting_crystal" },
+		"N": { "item": "doomgate:pure_naquadah" }
+	},
+	
+	"result": { "id": "doomgate:crystal_base", "count": 1 }
+}

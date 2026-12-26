@@ -1,8 +1,0 @@
-{
-	"replace": false,
-	"values":
-	[
-		"sgjourney:trinium_nugget",
-		{"id": "#c:nuggets/trinium", "required": false}
-	]
-}

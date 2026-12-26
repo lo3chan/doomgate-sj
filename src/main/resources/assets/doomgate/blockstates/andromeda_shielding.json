@@ -1,0 +1,6 @@
+{
+	"variants":
+	{
+		"": { "model": "doomgate:block/generic_shielding" }
+	}
+}

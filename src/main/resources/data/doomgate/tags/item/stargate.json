@@ -1,0 +1,13 @@
+{
+	"replace": false,
+	"values":
+	[
+		"doomgate:universe_stargate",
+		"doomgate:milky_way_stargate",
+		"doomgate:pegasus_stargate",
+		"doomgate:tollan_stargate",
+		
+		"doomgate:classic_stargate",
+		"doomgate:andromeda_stargate"
+	]
+}

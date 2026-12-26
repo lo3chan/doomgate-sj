@@ -1,0 +1,40 @@
+{
+	"parent": "doomgate:adventure/use_stargate",
+	"display": 
+	{
+		"icon": 
+		{
+			"id": "doomgate:sandstone_hieroglyphs"
+		},
+		"title": 
+		{
+			"translate": "advancements.doomgate.adventure.visit_abydos.title"
+		},
+		"description": 
+		{
+			"translate": "advancements.doomgate.adventure.visit_abydos.description"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": true,
+		"hidden": false,
+		"background": "doomgate:textures/gui/advancements/backgrounds/sandstone_hieroglyphs.png"
+	},
+	"criteria": 
+	{
+		"entered_abydos": 
+		{
+			"trigger": "minecraft:changed_dimension",
+			"conditions": 
+			{
+				"to": "doomgate:abydos"
+			}
+		}
+	},
+	"requirements": 
+	[
+		[
+			"entered_abydos"
+		]
+	]
+}

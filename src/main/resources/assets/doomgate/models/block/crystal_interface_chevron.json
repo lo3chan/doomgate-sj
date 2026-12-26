@@ -1,0 +1,10 @@
+{
+	"parent": "doomgate:block/interface_template",
+	"textures":
+	{
+		"bottom": "doomgate:block/crystal_interface_back_chevron",
+		"side": "doomgate:block/crystal_interface_side_chevron",
+		"top": "doomgate:block/crystal_interface_top",
+		"front": "doomgate:block/crystal_interface_front"
+	}
+}

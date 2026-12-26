@@ -1,0 +1,40 @@
+{
+	"parent": "doomgate:adventure/zero_point_module",
+	"display": 
+	{
+		"icon": 
+		{
+			"id": "doomgate:universe_stargate_chevron"
+		},
+		"title": 
+		{
+			"translate": "advancements.doomgate.adventure.intergalactic_travel.title"
+		},
+		"description": 
+		{
+			"translate": "advancements.doomgate.adventure.intergalactic_travel.description"
+		},
+		"frame": "challenge",
+		"show_toast": false,
+		"announce_to_chat": true,
+		"hidden": true,
+		"background": "doomgate:textures/gui/advancements/backgrounds/sandstone_hieroglyphs.png"
+	},
+	"criteria": 
+	{
+		"used_stargate": 
+		{
+			"trigger": "doomgate:stargate_wormhole_travel",
+			"conditions":
+			{
+				"connection_type": "intergalactic"
+			}
+		}
+	},
+	"requirements": 
+	[
+		[
+			"used_stargate"
+		]
+	]
+}

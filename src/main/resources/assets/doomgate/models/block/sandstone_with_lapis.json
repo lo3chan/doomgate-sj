@@ -1,0 +1,12 @@
+{
+    "parent": "block/cube",
+    "textures": {
+        "particle": "minecraft:block/sandstone",
+        "down": "minecraft:block/sandstone_top",
+        "up": "minecraft:block/sandstone_top",
+        "north": "doomgate:block/sandstone_with_lapis",
+        "east": "doomgate:block/sandstone_with_lapis",
+        "south": "doomgate:block/sandstone_with_lapis",
+        "west": "doomgate:block/sandstone_with_lapis"
+    }
+}

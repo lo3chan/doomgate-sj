@@ -1,0 +1,13 @@
+{
+	"name": "Crystal Interface",
+	"icon": "doomgate:crystal_interface",
+	"sortnum": 2,
+	"category": "doomgate:interfacing",
+	"pages":
+	[
+		{
+			"type": "patchouli:text",
+			"text": "TODO"
+		}
+	]
+}

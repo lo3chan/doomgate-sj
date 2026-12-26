@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key":
+	{
+		"#": { "item": "doomgate:trinium_nugget" },
+		"T": { "tag": "doomgate:trinium_nugget" }
+	},
+	"pattern": [
+		"TTT",
+		"T#T",
+		"TTT"
+	],
+	"result":
+	{
+		"id": "doomgate:trinium_ingot"
+	},
+	"show_notification": true
+}

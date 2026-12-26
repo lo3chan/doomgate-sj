@@ -1,0 +1,13 @@
+{
+	"parent": "minecraft:block/cube",
+	"textures":
+	{
+		"down": "doomgate:block/exposed_naquadah_copper_lamp_horizontal",
+		"up": "doomgate:block/exposed_naquadah_copper_lamp_horizontal",
+		"north": "doomgate:block/exposed_naquadah_copper_lamp_top",
+		"south": "doomgate:block/exposed_naquadah_copper_lamp_top",
+		"west": "doomgate:block/exposed_naquadah_copper_lamp_vertical",
+		"east": "doomgate:block/exposed_naquadah_copper_lamp_vertical",
+		"particle": "doomgate:block/exposed_naquadah_copper_lamp_top"
+	}
+}

@@ -1,0 +1,40 @@
+{
+	"parent": "doomgate:adventure/intergalactic_travel",
+	"display": 
+	{
+		"icon": 
+		{
+			"id": "doomgate:universe_stargate"
+		},
+		"title": 
+		{
+			"translate": "advancements.doomgate.adventure.visit_destiny.title"
+		},
+		"description": 
+		{
+			"translate": "advancements.doomgate.adventure.visit_destiny.description"
+		},
+		"frame": "challenge",
+		"show_toast": false,
+		"announce_to_chat": true,
+		"hidden": true,
+		"background": "doomgate:textures/gui/advancements/backgrounds/sandstone_hieroglyphs.png"
+	},
+	"criteria": 
+	{
+		"entered_destiny": 
+		{
+			"trigger": "minecraft:changed_dimension",
+			"conditions": 
+			{
+				"to": "doomgate:destiny"
+			}
+		}
+	},
+	"requirements": 
+	[
+		[
+			"entered_destiny"
+		]
+	]
+}

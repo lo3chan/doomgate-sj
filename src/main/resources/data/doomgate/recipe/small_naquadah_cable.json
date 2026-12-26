@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		"WWW",
+		"NRN",
+		"WWW"
+	],
+	
+	"key": 
+	{
+		"N": { "tag": "doomgate:refined_naquadah" },
+		"R": { "item": "minecraft:redstone" },
+		"W": { "item": "doomgate:naquadah_wire" }
+	},
+	
+	"result": { "id": "doomgate:small_naquadah_cable", "count": 6 }
+}

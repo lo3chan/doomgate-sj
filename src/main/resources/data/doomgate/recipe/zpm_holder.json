@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		"RIR",
+		"R R",
+		"RIR"
+	],
+	
+	"key":
+	{
+		"I": { "tag": "doomgate:naquadah_ingot" },
+		"R": { "tag": "doomgate:naquadah_rod" }
+	},
+	
+	"result": { "id": "doomgate:zpm_holder" }
+}

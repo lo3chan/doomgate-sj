@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "doomgate:block/trinium_slab"
+    },
+    "type=double": {
+      "model": "doomgate:block/trinium_block"
+    },
+    "type=top": {
+      "model": "doomgate:block/trinium_slab_top"
+    }
+  }
+}

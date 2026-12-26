@@ -1,0 +1,13 @@
+{
+	"name": "Advanced Crystal Interface",
+	"icon": "doomgate:advanced_crystal_interface",
+	"sortnum": 3,
+	"category": "doomgate:interfacing",
+	"pages":
+	[
+		{
+			"type": "patchouli:text",
+			"text": "TODO"
+		}
+	]
+}

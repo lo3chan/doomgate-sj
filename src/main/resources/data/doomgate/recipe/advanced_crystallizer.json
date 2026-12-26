@@ -1,0 +1,23 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		"NON",
+		"BCB",
+		"MAM"
+	],
+	
+	"key": 
+	{
+		"O": { "item": "doomgate:control_crystal" },
+		"N": { "tag": "doomgate:naquadah" },
+		"A": { "tag": "doomgate:naquadah_iron_alloy" },
+		"B": { "item": "doomgate:heavy_liquid_naquadah_bucket" },
+		"C": { "item": "doomgate:naquadah_power_cell" },
+		"M": { "item": "doomgate:materialization_crystal" }
+		
+	},
+	
+	"result": { "id": "doomgate:advanced_crystallizer", "count": 1 }
+}

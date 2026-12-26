@@ -1,0 +1,21 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		"INI",
+		"|T|",
+		"IRI"
+	],
+	
+	"key": 
+	{
+		"I": { "tag": "doomgate:naquadah_ingot" },
+		"|": { "tag": "doomgate:naquadah_rod" },
+		"N": { "tag": "doomgate:refined_naquadah" },
+		"T": { "item": "doomgate:transfer_crystal" },
+		"R": { "item": "minecraft:redstone" }
+	},
+	
+	"result": { "id": "doomgate:naquadah_power_cell" }
+}

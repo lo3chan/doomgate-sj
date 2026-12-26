@@ -1,0 +1,6 @@
+{
+	"type": "minecraft:stonecutting",
+	
+	"ingredient": [{ "item": "doomgate:trinium_block" }, { "item": "doomgate:cut_trinium_block" }, { "item": "doomgate:polished_trinium_block" }],
+	"result": { "id": "doomgate:chiseled_trinium_block" }
+}

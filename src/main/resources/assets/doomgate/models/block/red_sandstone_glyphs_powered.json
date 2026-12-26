@@ -1,0 +1,12 @@
+{
+    "parent": "block/cube",
+    "textures": {
+        "particle": "minecraft:block/red_sandstone",
+        "down": "minecraft:block/red_sandstone_top",
+        "up": "minecraft:block/red_sandstone_top",
+        "north": "doomgate:block/red_sandstone_glyphs_powered",
+        "east": "doomgate:block/red_sandstone_glyphs_powered",
+        "south": "doomgate:block/red_sandstone_glyphs_powered",
+        "west": "doomgate:block/red_sandstone_glyphs_powered"
+    }
+}

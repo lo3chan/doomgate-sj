@@ -1,0 +1,8 @@
+{
+	"replace": false,
+	"values":
+	[
+		"doomgate:naquadah_nugget",
+		{"id": "#c:nuggets/naquadah", "required": false}
+	]
+}

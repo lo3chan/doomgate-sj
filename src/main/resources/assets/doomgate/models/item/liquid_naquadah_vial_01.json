@@ -1,0 +1,8 @@
+{
+	"parent": "item/generated",
+	"textures": 
+	{
+		"layer0": "doomgate:item/vial",
+		"layer1": "doomgate:item/liquid_naquadah_vial_01"
+	}
+}

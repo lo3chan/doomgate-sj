@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		"RNR",
+		"RNR",
+		"RBR"
+	],
+	
+	"key": 
+	{
+		"N": { "tag": "doomgate:refined_naquadah" },
+		"B": { "item": "doomgate:liquid_naquadah_bucket" },
+		"R": { "item": "doomgate:naquadah_rod" }
+	},
+	
+	"result": { "id": "doomgate:naquadah_fuel_rod" }
+}

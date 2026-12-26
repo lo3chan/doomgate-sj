@@ -1,0 +1,7 @@
+{
+	"symbols":
+	[
+		{ "symbol": "doomgate:tauri", "weight": 1 },
+		{ "symbol": { "symbols": "doomgate:tauri", "min_symbol": 1, "max_symbol": 38 }, "weight": 4 }
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"replace": false,
+	"values":
+	[
+		"doomgate:naquadah_iron_block",
+		"doomgate:naquadah_iron_stairs",
+		"doomgate:naquadah_iron_slab",
+		
+		"doomgate:cut_naquadah_iron_block",
+		"doomgate:cut_naquadah_iron_stairs",
+		"doomgate:cut_naquadah_iron_slab",
+		
+		"doomgate:naquadah_iron_pillar",
+		
+		"doomgate:polished_naquadah_iron_block",
+		"doomgate:polished_naquadah_iron_stairs",
+		"doomgate:polished_naquadah_iron_slab",
+		
+		"doomgate:chiseled_naquadah_iron_block",
+		
+		"doomgate:smooth_naquadah_iron_block",
+		"doomgate:smooth_naquadah_iron_stairs",
+		"doomgate:smooth_naquadah_iron_slab"
+	]
+}

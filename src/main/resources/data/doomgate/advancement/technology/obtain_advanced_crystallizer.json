@@ -1,0 +1,43 @@
+{
+	"parent": "doomgate:technology/obtain_crystal",
+	"display": 
+	{
+		"icon": 
+		{
+			"id": "doomgate:advanced_crystallizer"
+		},
+		"title": 
+		{
+			"translate": "advancements.doomgate.technology.obtain_advanced_crystallizer.title"
+		},
+		"description": 
+		{
+			"translate": "advancements.doomgate.technology.obtain_advanced_crystallizer.description"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": true,
+		"hidden": false,
+		"background": "doomgate:textures/gui/advancements/backgrounds/sandstone_hieroglyphs.png"
+	},
+	"criteria": 
+	{
+		"got_advanced_crystallizer": 
+		{
+			"trigger": "minecraft:inventory_changed",
+			"conditions": 
+			{
+				"items":
+				[
+          			{"items":["doomgate:advanced_crystallizer"]}
+        		]
+			}
+		}
+	},
+	"requirements": 
+	[
+		[
+			"got_advanced_crystallizer"
+		]
+	]
+}

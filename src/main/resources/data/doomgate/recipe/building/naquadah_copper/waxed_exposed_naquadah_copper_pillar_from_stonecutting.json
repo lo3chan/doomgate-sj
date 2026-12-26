@@ -1,0 +1,6 @@
+{
+	"type": "minecraft:stonecutting",
+	
+	"ingredient": [{ "item": "doomgate:waxed_exposed_naquadah_copper_block" }, { "item": "doomgate:waxed_exposed_cut_naquadah_copper_block" }],
+	"result": { "id": "doomgate:waxed_exposed_naquadah_copper_pillar" }
+}

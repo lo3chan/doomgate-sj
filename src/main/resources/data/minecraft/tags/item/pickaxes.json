@@ -1,7 +1,7 @@
 {
 	"replace": false,
 	"values": [
-		"sgjourney:naquadah_pickaxe",
-		"sgjourney:trinium_pickaxe"
+		"doomgate:naquadah_pickaxe",
+		"doomgate:trinium_pickaxe"
 	]
 }

@@ -1,0 +1,23 @@
+{
+	"loader": "neoforge:separate_transforms",
+	"gui_light": "front",
+	"base":
+	{
+		"parent": "doomgate:item/zpm"
+	},
+	"perspectives":
+	{
+		"gui":
+		{
+			"parent": "doomgate:item/zpm_inventory"
+		},
+		"fixed":
+		{
+			"parent": "doomgate:item/zpm_inventory"
+		},
+		"ground":
+		{
+			"parent": "doomgate:item/zpm_inventory"
+		}
+	}
+}

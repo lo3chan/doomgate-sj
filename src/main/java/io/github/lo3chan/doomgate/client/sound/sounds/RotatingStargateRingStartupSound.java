@@ -1,0 +1,51 @@
+package io.github.lo3chan.doomgate.client.sound.sounds;
+
+import net.minecraft.sounds.SoundEvent;
+import io.github.lo3chan.doomgate.common.block_entities.stargate.MilkyWayStargateEntity;
+import io.github.lo3chan.doomgate.common.block_entities.stargate.RotatingStargateEntity;
+import io.github.lo3chan.doomgate.common.config.ClientStargateConfig;
+
+public class RotatingStargateRingStartupSound extends StargateSound<RotatingStargateEntity<?>>
+{
+	private static final float VOLUME_MIN = 0.0F;
+	private static final float VOLUME_MAX = 0.5F;
+	
+	public RotatingStargateRingStartupSound(RotatingStargateEntity<?> stargate, SoundEvent soundEvent)
+	{
+		super(stargate, soundEvent);
+        this.volume = VOLUME_MIN;
+	}
+	
+	@Override
+	public boolean isLooping()
+	{
+		return false;
+	}
+
+	@Override
+	public void tick()
+	{
+		if(stargate.isRotating())
+			fadeIn();
+		else
+			fadeOut();
+		
+		if(getDistanceFromSource() > ClientStargateConfig.stargate_max_sound_distance.get())
+			this.stopSound();
+		
+		super.tick();
+	}
+	
+	private void fadeIn()
+	{
+		if(this.volume < VOLUME_MAX)
+			this.volume += 0.1F;
+	}
+	
+	private void fadeOut()
+	{
+		if(this.volume > VOLUME_MIN)
+			this.volume -= 0.1F;
+	}
+	
+}

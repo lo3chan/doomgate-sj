@@ -1,0 +1,19 @@
+{
+	"name": "doomgate:universe_stargate_pedestal_island_end_obstructed",
+	
+	"fallback": "minecraft:empty",
+	
+	"elements":
+	[
+		{
+			"weight": 1,
+			"element":
+			{
+				"location": "doomgate:stargate/universe/pedestal/end/universe_stargate_pedestal_island_end_1_obstructed",
+				"processors": "minecraft:empty",
+				"projection": "rigid",
+				"element_type": "minecraft:single_pool_element"
+			}
+		}
+	]
+}

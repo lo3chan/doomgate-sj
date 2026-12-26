@@ -1,0 +1,43 @@
+{
+	"parent": "doomgate:technology/root",
+	"display": 
+	{
+		"icon": 
+		{
+			"id": "doomgate:basic_interface"
+		},
+		"title": 
+		{
+			"translate": "advancements.doomgate.technology.obtain_basic_interface.title"
+		},
+		"description": 
+		{
+			"translate": "advancements.doomgate.technology.obtain_basic_interface.description"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": true,
+		"hidden": false,
+		"background": "doomgate:textures/gui/advancements/backgrounds/sandstone_hieroglyphs.png"
+	},
+	"criteria": 
+	{
+		"got_basic_interface": 
+		{
+			"trigger": "minecraft:inventory_changed",
+			"conditions": 
+			{
+				"items":
+				[
+          			{"items":["doomgate:basic_interface"]}
+        		]
+			}
+		}
+	},
+	"requirements": 
+	[
+		[
+			"got_basic_interface"
+		]
+	]
+}

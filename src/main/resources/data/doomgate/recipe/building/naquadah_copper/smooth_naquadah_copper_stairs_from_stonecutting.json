@@ -1,0 +1,6 @@
+{
+	"type": "minecraft:stonecutting",
+	
+	"ingredient": [{ "item": "doomgate:naquadah_copper_block" }, { "item": "doomgate:cut_naquadah_copper_block" }, { "item": "doomgate:polished_naquadah_copper_block" }, { "item": "doomgate:smooth_naquadah_copper_block" }],
+	"result": { "id": "doomgate:smooth_naquadah_copper_stairs" }
+}

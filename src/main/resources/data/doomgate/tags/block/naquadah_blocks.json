@@ -1,0 +1,25 @@
+{
+	"replace": false,
+	"values":
+	[
+		"doomgate:naquadah_block",
+		"doomgate:naquadah_stairs",
+		"doomgate:naquadah_slab",
+		
+		"doomgate:cut_naquadah_block",
+		"doomgate:cut_naquadah_stairs",
+		"doomgate:cut_naquadah_slab",
+		
+		"doomgate:naquadah_pillar",
+		
+		"doomgate:polished_naquadah_block",
+		"doomgate:polished_naquadah_stairs",
+		"doomgate:polished_naquadah_slab",
+		
+		"doomgate:chiseled_naquadah_block",
+		
+		"doomgate:smooth_naquadah_block",
+		"doomgate:smooth_naquadah_stairs",
+		"doomgate:smooth_naquadah_slab"
+	]
+}

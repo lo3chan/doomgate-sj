@@ -1,0 +1,12 @@
+{
+	"replace": false,
+	"values":
+	[
+		"doomgate:advanced_control_crystal",
+		"doomgate:advanced_memory_crystal",
+		"doomgate:advanced_materialization_crystal",
+		"doomgate:advanced_energy_crystal",
+		"doomgate:advanced_transfer_crystal",
+		"doomgate:advanced_communication_crystal"
+	]
+}

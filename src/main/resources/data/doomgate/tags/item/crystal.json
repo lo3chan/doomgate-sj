@@ -1,0 +1,13 @@
+{
+	"replace": false,
+	"values":
+	[
+		"doomgate:large_control_crystal",
+		"doomgate:control_crystal",
+		"doomgate:memory_crystal",
+		"doomgate:materialization_crystal",
+		"doomgate:energy_crystal",
+		"doomgate:transfer_crystal",
+		"doomgate:communication_crystal"
+	]
+}

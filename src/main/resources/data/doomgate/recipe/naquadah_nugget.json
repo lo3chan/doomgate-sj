@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "doomgate:naquadah_ingot"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "doomgate:naquadah_nugget"
+  }
+}

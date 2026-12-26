@@ -1,7 +1,0 @@
-{
-	"replace": false,
-	"values":
-	[
-		{"id": "#sgjourney:transporter_cannot_teleport/create", "required": false}
-	]
-}

@@ -1,0 +1,8 @@
+{
+	"replace": false,
+	"values":
+	[
+		"doomgate:trinium_nugget",
+		{"id": "#c:nuggets/trinium", "required": false}
+	]
+}

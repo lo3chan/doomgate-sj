@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "building",
+	"pattern":
+	[
+		"I  ",
+		"II ",
+		"III"
+	],
+	"key":
+	{
+		"I": {"item": "doomgate:naquadah_iron_block"}
+	},
+	"result": { "id": "doomgate:naquadah_iron_stairs", "count": 4 }
+}

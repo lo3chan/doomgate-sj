@@ -1,0 +1,6 @@
+{
+    "parent": "block/cube_all",
+    "textures": {
+        "all": "doomgate:block/raw_trinium_block"
+    }
+}

@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		"TTT",
+		"TNT",
+		"EOC"
+	],
+	"key":
+	{
+		"T": { "item": "doomgate:goauld_transport_ring" },
+		"N": { "tag": "doomgate:naquadah_ingot" },
+		"E": { "item": "doomgate:energy_crystal" },
+		"O": { "item": "doomgate:control_crystal" },
+		"C": { "item": "doomgate:communication_crystal" }
+	},
+	"result": { "id": "doomgate:goauld_transport_rings" }
+}

@@ -1,0 +1,5 @@
+{
+    "variants": {
+        "": { "model": "doomgate:block/raw_trinium_block" }
+    }
+}

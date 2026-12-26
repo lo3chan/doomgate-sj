@@ -1,0 +1,21 @@
+{
+	"variants": {
+		"": [
+				{
+					"model": "doomgate:block/sulfur_sand"
+				},
+				{
+					"model": "doomgate:block/sulfur_sand",
+					"y": 90
+				},
+				{
+					"model": "doomgate:block/sulfur_sand",
+					"y": 180
+				},
+				{
+					"model": "doomgate:block/sulfur_sand",
+					"y": 270
+				}
+		]
+	}
+}

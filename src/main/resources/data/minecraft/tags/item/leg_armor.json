@@ -2,10 +2,10 @@
 	"replace": false,
 	"values":
 	[
-		"sgjourney:naquadah_leggings",
-		"sgjourney:trinium_leggings",
+		"doomgate:naquadah_leggings",
+		"doomgate:trinium_leggings",
 		
-		"sgjourney:jaffa_leggings",
-		"sgjourney:system_lord_leggings"
+		"doomgate:jaffa_leggings",
+		"doomgate:system_lord_leggings"
 	]
 }

@@ -1,0 +1,13 @@
+{
+	"name": "Classic Stargate Functions",
+	"icon": "doomgate:classic_stargate",
+	"sortnum": 8,
+	"category": "doomgate:interfacing",
+	"pages":
+	[
+		{
+			"type": "patchouli:text",
+			"text": "TODO"
+		}
+	]
+}

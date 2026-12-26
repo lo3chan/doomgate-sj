@@ -1,0 +1,9 @@
+{
+	"replace": false,
+	"values":
+	[
+		"doomgate:classic_stargate_base_block",
+		"doomgate:classic_stargate_chevron_block",
+		"doomgate:classic_stargate_ring_block"
+	]
+}

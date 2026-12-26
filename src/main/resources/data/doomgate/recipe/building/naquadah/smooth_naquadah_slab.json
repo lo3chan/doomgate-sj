@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "building",
+	"pattern":
+	[
+		"III"
+	],
+	"key":
+	{
+		"I": {"item": "doomgate:smooth_naquadah_block"}
+	},
+	"result": { "id": "doomgate:smooth_naquadah_slab", "count": 6 }
+}

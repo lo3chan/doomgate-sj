@@ -1,0 +1,12 @@
+{
+	"copy_from": "doomgate:galaxy_milky_way",
+	"points_of_origin":
+	[
+		{ "point_of_origin": "doomgate:giza", "weight": 2 },
+		{ "point_of_origin": "doomgate:pyramid", "weight": 1 },
+		
+		{ "point_of_origin": "doomgate:creeper", "weight": 1 },
+		{ "point_of_origin": "doomgate:ender_eye", "weight": 1 },
+		{ "point_of_origin": "doomgate:wither", "weight": 1 }
+	]
+}

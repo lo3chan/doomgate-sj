@@ -1,0 +1,8 @@
+{
+	"replace": false,
+	"values":
+	[
+		"doomgate:naquadah",
+		{"id": "#c:ingots/refined_naquadah", "required": false}
+	]
+}

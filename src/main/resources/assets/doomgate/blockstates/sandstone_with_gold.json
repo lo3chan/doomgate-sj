@@ -1,0 +1,20 @@
+{
+	"variants":
+	{
+		"axis=x":
+		{
+			"model": "doomgate:block/sandstone_with_gold",
+			"x": 90,
+			"y": 90
+		},
+		"axis=y":
+		{
+			"model": "doomgate:block/sandstone_with_gold"
+		},
+		"axis=z":
+		{
+			"model": "doomgate:block/sandstone_with_gold",
+			"x": 90
+		}
+	}
+}

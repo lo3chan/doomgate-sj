@@ -1,0 +1,23 @@
+{
+	"type": "minecraft:crafting_shaped",
+	
+	"pattern":
+	[
+		"BRB",
+		"ICI",
+		"NXN"
+	],
+	"key":
+	{
+		"R": {"item": "minecraft:redstone"},
+		"I": {"tag": "doomgate:naquadah_ingot"},
+		"B": {"item": "minecraft:stone_button"},
+		"C": {"item": "doomgate:communication_crystal"},
+		"X": {"item": "doomgate:control_crystal"},
+		"N": {"tag": "doomgate:naquadah"}
+	},
+	"result":
+	{
+		"id": "doomgate:milky_way_dhd"
+	}
+}

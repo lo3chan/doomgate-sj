@@ -1,0 +1,11 @@
+{
+  "type": "doomgate:lantea",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "doomgate:lantea",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "doomgate:lantean_deep_ocean"
+    }
+  }
+}

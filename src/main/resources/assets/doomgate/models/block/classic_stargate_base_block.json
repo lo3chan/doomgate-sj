@@ -1,0 +1,13 @@
+{
+	"parent": "block/cube",
+	"textures":
+	{
+		"particle": "doomgate:block/classic_stargate_base",
+		"down": "doomgate:block/classic_stargate_top",
+		"up": "doomgate:block/classic_stargate_top",
+		"north": "doomgate:block/classic_stargate_base",
+		"east": "doomgate:block/classic_stargate_ring",
+		"south": "doomgate:block/classic_stargate_ring",
+		"west": "doomgate:block/classic_stargate_ring"
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "building",
+	"pattern":
+	[
+		"III",
+		"ISI",
+		"III"
+	],
+	"key":
+	{
+		"I": { "item": "doomgate:naquadah_copper_alloy" },
+		"S": { "item": "doomgate:stargate_shielding_ring" }
+	},
+	"result":
+	{
+		"id": "doomgate:naquadah_copper_iris"
+	}
+}

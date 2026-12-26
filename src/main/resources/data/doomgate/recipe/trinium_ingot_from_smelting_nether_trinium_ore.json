@@ -1,0 +1,7 @@
+{
+	"type": "minecraft:smelting",
+	"ingredient": { "item": "doomgate:nether_trinium_ore" },
+	"result": { "id": "doomgate:trinium_ingot" },
+	"experience": 1.0,
+	"cookingtime": 200
+}

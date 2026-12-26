@@ -1,0 +1,13 @@
+{
+	"name": "Milky Way Stargate Functions",
+	"icon": "doomgate:milky_way_stargate",
+	"sortnum": 5,
+	"category": "doomgate:interfacing",
+	"pages":
+	[
+		{
+			"type": "patchouli:text",
+			"text": "TODO"
+		}
+	]
+}

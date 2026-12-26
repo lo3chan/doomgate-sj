@@ -1,0 +1,7 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 1,
+	
+	"ingredient": [{ "item": "doomgate:naquadah_block" }, { "item": "doomgate:cut_naquadah_block" }],
+	"result": { "id": "doomgate:naquadah_pillar" }
+}

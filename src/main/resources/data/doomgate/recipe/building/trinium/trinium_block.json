@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "building",
+	"pattern":
+	[
+		"TTT",
+		"TIT",
+		"TTT"
+	],
+	"key":
+	{
+		"I": { "item": "doomgate:trinium_ingot" },
+		"T": { "tag": "doomgate:trinium_ingot" }
+	},
+	"result": { "id": "doomgate:trinium_block" }
+}

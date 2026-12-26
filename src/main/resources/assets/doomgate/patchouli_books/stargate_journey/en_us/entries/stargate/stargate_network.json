@@ -1,0 +1,14 @@
+{
+	"name": "Stargate Network",
+	"icon": "doomgate:universe_stargate_chevron",
+	"sortnum": 0,
+	"category": "doomgate:stargates",
+	"pages":
+	[
+		{
+			"title": "Preferred Stargates",
+			"type": "patchouli:text",
+			"text": "TODO"
+		}
+	]
+}

@@ -1,7 +1,7 @@
 {
 	"replace": false,
 	"values": [
-		"sgjourney:naquadah_axe",
-		"sgjourney:trinium_axe"
+		"doomgate:naquadah_axe",
+		"doomgate:trinium_axe"
 	]
 }

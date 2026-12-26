@@ -1,0 +1,13 @@
+{
+	"type": "doomgate:cavum_tenebrae",
+	"generator":
+	{
+		"type": "minecraft:noise",
+		"settings": "doomgate:cavum_tenebrae",
+		"biome_source":
+		{
+			"type": "minecraft:fixed",
+			"biome": "doomgate:cavum_tenebrae_shattered_crust"
+		}
+	}
+}

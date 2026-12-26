@@ -6,6 +6,6 @@
 	[
 		"minecraft:desert",
 		
-		"#sgjourney:is_abydos"
+		"#doomgate:is_abydos"
 	]
 }

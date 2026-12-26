@@ -1,0 +1,236 @@
+package io.github.lo3chan.doomgate.common.compatibility.cctweaked.methods;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+
+import dan200.computercraft.api.lua.IArguments;
+import dan200.computercraft.api.lua.ILuaContext;
+import dan200.computercraft.api.lua.LuaException;
+import dan200.computercraft.api.lua.MethodResult;
+import dan200.computercraft.api.peripheral.IComputerAccess;
+import io.github.lo3chan.doomgate.common.block_entities.stargate.AbstractStargateEntity;
+import io.github.lo3chan.doomgate.common.block_entities.tech_interface.AbstractInterfaceEntity;
+import io.github.lo3chan.doomgate.common.compatibility.computer_functions.StargateFilterFunctions;
+import io.github.lo3chan.doomgate.common.misc.ArrayHelper;
+import io.github.lo3chan.doomgate.common.sgjourney.Address;
+
+public class StargateFilterMethods
+{
+	public static void checkAddressArray(int[] addressArray) throws LuaException
+	{
+		if(addressArray.length < 6)
+			throw new LuaException("Array is too short (minimum length: 6)");
+		
+		else if(addressArray.length > 8)
+			throw new LuaException("Array is too long (maximum length: 8)");
+		
+		else if(!ArrayHelper.differentNumbers(addressArray))
+			throw new LuaException("Array contains duplicate numbers");
+		
+		else if(!ArrayHelper.isArrayInBounds(addressArray, 1, 47))
+			throw new LuaException("Array contains numbers which are out of bounds <1,47>");
+	}
+	
+	public static ArrayList<List<Integer>> addressListToIntList(List<Address.Immutable> addressList)
+	{
+		ArrayList<List<Integer>> integerList = new ArrayList<>();
+		for(Address.Immutable address : addressList)
+		{
+			integerList.add(address.toList());
+		}
+		
+		return integerList;
+	}
+	
+	public static class GetFilterType implements InterfaceMethod<AbstractStargateEntity<?>>
+	{
+		@Override
+		public String getName()
+		{
+			return "getFilterType";
+		}
+		
+		@Override
+		public MethodResult use(IComputerAccess computer, ILuaContext context, AbstractInterfaceEntity interfaceEntity, AbstractStargateEntity<?> stargate, IArguments arguments) throws LuaException
+		{
+			return MethodResult.of(StargateFilterFunctions.getFilterType(stargate));
+		}
+	}
+	
+	public static class SetFilterType implements InterfaceMethod<AbstractStargateEntity<?>>
+	{
+		@Override
+		public String getName()
+		{
+			return "setFilterType";
+		}
+		
+		@Override
+		public MethodResult use(IComputerAccess computer, ILuaContext context, AbstractInterfaceEntity interfaceEntity, AbstractStargateEntity<?> stargate, IArguments arguments) throws LuaException
+		{
+			int filterType = arguments.getInt(0);
+			return MethodResult.of(StargateFilterFunctions.setFilterType(stargate, filterType));
+		}
+	}
+	
+	
+	
+	public static class AddToWhitelist implements InterfaceMethod<AbstractStargateEntity<?>>
+	{
+		@Override
+		public String getName()
+		{
+			return "addToWhitelist";
+		}
+		
+		@SuppressWarnings("unchecked")
+		@Override
+		public MethodResult use(IComputerAccess computer, ILuaContext context, AbstractInterfaceEntity interfaceEntity, AbstractStargateEntity<?> stargate, IArguments arguments) throws LuaException
+		{
+			Map<Double, Double> addressMap = (Map<Double, Double>) arguments.getTable(0);
+			int[] addressArray = ArrayHelper.tableToArray(addressMap);
+			checkAddressArray(addressArray);
+			
+			try
+			{
+				boolean isVisible = arguments.getBoolean(1);
+				return context.executeMainThreadTask(() -> new Object[] {StargateFilterFunctions.addToWhitelist(stargate, addressArray, isVisible)});
+			}
+			catch(LuaException e)
+			{
+				return context.executeMainThreadTask(() -> new Object[] {StargateFilterFunctions.addToWhitelist(stargate, addressArray, false)});
+			}
+		}
+	}
+	
+	public static class RemoveFromWhitelist implements InterfaceMethod<AbstractStargateEntity<?>>
+	{
+		@Override
+		public String getName()
+		{
+			return "removeFromWhitelist";
+		}
+		
+		@SuppressWarnings("unchecked")
+		@Override
+		public MethodResult use(IComputerAccess computer, ILuaContext context, AbstractInterfaceEntity interfaceEntity, AbstractStargateEntity<?> stargate, IArguments arguments) throws LuaException
+		{
+			Map<Double, Double> addressMap = (Map<Double, Double>) arguments.getTable(0);
+			int[] addressArray = ArrayHelper.tableToArray(addressMap);
+			checkAddressArray(addressArray);
+			
+			return context.executeMainThreadTask(() -> new Object[] {StargateFilterFunctions.removeFromWhitelist(stargate, addressArray)});
+		}
+	}
+	
+	public static class GetWhitelist implements InterfaceMethod<AbstractStargateEntity<?>>
+	{
+		@Override
+		public String getName()
+		{
+			return "getPublicWhitelist";
+		}
+		
+		@Override
+		public MethodResult use(IComputerAccess computer, ILuaContext context, AbstractInterfaceEntity interfaceEntity, AbstractStargateEntity<?> stargate, IArguments arguments) throws LuaException
+		{
+			return context.executeMainThreadTask(() -> new Object[] {addressListToIntList(StargateFilterFunctions.getPublicWhitelist(stargate))});
+		}
+	}
+	
+	public static class ClearWhitelist implements InterfaceMethod<AbstractStargateEntity<?>>
+	{
+		@Override
+		public String getName()
+		{
+			return "clearWhitelist";
+		}
+		
+		@Override
+		public MethodResult use(IComputerAccess computer, ILuaContext context, AbstractInterfaceEntity interfaceEntity, AbstractStargateEntity<?> stargate, IArguments arguments) throws LuaException
+		{
+			return context.executeMainThreadTask(() -> new Object[] {StargateFilterFunctions.clearWhitelist(stargate)});
+		}
+	}
+	
+	
+	
+	public static class AddToBlacklist implements InterfaceMethod<AbstractStargateEntity<?>>
+	{
+		@Override
+		public String getName()
+		{
+			return "addToBlacklist";
+		}
+		
+		@SuppressWarnings("unchecked")
+		@Override
+		public MethodResult use(IComputerAccess computer, ILuaContext context, AbstractInterfaceEntity interfaceEntity, AbstractStargateEntity<?> stargate, IArguments arguments) throws LuaException
+		{
+			Map<Double, Double> addressMap = (Map<Double, Double>) arguments.getTable(0);
+			int[] addressArray = ArrayHelper.tableToArray(addressMap);
+			checkAddressArray(addressArray);
+			
+			try
+			{
+				boolean isVisible = arguments.getBoolean(1);
+				return context.executeMainThreadTask(() -> new Object[] {StargateFilterFunctions.addToBlacklist(stargate, addressArray, isVisible)});
+			}
+			catch(LuaException e)
+			{
+				return context.executeMainThreadTask(() -> new Object[] {StargateFilterFunctions.addToBlacklist(stargate, addressArray, false)});
+			}
+		}
+	}
+	
+	public static class RemoveFromBlacklist implements InterfaceMethod<AbstractStargateEntity<?>>
+	{
+		@Override
+		public String getName()
+		{
+			return "removeFromBlacklist";
+		}
+		
+		@SuppressWarnings("unchecked")
+		@Override
+		public MethodResult use(IComputerAccess computer, ILuaContext context, AbstractInterfaceEntity interfaceEntity, AbstractStargateEntity<?> stargate, IArguments arguments) throws LuaException
+		{
+			Map<Double, Double> addressMap = (Map<Double, Double>) arguments.getTable(0);
+			int[] addressArray = ArrayHelper.tableToArray(addressMap);
+			checkAddressArray(addressArray);
+			
+			return context.executeMainThreadTask(() -> new Object[] {StargateFilterFunctions.removeFromBlacklist(stargate, addressArray)});
+		}
+	}
+	
+	public static class GetBlacklist implements InterfaceMethod<AbstractStargateEntity<?>>
+	{
+		@Override
+		public String getName()
+		{
+			return "getPublicBlacklist";
+		}
+		
+		@Override
+		public MethodResult use(IComputerAccess computer, ILuaContext context, AbstractInterfaceEntity interfaceEntity, AbstractStargateEntity<?> stargate, IArguments arguments) throws LuaException
+		{
+			return context.executeMainThreadTask(() -> new Object[] {addressListToIntList(StargateFilterFunctions.getPublicBlacklist(stargate))});
+		}
+	}
+	
+	public static class ClearBlacklist implements InterfaceMethod<AbstractStargateEntity<?>>
+	{
+		@Override
+		public String getName()
+		{
+			return "clearBlacklist";
+		}
+		
+		@Override
+		public MethodResult use(IComputerAccess computer, ILuaContext context, AbstractInterfaceEntity interfaceEntity, AbstractStargateEntity<?> stargate, IArguments arguments) throws LuaException
+		{
+			return context.executeMainThreadTask(() -> new Object[] {StargateFilterFunctions.clearBlacklist(stargate)});
+		}
+	}
+}

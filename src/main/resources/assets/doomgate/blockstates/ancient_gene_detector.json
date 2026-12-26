@@ -1,0 +1,9 @@
+{
+	"variants":
+	{
+		"measured_gene=0": { "model": "doomgate:block/gene_detector" },
+		"measured_gene=1": { "model": "doomgate:block/gene_detector_detected_artificial" },
+		"measured_gene=2": { "model": "doomgate:block/gene_detector_detected_inherited" },
+		"measured_gene=3": { "model": "doomgate:block/gene_detector_detected_ancient" }
+	}
+}

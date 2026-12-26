@@ -1,7 +1,7 @@
 {
 	"replace": false,
 	"values": [
-		"sgjourney:naquadah_hoe",
-		"sgjourney:trinium_hoe"
+		"doomgate:naquadah_hoe",
+		"doomgate:trinium_hoe"
 	]
 }

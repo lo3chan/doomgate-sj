@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "building",
+	"pattern":
+	[
+		"S",
+		"S"
+	],
+	"key":
+	{
+		"S": { "item": "doomgate:red_sandstone_symbol" }
+	},
+	"result": { "id": "doomgate:red_sandstone_cartouche" }
+}

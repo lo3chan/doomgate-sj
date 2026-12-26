@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:smithing_transform",
+	"addition":
+	{
+		"item": "minecraft:netherite_ingot"
+	},
+	"base":
+	{
+		"item": "doomgate:diamond_graver"
+	},
+	"result":
+	{
+		"id": "doomgate:netherite_graver"
+	},
+	"template":
+	{
+		"item": "minecraft:netherite_upgrade_smithing_template"
+	}
+}

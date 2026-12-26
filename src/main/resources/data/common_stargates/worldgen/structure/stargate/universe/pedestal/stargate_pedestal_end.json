@@ -1,7 +1,7 @@
 {
-	"type": "sgjourney:common_stargate",
+	"type": "doomgate:common_stargate",
 	
-	"start_pool": "sgjourney:stargate/universe/pedestal/universe_stargate_pedestal_end",
+	"start_pool": "doomgate:stargate/universe/pedestal/universe_stargate_pedestal_end",
 	
 	"size": 1,
 	

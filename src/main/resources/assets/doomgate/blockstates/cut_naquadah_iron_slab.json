@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "doomgate:block/cut_naquadah_iron_slab"
+    },
+    "type=double": {
+      "model": "doomgate:block/cut_naquadah_iron_block"
+    },
+    "type=top": {
+      "model": "doomgate:block/cut_naquadah_iron_slab_top"
+    }
+  }
+}

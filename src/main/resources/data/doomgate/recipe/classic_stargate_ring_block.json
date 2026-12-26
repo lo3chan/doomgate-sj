@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		"AAA",
+		"NNN",
+		"AAA"
+	],
+	
+	"key": 
+	{
+		"N": { "tag": "doomgate:refined_naquadah" },
+		"A": { "tag": "doomgate:naquadah_iron_alloy" }
+		
+	},
+	
+	"result": { "id": "doomgate:classic_stargate_ring_block" }
+}

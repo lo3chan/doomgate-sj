@@ -1,0 +1,10 @@
+{
+	"replace": false,
+	"values":
+	[
+		"#doomgate:tools/gravers",
+		
+		"doomgate:symbol_paper",
+		"doomgate:charcoal_stick"
+	]
+}

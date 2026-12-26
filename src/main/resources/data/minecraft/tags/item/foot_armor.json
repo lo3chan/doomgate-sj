@@ -2,10 +2,10 @@
 	"replace": false,
 	"values":
 	[
-		"sgjourney:naquadah_boots",
-		"sgjourney:trinium_boots",
+		"doomgate:naquadah_boots",
+		"doomgate:trinium_boots",
 		
-		"sgjourney:jaffa_boots",
-		"sgjourney:system_lord_boots"
+		"doomgate:jaffa_boots",
+		"doomgate:system_lord_boots"
 	]
 }

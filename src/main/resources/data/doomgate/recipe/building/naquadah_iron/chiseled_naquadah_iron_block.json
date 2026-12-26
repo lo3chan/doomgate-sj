@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "building",
+	"pattern":
+	[
+		"S",
+		"S"
+	],
+	"key":
+	{
+		"S": { "item": "doomgate:polished_naquadah_iron_slab" }
+	},
+	"result": { "id": "doomgate:chiseled_naquadah_iron_block" }
+}

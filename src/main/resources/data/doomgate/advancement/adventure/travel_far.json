@@ -1,0 +1,40 @@
+{
+	"parent": "doomgate:adventure/use_stargate",
+	"display": 
+	{
+		"icon":
+		{
+			"id": "doomgate:milky_way_stargate"
+		},
+		"title": 
+		{
+			"translate": "advancements.doomgate.adventure.travel_far.title"
+		},
+		"description": 
+		{
+			"translate": "advancements.doomgate.adventure.travel_far.description"
+		},
+		"frame": "challenge",
+		"show_toast": false,
+		"announce_to_chat": true,
+		"hidden": true,
+		"background": "doomgate:textures/gui/advancements/backgrounds/sandstone_hieroglyphs.png"
+	},
+	"criteria": 
+	{
+		"used_stargate": 
+		{
+			"trigger": "doomgate:stargate_wormhole_travel",
+			"conditions":
+			{
+				"distance": 50000
+			}
+		}
+	},
+	"requirements": 
+	[
+		[
+			"used_stargate"
+		]
+	]
+}

@@ -1,0 +1,42 @@
+{
+	"display": 
+	{
+		"icon": 
+		{
+			"id": "doomgate:milky_way_stargate"
+		},
+		"title": 
+		{
+			"translate": "advancements.doomgate.technology.root.title"
+		},
+		"description": 
+		{
+			"translate": "advancements.doomgate.technology.root.description"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": true,
+		"hidden": false,
+		"background": "doomgate:textures/gui/advancements/backgrounds/sandstone_hieroglyphs.png"
+	},
+	"criteria": 
+	{
+		"hold_stargate": 
+		{
+      		"trigger": "minecraft:inventory_changed",
+			"conditions": 
+			{
+				"items":
+				[
+          			{"items": "#doomgate:stargate"}
+        		]
+			}
+		}
+	},
+	"requirements": 
+	[
+		[
+			"hold_stargate"
+		]
+	]
+}

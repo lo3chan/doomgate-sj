@@ -24,8 +24,8 @@
     		"minecraft:dripstone_caves",
     		"minecraft:lush_caves",
 		
-		"#sgjourney:is_chulak",
-		"#sgjourney:is_unitas",
-		"#sgjourney:is_rima"
+		"#doomgate:is_chulak",
+		"#doomgate:is_unitas",
+		"#doomgate:is_rima"
     ]
 }

@@ -1,0 +1,12 @@
+{
+  "structures": [
+    {
+      "structure": "doomgate:stargate/pegasus/outpost/lantean_outpost_ocean",
+      "weight": 1
+    }
+  ],
+  "placement": {
+     "salt": 1443732816,
+    "type": "doomgate:stargate_placement"
+  }
+}

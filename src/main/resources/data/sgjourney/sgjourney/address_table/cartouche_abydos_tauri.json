@@ -1,7 +1,0 @@
-{
-	"include_generated_addresses": false,
-	"addresses":
-	[
-		{ "address": { "dimension": "minecraft:overworld", "galaxy": "sgjourney:milky_way" }, "weight": 1 }
-	]
-}

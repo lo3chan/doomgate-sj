@@ -1,0 +1,22 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		"NGN",
+		"IAI",
+		"NCN"
+	],
+	
+	"key": 
+	{
+		"A": { "item": "doomgate:advanced_control_crystal" },
+		"N": { "tag": "doomgate:naquadah_iron_alloy" },
+		"I": { "tag": "doomgate:naquadah_ingot" },
+		"C": { "item": "doomgate:advanced_communication_crystal" },
+		"G": { "item": "minecraft:glass_pane" }
+		
+	},
+	
+	"result": { "id": "doomgate:pda" }
+}

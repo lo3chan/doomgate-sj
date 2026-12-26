@@ -1,0 +1,20 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key":
+	{
+		"#": { "item": "doomgate:naquadah_iron_nugget" },
+		"T": { "tag": "doomgate:naquadah_iron_nugget" }
+	},
+	"pattern":
+	[
+		"TTT",
+		"T#T",
+		"TTT"
+	],
+	"result":
+	{
+		"id": "doomgate:naquadah_iron_alloy"
+	},
+	"show_notification": true
+}

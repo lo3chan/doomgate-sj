@@ -1,7 +1,7 @@
 {
-	"type": "sgjourney:cartouche",
+	"type": "doomgate:cartouche",
 	
-	"start_pool": "sgjourney:cartouche/sandstone_cartouche_monument",
+	"start_pool": "doomgate:cartouche/sandstone_cartouche_monument",
 	
 	"size": 1,
 	

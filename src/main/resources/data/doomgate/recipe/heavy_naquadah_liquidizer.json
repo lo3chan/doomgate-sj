@@ -1,0 +1,21 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		"NCN",
+		"BPB",
+		"RRR"
+	],
+	
+	"key": 
+	{
+		"P": { "item": "doomgate:naquadah_power_cell" },
+		"C": { "item": "doomgate:control_crystal" },
+		"N": { "tag": "doomgate:naquadah" },
+		"B": { "item": "doomgate:liquid_naquadah_bucket" },
+		"R": { "item": "doomgate:reaction_chamber" }
+	},
+	
+	"result": { "id": "doomgate:heavy_naquadah_liquidizer" }
+}

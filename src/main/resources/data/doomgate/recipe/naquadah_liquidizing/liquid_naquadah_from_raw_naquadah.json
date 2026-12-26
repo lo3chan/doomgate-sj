@@ -1,0 +1,7 @@
+{
+	"type": "doomgate:naquadah_liquidizing",
+	"ingredient": { "item": "doomgate:raw_naquadah" },
+	"input_fluid": { "id":  "minecraft:lava", "amount": 100 },
+	"output_fluid": { "id":  "doomgate:liquid_naquadah", "amount": 100 },
+	"progress": 100
+}

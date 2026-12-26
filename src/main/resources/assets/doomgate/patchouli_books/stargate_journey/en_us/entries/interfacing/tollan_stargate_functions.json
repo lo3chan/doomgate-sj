@@ -1,0 +1,13 @@
+{
+	"name": "Tollan Stargate Functions",
+	"icon": "doomgate:tollan_stargate",
+	"sortnum": 7,
+	"category": "doomgate:interfacing",
+	"pages":
+	[
+		{
+			"type": "patchouli:text",
+			"text": "TODO"
+		}
+	]
+}

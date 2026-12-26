@@ -1,0 +1,16 @@
+{
+	"type": "doomgate:crystallizing",
+	"crystal_base": {"ingredient": {"item": "doomgate:crystal_base"}, "amount": 1},
+	"primary_ingredient": {"ingredient": {"item": "doomgate:naquadah_copper_alloy"}, "amount": 16, "deplete": true},
+	"secondary_ingredient": {"ingredient": {"item": "minecraft:emerald"}, "amount": 9, "deplete": true},
+	"output":
+	{
+		"id": "doomgate:stargate_upgrade_crystal",
+		"components":
+		{
+			"doomgate:stargate_upgrade": "doomgate:andromeda_stargate"
+		}
+	},
+	"progress": 100,
+	"input_fluid": { "id": "doomgate:liquid_naquadah", "amount": 100 }
+}

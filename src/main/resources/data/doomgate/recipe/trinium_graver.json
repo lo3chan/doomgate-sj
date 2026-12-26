@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key":
+	{
+		"#": { "tag": "minecraft:planks" },
+		"X": { "tag": "doomgate:trinium_ingot" }
+	},
+	"pattern":
+	[
+		" X",
+		"# "
+	],
+	"result": { "id": "doomgate:trinium_graver" },
+	"show_notification": true
+}

@@ -1,0 +1,23 @@
+{
+	"type": "minecraft:crafting_shaped",
+	
+	"pattern":
+	[
+		"BEB",
+		"ICI",
+		"NXN"
+	],
+	"key":
+	{
+		"E": {"item": "minecraft:emerald"},
+		"I": {"tag": "doomgate:naquadah_copper_alloy"},
+		"B": {"item": "minecraft:stone_button"},
+		"C": {"item": "doomgate:communication_crystal"},
+		"X": {"item": "doomgate:control_crystal"},
+		"N": {"tag": "doomgate:naquadah"}
+	},
+	"result":
+	{
+		"id": "doomgate:andromeda_dhd"
+	}
+}

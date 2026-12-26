@@ -2,12 +2,12 @@
 	"replace": false,
 	"values":
 	[
-		"sgjourney:naquadah_helmet",
-		"sgjourney:trinium_helmet",
+		"doomgate:naquadah_helmet",
+		"doomgate:trinium_helmet",
 
-		"sgjourney:jaffa_helmet",
-		"sgjourney:jackal_helmet",
-		"sgjourney:falcon_helmet",
-		"sgjourney:system_lord_helmet"
+		"doomgate:jaffa_helmet",
+		"doomgate:jackal_helmet",
+		"doomgate:falcon_helmet",
+		"doomgate:system_lord_helmet"
 	]
 }

@@ -1,0 +1,43 @@
+{
+	"parent": "doomgate:technology/root",
+	"display": 
+	{
+		"icon": 
+		{
+			"id": "doomgate:pure_naquadah"
+		},
+		"title": 
+		{
+			"translate": "advancements.doomgate.technology.mine_pure_naquadah.title"
+		},
+		"description": 
+		{
+			"translate": "advancements.doomgate.technology.mine_pure_naquadah.description"
+		},
+		"frame": "goal",
+		"show_toast": false,
+		"announce_to_chat": true,
+		"hidden": false,
+		"background": "doomgate:textures/gui/advancements/backgrounds/sandstone_hieroglyphs.png"
+	},
+	"criteria": 
+	{
+		"got_pure_naquadah": 
+		{
+			"trigger": "minecraft:inventory_changed",
+			"conditions": 
+			{
+				"items":
+				[
+          			{"items":["doomgate:pure_naquadah"]}
+        		]
+			}
+		}
+	},
+	"requirements": 
+	[
+		[
+			"got_pure_naquadah"
+		]
+	]
+}

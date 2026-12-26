@@ -1,0 +1,7 @@
+{
+	"replace": false,
+	"values":
+	[
+		{"id": "#doomgate:wormhole_ignores", "required": false}
+	]
+}

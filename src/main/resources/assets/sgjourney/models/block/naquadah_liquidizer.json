@@ -1,9 +1,0 @@
-{
-	"parent": "minecraft:block/orientable",
-	"textures":
-	{
-		"front": "sgjourney:block/naquadah_liquidizer_front",
-		"side": "sgjourney:block/chiseled_naquadah_block",
-		"top": "sgjourney:block/chiseled_naquadah_block"
-	}
-}

@@ -1,0 +1,19 @@
+{
+	"replace": false,
+	"values":
+	[
+		"doomgate:copper_iris",
+		"doomgate:iron_iris",
+		"doomgate:golden_iris",
+		"doomgate:diamond_iris",
+		"doomgate:netherite_iris",
+		
+		"doomgate:naquadah_iris",
+		"doomgate:naquadah_copper_iris",
+		"doomgate:naquadah_iron_iris",
+		"doomgate:trinium_iris",
+		
+		"doomgate:bronze_iris",
+		"doomgate:steel_iris"
+	]
+}

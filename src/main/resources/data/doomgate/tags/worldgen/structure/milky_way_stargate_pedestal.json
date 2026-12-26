@@ -1,0 +1,19 @@
+{
+	"values":
+	[
+		"doomgate:stargate/milky_way/pedestal/stargate_pedestal",
+		"doomgate:stargate/milky_way/pedestal/stargate_pedestal_deepslate",
+		"doomgate:stargate/milky_way/pedestal/stargate_pedestal_badlands",
+		"doomgate:stargate/milky_way/pedestal/stargate_pedestal_desert",
+		"doomgate:stargate/milky_way/pedestal/stargate_pedestal_jungle",
+		"doomgate:stargate/milky_way/pedestal/stargate_pedestal_mushroom",
+		"doomgate:stargate/milky_way/pedestal/stargate_pedestal_snow",
+		
+		"doomgate:stargate/milky_way/pedestal/stargate_pedestal_chulak",
+		"doomgate:stargate/milky_way/pedestal/stargate_pedestal_unitas",
+		"doomgate:stargate/milky_way/pedestal/stargate_pedestal_rima",
+		"doomgate:stargate/milky_way/pedestal/stargate_pedestal_tollan",
+		"doomgate:stargate/milky_way/pedestal/stargate_pedestal_cavum_tenebrae",
+		"doomgate:stargate/milky_way/pedestal/stargate_pedestal_glacio"
+	]
+}

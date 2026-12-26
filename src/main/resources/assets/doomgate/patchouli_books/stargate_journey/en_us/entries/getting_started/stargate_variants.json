@@ -1,0 +1,13 @@
+{
+	"name": "Stargate Variants",
+	"icon": "doomgate:stargate_variant_crystal",
+	"sortnum": 9,
+	"category": "doomgate:getting_started",
+	"pages":
+	[
+		{
+			"type": "patchouli:text",
+			"text": "TODO"
+		}
+	]
+}

@@ -2,10 +2,10 @@
 	"replace": false,
 	"values":
 	[
-		"sgjourney:universe_dhd",
-		"sgjourney:milky_way_dhd",
-		"sgjourney:pegasus_dhd",
+		"doomgate:universe_dhd",
+		"doomgate:milky_way_dhd",
+		"doomgate:pegasus_dhd",
 		
-		"sgjourney:andromeda_dhd"
+		"doomgate:andromeda_dhd"
 	]
 }

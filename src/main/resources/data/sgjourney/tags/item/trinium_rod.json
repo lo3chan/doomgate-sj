@@ -1,8 +1,0 @@
-{
-	"replace": false,
-	"values":
-	[
-		"sgjourney:trinium_rod",
-		{"id": "#c:rods/trinium", "required": false}
-	]
-}

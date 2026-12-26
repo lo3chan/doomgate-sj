@@ -1,0 +1,43 @@
+{
+	"parent": "doomgate:technology/obtain_naquadah_liquidizer",
+	"display": 
+	{
+		"icon": 
+		{
+			"id": "doomgate:matok"
+		},
+		"title": 
+		{
+			"translate": "advancements.doomgate.technology.obtain_matok.title"
+		},
+		"description": 
+		{
+			"translate": "advancements.doomgate.technology.obtain_matok.description"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": true,
+		"hidden": false,
+		"background": "doomgate:textures/gui/advancements/backgrounds/sandstone_hieroglyphs.png"
+	},
+	"criteria": 
+	{
+		"got_matok": 
+		{
+			"trigger": "minecraft:inventory_changed",
+			"conditions": 
+			{
+				"items":
+				[
+          			{"items":["doomgate:matok"]}
+        		]
+			}
+		}
+	},
+	"requirements": 
+	[
+		[
+			"got_matok"
+		]
+	]
+}

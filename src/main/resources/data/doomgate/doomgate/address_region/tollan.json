@@ -1,0 +1,11 @@
+{
+	"name": "solar_system.doomgate.tollan",
+	"point_of_origin": "doomgate:tollan",
+	"symbols": "doomgate:tollan",
+	"symbol_prefix": 1,
+	"extragalactic_address": {"symbols": [1, 9, 29, 21, 38, 10, 18], "randomizable": true},
+	"galactic_addresses":
+	{
+		"doomgate:milky_way": {"address": {"symbols": [5, 32, 26, 36, 10, 17], "randomizable": true}}
+	}
+}

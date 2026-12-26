@@ -2,10 +2,10 @@
 	"replace": false,
 	"values":
 	[
-		"sgjourney:naquadah_chestplate",
-		"sgjourney:trinium_chestplate",
+		"doomgate:naquadah_chestplate",
+		"doomgate:trinium_chestplate",
 		
-		"sgjourney:jaffa_chestplate",
-		"sgjourney:system_lord_chestplate"
+		"doomgate:jaffa_chestplate",
+		"doomgate:system_lord_chestplate"
 	]
 }

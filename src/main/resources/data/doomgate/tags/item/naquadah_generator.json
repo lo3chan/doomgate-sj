@@ -1,0 +1,10 @@
+{
+	"replace": false,
+	"values":
+	[
+		"doomgate:naquadah_reactor",
+		
+		"doomgate:naquadah_generator_mark_i",
+		"doomgate:naquadah_generator_mark_ii"
+	]
+}

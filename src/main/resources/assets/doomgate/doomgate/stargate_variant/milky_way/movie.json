@@ -1,0 +1,180 @@
+{
+	"texture": "doomgate:textures/entity/stargate/milky_way/movie/movie_stargate.png",
+	"engaged_texture": "doomgate:textures/entity/stargate/milky_way/movie/movie_stargate_engaged.png",
+	
+	"wormhole":
+	{
+		"has_strudel": true,
+		"event_horizon":
+		{
+			"front":
+			{
+				"texture": "doomgate:textures/entity/stargate/milky_way/movie/movie_event_horizon.png",
+				"rows": 32,
+				"columns": 1,
+				"frames": 32,
+				"rgba": { "red": 1.0, "blue": 1.0, "green": 1.0, "alpha": 1.0 }
+			},
+			"back":
+			{
+				"texture": "doomgate:textures/entity/stargate/milky_way/movie/movie_event_horizon.png",
+				"rows": 32,
+				"columns": 1,
+				"frames": 32,
+				"rgba": { "red": 1.0, "blue": 1.0, "green": 1.0, "alpha": 0.75 }
+			}
+		},
+		"event_horizon_unstable":
+		{
+			"front":
+			{
+				"texture": "doomgate:textures/entity/stargate/milky_way/movie/movie_event_horizon_unstable.png",
+				"rows": 32,
+				"columns": 1,
+				"frames": 32,
+				"rgba": { "red": 1.0, "blue": 1.0, "green": 1.0, "alpha": 0.75 }
+			},
+			"back":
+			{
+				"texture": "doomgate:textures/entity/stargate/milky_way/movie/movie_event_horizon_unstable.png",
+				"rows": 32,
+				"columns": 1,
+				"frames": 32,
+				"rgba": { "red": 1.0, "blue": 1.0, "green": 1.0, "alpha": 0.75 }
+			}
+		},
+		"strudel":
+		{
+			"front":
+			{
+				"texture": "doomgate:textures/entity/stargate/milky_way/movie/movie_vortex.png",
+				"rows": 32,
+				"columns": 5,
+				"frames": 160,
+				"rgba": { "red": 1.0, "blue": 1.0, "green": 1.0, "alpha": 1.0 }
+			},
+			"back":
+			{
+				"texture": "doomgate:textures/entity/stargate/milky_way/movie/movie_vortex.png",
+				"rows": 32,
+				"columns": 5,
+				"frames": 160,
+				"rgba": { "red": 1.0, "blue": 1.0, "green": 1.0, "alpha": 0.75 }
+			}
+		}
+	},
+	"shiny_wormhole":
+	{
+		"has_strudel": true,
+		"event_horizon":
+		{
+			"front":
+			{
+				"texture": "doomgate:textures/entity/stargate/milky_way/movie/movie_event_horizon_shiny.png",
+				"rows": 32,
+				"columns": 1,
+				"frames": 32,
+				"rgba": { "red": 1.0, "blue": 1.0, "green": 1.0, "alpha": 1.0 }
+			},
+			"back":
+			{
+				"texture": "doomgate:textures/entity/stargate/milky_way/movie/movie_event_horizon_shiny.png",
+				"rows": 32,
+				"columns": 1,
+				"frames": 32,
+				"rgba": { "red": 1.0, "blue": 1.0, "green": 1.0, "alpha": 0.75 }
+			}
+		},
+		"event_horizon_unstable":
+		{
+			"front":
+			{
+				"texture": "doomgate:textures/entity/stargate/milky_way/movie/movie_event_horizon_shiny_unstable.png",
+				"rows": 32,
+				"columns": 1,
+				"frames": 32,
+				"rgba": { "red": 1.0, "blue": 1.0, "green": 1.0, "alpha": 0.75 }
+			},
+			"back":
+			{
+				"texture": "doomgate:textures/entity/stargate/milky_way/movie/movie_event_horizon_shiny_unstable.png",
+				"rows": 32,
+				"columns": 1,
+				"frames": 32,
+				"rgba": { "red": 1.0, "blue": 1.0, "green": 1.0, "alpha": 0.75 }
+			}
+		},
+		"strudel":
+		{
+			"front":
+			{
+				"texture": "doomgate:textures/entity/stargate/milky_way/movie/movie_vortex_shiny.png",
+				"rows": 32,
+				"columns": 5,
+				"frames": 160,
+				"rgba": { "red": 1.0, "blue": 1.0, "green": 1.0, "alpha": 1.0 }
+			},
+			"back":
+			{
+				"texture": "doomgate:textures/entity/stargate/milky_way/movie/movie_vortex_shiny.png",
+				"rows": 32,
+				"columns": 5,
+				"frames": 160,
+				"rgba": { "red": 1.0, "blue": 1.0, "green": 1.0, "alpha": 0.75 }
+			}
+		}
+	},
+	
+	"symbols":
+	{
+		"idle_symbols": { "color": {"r": 48, "g": 49, "b": 63} }
+	},
+	
+	"stargate_model":
+	{
+		"movie_chevron_locking": true,
+		"movie_primary_chevron": true,
+		"raise_back_chevrons": true
+	},
+	
+	"chevron_engaged_sounds":
+	{
+		"default": "doomgate:movie_chevron_engage",
+		"primary_chevron": "doomgate:empty"
+	},
+	
+	"chevron_incoming_sounds":
+	{
+		"default": "doomgate:movie_chevron_engage",
+		"primary_chevron": "doomgate:empty"
+	},
+	
+	"chevron_open_sounds":
+	{
+		"default": "doomgate:movie_chevron_open",
+		"primary_chevron": "doomgate:movie_chevron_open"
+	},
+	
+	"chevron_encode_sounds":
+	{
+		"default": "doomgate:milky_way_chevron_encode"
+	},
+	
+	"rotation_sounds":
+	{
+		"rotation_startup_sound": "doomgate:empty",
+		"rotation_sound": "doomgate:milky_way_ring_spin"
+	},
+	
+	"wormhole_sounds":
+	{
+		"open": "doomgate:movie_wormhole_open",
+		"idle": "doomgate:milky_way_wormhole_idle",
+		"close": "doomgate:movie_wormhole_close"
+	},
+	
+	"fail_sounds":
+	{
+		"default": "doomgate:milky_way_dial_fail"
+	}
+}

@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "misc",
+	"ingredients": 
+	[
+		{ "item": "doomgate:raw_trinium_block" }
+	],
+	"result": { "id": "doomgate:raw_trinium", "count": 9 }
+}

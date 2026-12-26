@@ -1,0 +1,9 @@
+{
+	"parent": "minecraft:block/orientable",
+	"textures":
+	{
+		"front": "doomgate:block/advanced_crystallizer_front",
+		"side": "doomgate:block/chiseled_naquadah_block",
+		"top": "doomgate:block/chiseled_naquadah_block"
+	}
+}

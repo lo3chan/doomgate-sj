@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "misc",
+	"ingredients":
+	[
+		{ "item": "doomgate:fusion_core" }
+	],
+	"result": { "id": "doomgate:reaction_chamber", "count": 1 }
+}

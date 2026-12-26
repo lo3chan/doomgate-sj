@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "building",
+	"pattern":
+	[
+		"BB",
+		"BB"
+	],
+	"key":
+	{
+		"B":
+		{
+			"item": "doomgate:cut_naquadah_iron_block"
+		}
+	},
+	"result": { "id": "doomgate:polished_naquadah_iron_block", "count": 4 }
+}

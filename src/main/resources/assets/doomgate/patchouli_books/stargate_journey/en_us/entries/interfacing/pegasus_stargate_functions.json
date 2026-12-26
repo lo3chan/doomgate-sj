@@ -1,0 +1,13 @@
+{
+	"name": "Pegasus Stargate Functions",
+	"icon": "doomgate:pegasus_stargate",
+	"sortnum": 6,
+	"category": "doomgate:interfacing",
+	"pages":
+	[
+		{
+			"type": "patchouli:text",
+			"text": "TODO"
+		}
+	]
+}

@@ -1,0 +1,20 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		"INI",
+		"RHR",
+		"INI"
+	],
+	
+	"key": 
+	{
+		"I": {"tag": "doomgate:naquadah_ingot"},
+		"N": {"tag": "doomgate:refined_naquadah"},
+		"R": { "item": "minecraft:redstone" },
+		"H": { "tag": "doomgate:reaction_heater" }
+	},
+	
+	"result": { "id": "doomgate:reaction_chamber", "count": 1 }
+}

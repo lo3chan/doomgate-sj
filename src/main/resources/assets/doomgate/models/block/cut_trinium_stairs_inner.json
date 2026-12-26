@@ -1,0 +1,9 @@
+{
+	"parent": "minecraft:block/inner_stairs",
+	"textures":
+	{
+		"bottom": "doomgate:block/cut_trinium_block",
+		"side": "doomgate:block/cut_trinium_block",
+		"top": "doomgate:block/cut_trinium_block"
+	}
+}

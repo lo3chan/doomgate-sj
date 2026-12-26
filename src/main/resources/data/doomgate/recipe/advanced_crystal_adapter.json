@@ -1,0 +1,22 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		" CS",
+		"NTR",
+		"WN "
+	],
+	
+	"key": 
+	{
+		"S": { "item": "doomgate:advanced_control_crystal" },
+		"W": { "item": "doomgate:naquadah_wire" },
+		"N": { "tag": "doomgate:naquadah_ingot" },
+		"T": { "item": "minecraft:redstone_torch" },
+		"R": { "item": "minecraft:repeater" },
+		"C": { "item": "minecraft:comparator" }
+	},
+	
+	"result": { "id": "doomgate:advanced_crystal_adapter", "count": 1 }
+}

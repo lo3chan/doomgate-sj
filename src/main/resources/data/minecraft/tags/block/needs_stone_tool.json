@@ -1,24 +1,24 @@
 {
   "replace": false,
   "values": [
-    "sgjourney:sandstone_with_lapis",
-    "sgjourney:sandstone_with_gold",
-    "sgjourney:sandstone_hieroglyphs",
-    "sgjourney:sandstone_switch",
-    "sgjourney:sandstone_symbol",
-    "sgjourney:sandstone_cartouche",
+    "doomgate:sandstone_with_lapis",
+    "doomgate:sandstone_with_gold",
+    "doomgate:sandstone_hieroglyphs",
+    "doomgate:sandstone_switch",
+    "doomgate:sandstone_symbol",
+    "doomgate:sandstone_cartouche",
 
-    "sgjourney:red_sandstone_with_lapis",
-    "sgjourney:red_sandstone_with_gold",
-	"sgjourney:red_sandstone_glyphs",
-	"sgjourney:red_sandstone_switch",
-    "sgjourney:red_sandstone_symbol",
-    "sgjourney:red_sandstone_cartouche",
+    "doomgate:red_sandstone_with_lapis",
+    "doomgate:red_sandstone_with_gold",
+	"doomgate:red_sandstone_glyphs",
+	"doomgate:red_sandstone_switch",
+    "doomgate:red_sandstone_symbol",
+    "doomgate:red_sandstone_cartouche",
 
-    "sgjourney:stone_symbol",
-    "sgjourney:stone_cartouche",
+    "doomgate:stone_symbol",
+    "doomgate:stone_cartouche",
 	
-	"sgjourney:transceiver"
+	"doomgate:transceiver"
 		
   ]
 }

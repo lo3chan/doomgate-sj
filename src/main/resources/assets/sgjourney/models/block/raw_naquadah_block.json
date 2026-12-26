@@ -1,6 +1,0 @@
-{
-    "parent": "block/cube_all",
-    "textures": {
-        "all": "sgjourney:block/raw_naquadah_block"
-    }
-}

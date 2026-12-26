@@ -1,0 +1,11 @@
+{
+	"parent": "item/generated",
+	"textures": 
+	{
+		"layer0": "doomgate:item/naquadah_power_cell"
+	},
+	"overrides":
+	[
+		{ "predicate": { "doomgate:liquid_naquadah": 0.01 }, "model": "doomgate:item/naquadah_power_cell_filled" }
+	]
+}

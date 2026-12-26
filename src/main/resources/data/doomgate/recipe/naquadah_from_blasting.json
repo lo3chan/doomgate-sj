@@ -1,0 +1,7 @@
+{
+	"type": "minecraft:blasting",
+	"ingredient": { "item": "doomgate:pure_naquadah" },
+	"result": { "id": "doomgate:naquadah" },
+	"experience": 1.0,
+	"cookingtime": 600
+}

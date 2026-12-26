@@ -2,7 +2,7 @@
 	"replace": false,
 	"values":
 	[
-		"#sgjourney:tools/gravers",
-		"#sgjourney:tools/energy_weapons"
+		"#doomgate:tools/gravers",
+		"#doomgate:tools/energy_weapons"
 	]
 }

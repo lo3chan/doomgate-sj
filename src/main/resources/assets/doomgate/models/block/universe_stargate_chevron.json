@@ -1,0 +1,9 @@
+{
+	"loader": "neoforge:obj",
+	"model": "doomgate:models/block/universe_stargate_chevron.obj",
+	"textures":
+	{
+		"particle": "doomgate:item/universe_stargate_chevron"
+	},
+	"flip_v": true
+}

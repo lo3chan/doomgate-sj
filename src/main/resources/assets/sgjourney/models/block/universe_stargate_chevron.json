@@ -1,9 +1,0 @@
-{
-	"loader": "neoforge:obj",
-	"model": "sgjourney:models/block/universe_stargate_chevron.obj",
-	"textures":
-	{
-		"particle": "sgjourney:item/universe_stargate_chevron"
-	},
-	"flip_v": true
-}

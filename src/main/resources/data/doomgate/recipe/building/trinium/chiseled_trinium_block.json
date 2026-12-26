@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "building",
+	"pattern":
+	[
+		"S",
+		"S"
+	],
+	"key":
+	{
+		"S": { "item": "doomgate:polished_trinium_slab" }
+	},
+	"result": { "id": "doomgate:chiseled_trinium_block" }
+}

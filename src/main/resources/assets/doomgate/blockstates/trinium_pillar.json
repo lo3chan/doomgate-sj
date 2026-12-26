@@ -1,0 +1,21 @@
+
+{
+	"variants":
+	{
+		"axis=x":
+		{
+			"model": "doomgate:block/trinium_pillar_horizontal",
+			"x": 90,
+			"y": 90
+		},
+		"axis=y":
+		{
+			"model": "doomgate:block/trinium_pillar"
+		},
+		"axis=z":
+		{
+			"model": "doomgate:block/trinium_pillar_horizontal",
+			"x": 90
+		}
+	}
+}

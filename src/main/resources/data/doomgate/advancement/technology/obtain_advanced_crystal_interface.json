@@ -1,0 +1,43 @@
+{
+	"parent": "doomgate:technology/obtain_advanced_crystal",
+	"display": 
+	{
+		"icon": 
+		{
+			"id": "doomgate:advanced_crystal_interface"
+		},
+		"title": 
+		{
+			"translate": "advancements.doomgate.technology.obtain_advanced_crystal_interface.title"
+		},
+		"description": 
+		{
+			"translate": "advancements.doomgate.technology.obtain_advanced_crystal_interface.description"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": true,
+		"hidden": false,
+		"background": "doomgate:textures/gui/advancements/backgrounds/sandstone_hieroglyphs.png"
+	},
+	"criteria": 
+	{
+		"got_advanced_crystal_interface": 
+		{
+			"trigger": "minecraft:inventory_changed",
+			"conditions": 
+			{
+				"items":
+				[
+          			{"items":["doomgate:advanced_crystal_interface"]}
+        		]
+			}
+		}
+	},
+	"requirements": 
+	[
+		[
+			"got_advanced_crystal_interface"
+		]
+	]
+}

@@ -1,0 +1,9 @@
+{
+	"parent": "minecraft:block/stairs",
+	"textures":
+	{
+		"bottom": "doomgate:block/smooth_trinium_block",
+		"side": "doomgate:block/smooth_trinium_block",
+		"top": "doomgate:block/smooth_trinium_block"
+	}
+}

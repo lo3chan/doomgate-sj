@@ -1,0 +1,7 @@
+{
+	"name": "galaxy.doomgate.kaliem",
+	"type": "doomgate:medium_galaxy",
+	"default_symbols": "doomgate:galaxy_kaliem",
+	"symbol_prefix": 26,
+	"point_of_origin_table": "doomgate:galaxy_kaliem"
+}

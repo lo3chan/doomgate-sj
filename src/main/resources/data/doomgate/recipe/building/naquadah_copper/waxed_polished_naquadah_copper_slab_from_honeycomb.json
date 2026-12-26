@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "building",
+	"group": "waxed_polished_naquadah_copper_slab",
+	"ingredients":
+	[
+		{ "item": "doomgate:polished_naquadah_copper_slab" },
+		{ "item": "minecraft:honeycomb" }
+	],
+	"result": { "id": "doomgate:waxed_polished_naquadah_copper_slab" }
+}

@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "building",
+	"pattern":
+	[
+		"S",
+		"S"
+	],
+	"key":
+	{
+		"S": { "item": "doomgate:cut_trinium_slab" }
+	},
+	"result": { "id": "doomgate:trinium_pillar" }
+}

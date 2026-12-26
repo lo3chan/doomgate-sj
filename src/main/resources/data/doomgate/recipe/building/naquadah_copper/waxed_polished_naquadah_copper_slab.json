@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "building",
+	"group": "waxed_polished_naquadah_copper_slab",
+	"pattern":
+	[
+		"BBB"
+	],
+	"key":
+	{
+		"B":
+		{
+			"item": "doomgate:waxed_polished_naquadah_copper_block"
+		}
+	},
+	"result": { "id": "doomgate:waxed_polished_naquadah_copper_slab", "count": 6 }
+}

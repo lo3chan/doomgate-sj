@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "building",
+	"group": "waxed_cut_naquadah_copper_stairs",
+	"ingredients":
+	[
+		{ "item": "doomgate:cut_naquadah_copper_stairs" },
+		{ "item": "minecraft:honeycomb" }
+	],
+	"result": { "id": "doomgate:waxed_cut_naquadah_copper_stairs" }
+}

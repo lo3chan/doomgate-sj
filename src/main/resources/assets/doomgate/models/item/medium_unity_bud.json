@@ -1,0 +1,14 @@
+  {
+  "parent": "doomgate:item/unity_bud",
+  "textures":
+  {
+    "layer0": "doomgate:block/medium_unity_bud"
+  },
+  "display":
+  {
+    "fixed":
+    {
+      "translation": [ 0, 6, 0 ]
+    }
+  }
+}

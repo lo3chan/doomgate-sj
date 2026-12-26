@@ -1,0 +1,43 @@
+{
+	"parent": "doomgate:technology/obtain_naquadah_alloy",
+	"display": 
+	{
+		"icon": 
+		{
+			"id": "doomgate:iron_iris"
+		},
+		"title": 
+		{
+			"translate": "advancements.doomgate.technology.obtain_iris.title"
+		},
+		"description": 
+		{
+			"translate": "advancements.doomgate.technology.obtain_iris.description"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": true,
+		"hidden": false,
+		"background": "doomgate:textures/gui/advancements/backgrounds/sandstone_hieroglyphs.png"
+	},
+	"criteria": 
+	{
+		"got_iris":
+		{
+			"trigger": "minecraft:inventory_changed",
+			"conditions": 
+			{
+				"items":
+				[
+					{"items": "#doomgate:iris"}
+        		]
+			}
+		}
+	},
+	"requirements": 
+	[
+		[
+			"got_iris"
+		]
+	]
+}

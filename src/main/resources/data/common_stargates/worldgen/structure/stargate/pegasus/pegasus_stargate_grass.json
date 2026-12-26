@@ -1,7 +1,7 @@
 {
-	"type": "sgjourney:common_stargate",
+	"type": "doomgate:common_stargate",
 	
-	"start_pool": "sgjourney:stargate/pegasus/pegasus_stargate",
+	"start_pool": "doomgate:stargate/pegasus/pegasus_stargate",
 	
 	"size": 1,
 	

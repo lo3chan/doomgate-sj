@@ -1,0 +1,13 @@
+{
+	"name": "Basic Interface",
+	"icon": "doomgate:basic_interface",
+	"sortnum": 1,
+	"category": "doomgate:interfacing",
+	"pages":
+	[
+		{
+			"type": "patchouli:text",
+			"text": "TODO"
+		}
+	]
+}

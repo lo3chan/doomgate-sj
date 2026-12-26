@@ -2,9 +2,9 @@
 	"replace": false,
 	"values":
 	[
-		"sgjourney:naquadah_rod",
-		"sgjourney:naquadah_copper_rod",
-		"sgjourney:naquadah_iron_rod",
-		"sgjourney:trinium_rod"
+		"doomgate:naquadah_rod",
+		"doomgate:naquadah_copper_rod",
+		"doomgate:naquadah_iron_rod",
+		"doomgate:trinium_rod"
 	]
 }

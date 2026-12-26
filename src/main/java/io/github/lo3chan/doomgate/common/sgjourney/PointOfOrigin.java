@@ -1,0 +1,90 @@
+package io.github.lo3chan.doomgate.common.sgjourney;
+
+import com.mojang.serialization.Codec;
+import com.mojang.serialization.codecs.RecordCodecBuilder;
+import net.minecraft.core.Registry;
+import net.minecraft.core.RegistryAccess;
+import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.MutableComponent;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.MinecraftServer;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.level.Level;
+import io.github.lo3chan.doomgate.StargateJourney;
+import io.github.lo3chan.doomgate.client.resourcepack.symbols.ClientPointOfOrigin;
+import io.github.lo3chan.doomgate.common.data.Universe;
+import io.github.lo3chan.doomgate.common.misc.Conversion;
+import org.jetbrains.annotations.NotNull;
+
+import javax.annotation.Nullable;
+import java.util.List;
+
+public record PointOfOrigin(ResourceKey<ClientPointOfOrigin> clientPointOfOrigin, List<WeightedTable> pointOfOriginTables)
+{
+	public static final ResourceLocation UNIVERSAL_LOCATION = StargateJourney.sgjourneyLocation("universal");
+	
+	public static final ResourceLocation POINT_OF_ORIGIN_LOCATION = StargateJourney.sgjourneyLocation("point_of_origin");
+	public static final ResourceKey<Registry<PointOfOrigin>> REGISTRY_KEY = ResourceKey.createRegistryKey(POINT_OF_ORIGIN_LOCATION);
+	public static final Codec<ResourceKey<PointOfOrigin>> RESOURCE_KEY_CODEC = ResourceKey.codec(REGISTRY_KEY);
+	
+	public static final Codec<PointOfOrigin> CODEC = RecordCodecBuilder.create(instance -> instance.group(
+			ClientPointOfOrigin.RESOURCE_KEY_CODEC.fieldOf("client_point_of_origin").forGetter(pointOfOrigin -> pointOfOrigin.clientPointOfOrigin),
+			WeightedTable.CODEC.listOf().optionalFieldOf("point_of_origin_tables", List.of()).forGetter(pointOfOrigin -> pointOfOrigin.pointOfOriginTables)
+	).apply(instance, PointOfOrigin::new));
+	
+	@Override
+	public @NotNull String toString()
+	{
+		return clientPointOfOrigin.location().toString();
+	}
+	
+	public static ResourceKey<PointOfOrigin> defaultPointOfOrigin()
+	{
+		return Conversion.locationToPointOfOrigin(UNIVERSAL_LOCATION);
+	}
+	
+	public static boolean isValid(MinecraftServer server, ResourceKey<PointOfOrigin> pointOfOrigin)
+	{
+		if(pointOfOrigin == null)
+			return false;
+		
+		RegistryAccess registries = server.registryAccess();
+		Registry<PointOfOrigin> pointOfOriginRegistry = registries.registryOrThrow(PointOfOrigin.REGISTRY_KEY);
+		
+		return pointOfOriginRegistry.containsKey(pointOfOrigin);
+	}
+	
+	public static ResourceKey<PointOfOrigin> fromDimension(MinecraftServer server, ResourceKey<Level> dimension)
+	{
+		return Universe.get(server).getPointOfOrigin(dimension);
+	}
+	
+	public static ResourceKey<PointOfOrigin> randomPointOfOrigin(@Nullable ServerLevel level)
+	{
+		if(level == null)
+			return defaultPointOfOrigin();
+		
+		return Universe.get(level).getRandomPointOfOriginFromDimension(level);
+	}
+	
+	public static ResourceKey<PointOfOrigin> randomPointOfOrigin(MinecraftServer server, ResourceKey<Level> dimension)
+	{
+		return randomPointOfOrigin(server.getLevel(dimension));
+	}
+	
+	public static MutableComponent makeComponent(@Nullable ResourceKey<PointOfOrigin> pointOfOrigin)
+	{
+		return Component.literal(pointOfOrigin != null ? pointOfOrigin.location().toString() : "-");
+	}
+	
+	
+	
+	public record WeightedTable(ResourceKey<PointOfOriginTable> table, int weight)
+	{
+		public static final Codec<WeightedTable> CODEC = RecordCodecBuilder.create(instance -> instance.group(
+			PointOfOriginTable.RESOURCE_KEY_CODEC.fieldOf("table").forGetter(table -> table.table),
+			Codec.intRange(1, Integer.MAX_VALUE).fieldOf("weight").forGetter(table -> table.weight)
+		).apply(instance, WeightedTable::new));
+	}
+}

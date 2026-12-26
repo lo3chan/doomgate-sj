@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		"ICI",
+		"ETE",
+		"IOI"
+	],
+	"key":
+	{
+		"I": { "item": "minecraft:gold_ingot" },
+		"O": { "item": "doomgate:control_crystal" },
+		"C": { "item": "doomgate:communication_crystal" },
+		"E": { "item": "minecraft:emerald" },
+		"T": { "item": "minecraft:red_terracotta" }
+	},
+	"result": { "id": "doomgate:goauld_ring_panel" }
+}

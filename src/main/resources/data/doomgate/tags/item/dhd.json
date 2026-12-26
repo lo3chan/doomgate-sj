@@ -1,0 +1,12 @@
+{
+	"replace": false,
+	"values":
+	[
+		"doomgate:universe_dhd",
+		"doomgate:milky_way_dhd",
+		"doomgate:pegasus_dhd",
+		
+		"doomgate:classic_dhd",
+		"doomgate:andromeda_dhd"
+	]
+}

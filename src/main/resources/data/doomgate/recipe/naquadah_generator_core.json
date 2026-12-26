@@ -1,0 +1,20 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		"ANA",
+		"ICI",
+		"ANA"
+	],
+	
+	"key": 
+	{
+		"A": { "tag": "doomgate:naquadah_iron_alloy" },
+		"I": { "tag": "doomgate:naquadah_ingot" },
+		"N": { "tag": "doomgate:refined_naquadah" },
+		"C": { "item": "doomgate:reaction_chamber" }
+	},
+	
+	"result": { "id": "doomgate:naquadah_generator_core", "count": 1 }
+}

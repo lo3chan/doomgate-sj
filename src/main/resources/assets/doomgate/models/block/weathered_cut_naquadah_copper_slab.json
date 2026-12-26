@@ -1,0 +1,9 @@
+{
+	"parent": "minecraft:block/slab",
+	"textures":
+	{
+		"bottom": "doomgate:block/weathered_cut_naquadah_copper_block",
+		"side": "doomgate:block/weathered_cut_naquadah_copper_block",
+		"top": "doomgate:block/weathered_cut_naquadah_copper_block"
+	}
+}

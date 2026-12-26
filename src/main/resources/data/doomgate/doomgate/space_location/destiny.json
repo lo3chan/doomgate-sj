@@ -1,0 +1,8 @@
+{
+	"point_of_origin": "doomgate:universal",
+	"symbols": "doomgate:universal",
+	"preload_stargate_structures":
+	[
+		"doomgate:has_stargate"
+	]
+}

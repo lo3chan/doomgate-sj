@@ -1,0 +1,13 @@
+{
+	"parent": "block/cube",
+	"textures":
+	{
+		"particle": "doomgate:block/classic_dhd_side",
+		"down": "doomgate:block/classic_dhd_bottom",
+		"up": "doomgate:block/classic_dhd_top",
+		"north": "doomgate:block/classic_dhd_side",
+		"east": "doomgate:block/classic_dhd_side",
+		"south": "doomgate:block/classic_dhd_side",
+		"west": "doomgate:block/classic_dhd_side"
+	}
+}

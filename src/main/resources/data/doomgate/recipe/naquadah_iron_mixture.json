@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "building",
+	"ingredients":
+	[
+		{ "item": "minecraft:raw_iron" },
+		{ "item": "doomgate:raw_naquadah" },
+		{ "item": "doomgate:raw_naquadah" },
+		{ "item": "doomgate:raw_naquadah" }
+	],
+	"result": { "id": "doomgate:naquadah_iron_mixture", "count": 4 }
+}

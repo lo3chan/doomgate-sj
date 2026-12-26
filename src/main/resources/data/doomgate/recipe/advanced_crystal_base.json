@@ -1,0 +1,20 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		" DN",
+		"BDC",
+		" DN"
+	],
+	
+	"key": 
+	{
+		"D": { "tag": "doomgate:crafting_crystal" },
+		"N": { "item": "doomgate:pure_naquadah" },
+		"C": { "item": "doomgate:crystal_base" },
+		"B": { "item": "doomgate:liquid_naquadah_bucket" }
+	},
+	
+	"result": { "id": "doomgate:advanced_crystal_base", "count": 1 }
+}

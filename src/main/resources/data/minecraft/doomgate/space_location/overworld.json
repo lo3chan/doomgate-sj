@@ -1,0 +1,11 @@
+{
+	"point_of_origin": "doomgate:terra",
+	"symbols": "doomgate:terra",
+	"point_of_origin_table": "doomgate:overworld",
+	"address_region": "doomgate:terra",
+	"preload_stargate_structures":
+	[
+		"doomgate:buried_stargate",
+		"doomgate:terra_stargate"
+	]
+}

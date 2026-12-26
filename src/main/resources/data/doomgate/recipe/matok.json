@@ -1,0 +1,21 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"pattern":
+	[
+		"  H",
+		"NR ",
+		"AN "
+	],
+	"key":
+	{
+		"H": {"item": "doomgate:jaffa_staff_head"},
+		"R": {"tag": "doomgate:naquadah_rod"},
+		"N": {"tag": "doomgate:naquadah_ingot"},
+		"A": {"item": "minecraft:amethyst_shard"}
+	},
+	"result":
+	{
+		"id": "doomgate:matok"
+	}
+}

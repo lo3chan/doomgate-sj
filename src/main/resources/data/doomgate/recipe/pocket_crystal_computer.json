@@ -1,0 +1,21 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern":
+	[
+		"NNN",
+		"GCR",
+		"NNN"
+	],
+	
+	"key": 
+	{
+		"C": { "item": "doomgate:crystal_adapter" },
+		"N": { "tag": "doomgate:naquadah_copper_alloy" },
+		"R": { "item": "minecraft:redstone" },
+		"G": { "item": "minecraft:glass_pane" }
+		
+	},
+	
+	"result": { "id": "doomgate:pocket_crystal_computer" }
+}

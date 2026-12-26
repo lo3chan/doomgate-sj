@@ -2,34 +2,34 @@
 	"replace": false,
 	"values":
 	[
-		"sgjourney:universe_stargate",
-		"sgjourney:universe_ring",
-		"sgjourney:universe_shielding",
-		"sgjourney:universe_dhd",
+		"doomgate:universe_stargate",
+		"doomgate:universe_ring",
+		"doomgate:universe_shielding",
+		"doomgate:universe_dhd",
 
-		"sgjourney:milky_way_stargate",
-		"sgjourney:milky_way_ring",
-		"sgjourney:milky_way_shielding",
-		"sgjourney:milky_way_dhd",
+		"doomgate:milky_way_stargate",
+		"doomgate:milky_way_ring",
+		"doomgate:milky_way_shielding",
+		"doomgate:milky_way_dhd",
 
-		"sgjourney:pegasus_stargate",
-		"sgjourney:pegasus_ring",
-		"sgjourney:pegasus_shielding",
-		"sgjourney:pegasus_dhd",
+		"doomgate:pegasus_stargate",
+		"doomgate:pegasus_ring",
+		"doomgate:pegasus_shielding",
+		"doomgate:pegasus_dhd",
 
-		"sgjourney:classic_stargate",
-		"sgjourney:classic_ring",
-		"sgjourney:classic_shielding",
-		"sgjourney:classic_dhd",
+		"doomgate:classic_stargate",
+		"doomgate:classic_ring",
+		"doomgate:classic_shielding",
+		"doomgate:classic_dhd",
 
-		"sgjourney:tollan_stargate",
-		"sgjourney:tollan_ring",
+		"doomgate:tollan_stargate",
+		"doomgate:tollan_ring",
 		
-		"sgjourney:andromeda_stargate",
-		"sgjourney:andromeda_ring",
-		"sgjourney:andromeda_dhd",
+		"doomgate:andromeda_stargate",
+		"doomgate:andromeda_ring",
+		"doomgate:andromeda_dhd",
 
-		"sgjourney:goauld_transport_rings",
-		"sgjourney:zpm_hub"
+		"doomgate:goauld_transport_rings",
+		"doomgate:zpm_hub"
 	]
 }

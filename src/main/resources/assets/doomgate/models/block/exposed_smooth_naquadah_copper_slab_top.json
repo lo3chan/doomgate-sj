@@ -1,0 +1,9 @@
+{
+	"parent": "minecraft:block/slab_top",
+	"textures":
+	{
+		"bottom": "doomgate:block/exposed_smooth_naquadah_copper_block",
+		"side": "doomgate:block/exposed_smooth_naquadah_copper_block",
+		"top": "doomgate:block/exposed_smooth_naquadah_copper_block"
+	}
+}

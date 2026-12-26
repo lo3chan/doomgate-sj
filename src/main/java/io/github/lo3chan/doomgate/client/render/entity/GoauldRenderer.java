@@ -1,0 +1,35 @@
+package io.github.lo3chan.doomgate.client.render.entity;
+
+import net.minecraft.client.renderer.entity.MobRenderer;
+import io.github.lo3chan.doomgate.client.Layers;
+import io.github.lo3chan.doomgate.client.models.entity.GoauldModel;
+
+import net.minecraft.client.renderer.entity.EntityRendererProvider;
+import net.minecraft.resources.ResourceLocation;
+import io.github.lo3chan.doomgate.StargateJourney;
+import io.github.lo3chan.doomgate.common.entities.Goauld;
+
+public class GoauldRenderer extends MobRenderer<Goauld, GoauldModel<Goauld>>
+{
+	private static final ResourceLocation LARVA_LOCATION = StargateJourney.sgjourneyLocation("textures/entity/goauld/goauld_larva.png");
+	private static final ResourceLocation ADULT_LOCATION = StargateJourney.sgjourneyLocation("textures/entity/goauld/goauld.png");
+	
+	public GoauldRenderer(EntityRendererProvider.Context context)
+	{
+		super(context, new GoauldModel<>(context.bakeLayer(Layers.GOAULD)), 0.3F);
+	}
+	
+	@Override
+	protected float getFlipDegrees(Goauld goauld) {
+		return 180.0F;
+	}
+	   
+	@Override
+	public ResourceLocation getTextureLocation(Goauld goauld) 
+	{
+		if(goauld.isBaby())
+			return LARVA_LOCATION;
+		else
+			return ADULT_LOCATION;
+	}
+}

@@ -1,0 +1,41 @@
+{
+	"parent": "doomgate:adventure/intergalactic_travel",
+	"display": 
+	{
+		"icon": 
+		{
+			"id": "doomgate:pegasus_stargate"
+		},
+		"title": 
+		{
+			"translate": "advancements.doomgate.adventure.visit_pegasus.title"
+		},
+		"description": 
+		{
+			"translate": "advancements.doomgate.adventure.visit_pegasus.description"
+		},
+		"frame": "challenge",
+		"show_toast": false,
+		"announce_to_chat": true,
+		"hidden": true,
+		"background": "doomgate:textures/gui/advancements/backgrounds/sandstone_hieroglyphs.png"
+	},
+	"criteria": 
+	{
+		"used_stargate": 
+		{
+			"trigger": "doomgate:stargate_wormhole_travel",
+			"conditions":
+			{
+				"connection_type": "intergalactic",
+				"to_galaxy": "doomgate:pegasus"
+			}
+		}
+	},
+	"requirements": 
+	[
+		[
+			"used_stargate"
+		]
+	]
+}

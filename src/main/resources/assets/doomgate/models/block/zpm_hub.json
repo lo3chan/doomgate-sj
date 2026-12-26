@@ -1,0 +1,13 @@
+{
+	"parent": "minecraft:block/cube",
+	"textures":
+	{
+		"particle": "minecraft:block/orange_terracotta",
+		"up": "doomgate:block/zpm_hub_top",
+		"down": "doomgate:block/zpm_hub_bottom",
+		"east": "doomgate:block/zpm_hub_side",
+		"north": "doomgate:block/zpm_hub_side",
+		"south": "doomgate:block/zpm_hub_side",
+		"west": "doomgate:block/zpm_hub_side"
+	}
+}

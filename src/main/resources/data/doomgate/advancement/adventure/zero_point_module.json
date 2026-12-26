@@ -1,0 +1,43 @@
+{
+	"parent": "doomgate:adventure/use_stargate",
+	"display": 
+	{
+		"icon": 
+		{
+			"id": "doomgate:zero_point_module"
+		},
+		"title": 
+		{
+			"translate": "advancements.doomgate.adventure.zero_point_module.title"
+		},
+		"description": 
+		{
+			"translate": "advancements.doomgate.adventure.zero_point_module.description"
+		},
+		"frame": "challenge",
+		"show_toast": false,
+		"announce_to_chat": true,
+		"hidden": false,
+		"background": "doomgate:textures/gui/advancements/backgrounds/sandstone_hieroglyphs.png"
+	},
+	"criteria": 
+	{
+		"got_zero_point_module": 
+		{
+			"trigger": "minecraft:inventory_changed",
+			"conditions": 
+			{
+				"items":
+				[
+          			{"items":["doomgate:zero_point_module"]}
+        		]
+			}
+		}
+	},
+	"requirements": 
+	[
+		[
+			"got_zero_point_module"
+		]
+	]
+}

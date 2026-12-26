@@ -1,0 +1,8 @@
+{
+	"name": "galaxy.doomgate.milky_way",
+	"type": "doomgate:medium_galaxy",
+	"default_symbols": "doomgate:galaxy_milky_way",
+	"symbol_prefix": 1,
+	"point_of_origin_table": "doomgate:galaxy_milky_way",
+	"can_generate_address_regions": true
+}

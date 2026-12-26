@@ -1,0 +1,9 @@
+{
+	"variants":
+	{
+		"":
+		{
+			"model": "doomgate:block/heavy_liquid_naquadah"
+		}
+	}
+}
