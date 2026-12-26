@@ -36,11 +36,7 @@ public class DoomgateEmiPlugin implements EmiPlugin
 
 		Minecraft minecraft = Minecraft.getInstance();
 		RecipeManager recipeManager = registry.getRecipeManager();
-		if(recipeManager == null)
-			return;
-		HolderLookup.Provider registryAccess = minecraft.level != null ? minecraft.level.registryAccess() : null;
-		if(registryAccess == null)
-			return;
+		HolderLookup.Provider registryAccess = minecraft.level.registryAccess();
 
 		// Crystallizer
 		for(RecipeHolder<CrystallizingRecipe.Crystallizer> holder : recipeManager.getAllRecipesFor(RecipeTypeInit.CRYSTALLIZING_TYPE.get()))
