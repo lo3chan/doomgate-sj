@@ -17,16 +17,16 @@ SPDX-License-Identifier: CC-BY-NC-SA-4.0 — see [License and credit](#license-a
 
   (The End also has the Pegasus address `14, 30, 6, 13, 17, 23, 0`; 8-chevron extragalactic and 9-chevron direct gate addresses also work.) If `randomize_addresses` is enabled, these fixed sequences no longer apply.
 - **Kawoosh** — the lethal unstable-vortex surge phase when a gate opens. The Auto Dialer item stores an address with a kawoosh on/off toggle.
-- **Irises** — optional per-gate defense; per the rebalance the 11 iris variants are kept with remapped metals (bronze→Create zinc, steel→Galosphere palladium, naquadah→Aether zanite, naquadah_copper→Create brass, naquadah_iron→Create andesite alloy, trinium→BetterEnd thallasium; copper/iron/gold/diamond/netherite unchanged). **PENDING-VERIFY:** which iris variants actually ship in the final stripped jar.
-- **Transporters** — transport rings and controllers (`matter_projector`, Go'auld/Ancient rings, ring panel/remote) are kept and remapped per the rebalance (brass/andesite/alloy/zanite). **PENDING-VERIFY:** transporter block/recipe survival in the final stripped jar.
+- **Irises** — optional per-gate defense; per the rebalance design, the 11 iris variants would be kept with remapped metals (bronze→Create zinc, steel→Galosphere palladium, naquadah→Aether zanite, naquadah_copper→Create brass, naquadah_iron→Create andesite alloy, trinium→BetterEnd thallasium; copper/iron/gold/diamond/netherite unchanged). **PENDING-VERIFY:** which iris variants actually ship in the final stripped jar.
+- **Transporters** — transport rings and controllers (`matter_projector`, Go'auld/Ancient rings, ring panel/remote) would be kept and remapped per the rebalance design (brass/andesite/alloy/zanite). **PENDING-VERIFY:** transporter block/recipe survival in the final stripped jar.
 - **Gravers** — the 6 vanilla-tier engraving tools (wooden, stone, iron, golden, diamond, netherite) are kept for gate/cartouche engraving.
-- **Recipe browsing** — Doomgate ships an EMI plugin for the crystallizing chain (crystallizing + advanced crystallizing categories); JEI also works via Stargate Journey's JEI plugin. **PENDING-VERIFY:** final shipped EMI category set after strip.
+- **Recipe browsing** — Doomgate ships an EMI plugin for the crystallizing chain with the `crystallizing` and `advanced_crystallizing` categories only (the liquidizing categories were stripped); JEI browsing also works via Stargate Journey's JEI plugin, though its liquidizing category code may be dead post-strip. **PENDING-VERIFY:** final shipped JEI plugin/category state after P2b.
 
 ## What's NOT in
 
 - **Planet dimensions** — the 9 Stargate Journey planet dimensions (and their biomes, sky effects, and worldgen) are removed. Surviving gates target the **Overworld, Nether, and End**. Any other loaded dimension (for example from another mod) receives an auto-generated address region through the default fallback path; gates can dial across any loaded dimension that has a region and a gate.
 - **Mobs** — all 7 Stargate Journey entity types (Goa'uld, Jaffa, Human, Mastadge, Abydos lizard, and projectiles) are removed, along with their spawners, drops, and capabilities.
-- **Weapons and armor** — staff weapons, trinium arrows, swords, and all 19 armor sets are removed. Only the 6 vanilla-tier gravers remain.
+- **Weapons and armor** — staff weapons, trinium arrows, swords, and all 19 armor pieces (5 material sets: 4 each of naquadah, trinium, jaffa, and system_lord armor, plus jackal/falcon helmets and the personal shield emitter) are removed. Only the 6 vanilla-tier gravers remain.
 - **Ores and materials** — naquadah, naquadria, and trinium ores/items/blocks/fluids, naquadah generators/liquidizers/cables/ZPM tech, and their recipes are removed. Gate-critical recipes use substituted materials:
 
   | Removed Stargate Journey material | Replacement |
@@ -51,9 +51,11 @@ Proposed rebalanced first gate pair (2 classic gates + 1 `classic_dhd`), from `S
 | Component | Direct items | Diamonds | Water |
 |---|---|---|---|
 | First pair: 2 gates + 1 Doom Dialer | **465** direct items (~577 raw-harvest decomposed) | **27** | **2,500 mB** |
-| Per additional gate | ~225 direct items | 13 | ~1,250 mB |
-| Doom Dialer (`classic_dhd`) | ~15 direct items | 1 | — |
+| Per additional gate | ~225 direct items | 13 | ~1,200 mB marginal |
+| Doom Dialer (`classic_dhd`) | ~15 direct items | 1 | 100 mB (comm crystal) |
 | One-time crystal works (`reaction_chamber` + `crystallizer`) | 17 items (excluded from pair consumables) | — | 8 zanite + 3 polished rose quartz + 2 water buckets + 1 andesite alloy + 2 redstone + 1 blaze powder |
+
+The 2,500 mB pair total is 25 crystal crafts (2 × 1,200 mB for the gates + 100 mB for the Dialer's comm crystal), i.e. ~1,250 mB/gate pair average; a marginal gate needs 12 crystals = 1,200 mB. The one-time crystallizer works' 2 water buckets are separate and excluded from pair consumables.
 
 The chain is mid-game tier: Create brass/polished rose quartz, Aether ambrosium/zanite, and vanilla diamonds; no End/BetterEnd/Galosphere material is needed for the first pair (only optional late-tier irises use thallasium/palladium).
 
