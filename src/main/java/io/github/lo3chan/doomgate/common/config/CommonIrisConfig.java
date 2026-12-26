@@ -14,10 +14,10 @@ public class CommonIrisConfig
 	public static ModConfigSpec.IntValue diamond_iris_durability;
 	public static ModConfigSpec.IntValue netherite_iris_durability;
 	
-	public static ModConfigSpec.IntValue naquadah_iris_durability;
-	public static ModConfigSpec.IntValue naquadah_copper_alloy_iris_durability;
-	public static ModConfigSpec.IntValue naquadah_iron_alloy_iris_durability;
-	public static ModConfigSpec.IntValue trinium_iris_durability;
+	public static ModConfigSpec.IntValue zanite_iris_durability;
+	public static ModConfigSpec.IntValue brass_alloy_iris_durability;
+	public static ModConfigSpec.IntValue andesite_alloy_iris_durability;
+	public static ModConfigSpec.IntValue thallasium_iris_durability;
 
 	public static ModConfigSpec.IntValue bronze_iris_durability;
 	public static ModConfigSpec.IntValue steel_iris_durability;
@@ -58,21 +58,21 @@ public class CommonIrisConfig
 		
 		
 		
-		naquadah_iris_durability = server
-				.comment("Durability of the Naquadah Iris")
-				.defineInRange("server.naquadah_iris_durability", 4_096, 1, Integer.MAX_VALUE);
+		zanite_iris_durability = server
+				.comment("Durability of the Zanite Iris")
+				.defineInRange("server.zanite_iris_durability", 4_096, 1, Integer.MAX_VALUE);
 		
-		naquadah_copper_alloy_iris_durability = server
-				.comment("Durability of the Naquadah-Copper Alloy Iris")
-				.defineInRange("server.naquadah_copper_alloy_iris_durability", 8_192, 1, Integer.MAX_VALUE);
+		brass_alloy_iris_durability = server
+				.comment("Durability of the Brass Alloy Iris")
+				.defineInRange("server.brass_alloy_iris_durability", 8_192, 1, Integer.MAX_VALUE);
 		
-		naquadah_iron_alloy_iris_durability = server
-				.comment("Durability of the Naquadah-Iron Alloy Iris")
-				.defineInRange("server.naquadah_iron_alloy_iris_durability", 8_192, 1, Integer.MAX_VALUE);
+		andesite_alloy_iris_durability = server
+				.comment("Durability of the Andesite Alloy Iris")
+				.defineInRange("server.andesite_alloy_iris_durability", 8_192, 1, Integer.MAX_VALUE);
 		
-		trinium_iris_durability = server
-				.comment("Durability of the Trinium Iris")
-				.defineInRange("server.trinium_iris_durability", 16_384, 1, Integer.MAX_VALUE);
+		thallasium_iris_durability = server
+				.comment("Durability of the Thallasium Iris")
+				.defineInRange("server.thallasium_iris_durability", 16_384, 1, Integer.MAX_VALUE);
 		
 		
 		

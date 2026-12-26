@@ -166,10 +166,10 @@ public class TabInit
 					items.accept(ItemInit.DIAMOND_IRIS.get());
 					items.accept(ItemInit.NETHERITE_IRIS.get());
 					
-					items.accept(ItemInit.NAQUADAH_IRIS.get());
-					items.accept(ItemInit.NAQUADAH_COPPER_IRIS.get());
-					items.accept(ItemInit.NAQUADAH_IRON_IRIS.get());
-					items.accept(ItemInit.TRINIUM_IRIS.get());
+					items.accept(ItemInit.ZANITE_IRIS.get());
+					items.accept(ItemInit.BRASS_IRIS.get());
+					items.accept(ItemInit.ANDESITE_ALLOY_IRIS.get());
+					items.accept(ItemInit.THALLASIUM_IRIS.get());
 					
 					items.accept(ItemInit.BRONZE_IRIS.get());
 					items.accept(ItemInit.STEEL_IRIS.get());

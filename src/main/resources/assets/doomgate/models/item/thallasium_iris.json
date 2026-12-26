@@ -2,6 +2,6 @@
     "parent": "item/generated",
     "textures": 
 	{
-        "layer0": "doomgate:item/naquadah_iron_iris"
+        "layer0": "doomgate:item/thallasium_iris"
     }
 }

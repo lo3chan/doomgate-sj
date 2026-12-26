@@ -8,19 +8,19 @@
 	],
 	"key": {
 		"I": {
-			"item": "betterend:thallasium_ingot"
+			"item": "aether:zanite_gemstone"
 		},
 		"S": {
 			"item": "doomgate:stargate_shielding_ring"
 		}
 	},
 	"result": {
-		"id": "doomgate:trinium_iris"
+		"id": "doomgate:zanite_iris"
 	},
 	"neoforge:conditions": [
 		{
 			"type": "neoforge:mod_loaded",
-			"modid": "betterend"
+			"modid": "aether"
 		}
 	]
 }

@@ -22,10 +22,10 @@ public class StargateIrisItem extends Item
 	public static final ResourceLocation DIAMOND_IRIS = StargateJourney.sgjourneyLocation("textures/entity/stargate/iris/diamond_iris.png");
 	public static final ResourceLocation NETHERITE_IRIS = StargateJourney.sgjourneyLocation("textures/entity/stargate/iris/netherite_iris.png");
 	// Stargate Journey Materials
-	public static final ResourceLocation NAQUADAH_IRIS = StargateJourney.sgjourneyLocation("textures/entity/stargate/iris/naquadah_iris.png");
-	public static final ResourceLocation NAQUADAH_COPPER_ALLOY_IRIS = StargateJourney.sgjourneyLocation("textures/entity/stargate/iris/naquadah_copper_alloy_iris.png");
-	public static final ResourceLocation NAQUADAH_IRON_ALLOY_IRIS = StargateJourney.sgjourneyLocation("textures/entity/stargate/iris/naquadah_iron_alloy_iris.png");
-	public static final ResourceLocation TRINIUM_IRIS = StargateJourney.sgjourneyLocation("textures/entity/stargate/iris/trinium_iris.png");
+	public static final ResourceLocation ZANITE_IRIS = StargateJourney.sgjourneyLocation("textures/entity/stargate/iris/zanite_iris.png");
+	public static final ResourceLocation BRASS_ALLOY_IRIS = StargateJourney.sgjourneyLocation("textures/entity/stargate/iris/brass_alloy_iris.png");
+	public static final ResourceLocation ANDESITE_ALLOY_IRIS = StargateJourney.sgjourneyLocation("textures/entity/stargate/iris/andesite_alloy_iris.png");
+	public static final ResourceLocation THALLASIUM_IRIS = StargateJourney.sgjourneyLocation("textures/entity/stargate/iris/thallasium_iris.png");
 	// Modded Materials
 	public static final ResourceLocation BRONZE_IRIS = StargateJourney.sgjourneyLocation("textures/entity/stargate/iris/bronze_iris.png");
 	public static final ResourceLocation STEEL_IRIS = StargateJourney.sgjourneyLocation("textures/entity/stargate/iris/steel_iris.png");

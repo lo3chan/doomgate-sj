@@ -8,19 +8,19 @@
 	],
 	"key": {
 		"I": {
-			"item": "aether:zanite_gemstone"
+			"item": "create:andesite_alloy"
 		},
 		"S": {
 			"item": "doomgate:stargate_shielding_ring"
 		}
 	},
 	"result": {
-		"id": "doomgate:naquadah_iris"
+		"id": "doomgate:andesite_alloy_iris"
 	},
 	"neoforge:conditions": [
 		{
 			"type": "neoforge:mod_loaded",
-			"modid": "aether"
+			"modid": "create"
 		}
 	]
 }

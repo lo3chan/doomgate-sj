@@ -8,19 +8,19 @@
 	],
 	"key": {
 		"I": {
-			"item": "create:andesite_alloy"
+			"item": "betterend:thallasium_ingot"
 		},
 		"S": {
 			"item": "doomgate:stargate_shielding_ring"
 		}
 	},
 	"result": {
-		"id": "doomgate:naquadah_iron_iris"
+		"id": "doomgate:thallasium_iris"
 	},
 	"neoforge:conditions": [
 		{
 			"type": "neoforge:mod_loaded",
-			"modid": "create"
+			"modid": "betterend"
 		}
 	]
 }

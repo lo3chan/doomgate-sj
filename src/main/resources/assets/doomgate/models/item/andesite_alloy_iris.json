@@ -2,6 +2,6 @@
     "parent": "item/generated",
     "textures": 
 	{
-        "layer0": "doomgate:item/naquadah_copper_iris"
+        "layer0": "doomgate:item/andesite_alloy_iris"
     }
 }

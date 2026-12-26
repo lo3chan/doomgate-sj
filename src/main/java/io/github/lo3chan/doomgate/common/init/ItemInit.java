@@ -179,14 +179,14 @@ public class ItemInit
 	public static final DeferredItem<StargateIrisItem> NETHERITE_IRIS = ITEMS.register("netherite_iris",
 			() -> new StargateIrisItem(new Item.Properties().stacksTo(1).fireResistant(), StargateIrisItem.NETHERITE_IRIS, () -> CommonIrisConfig.netherite_iris_durability.get()));
 	
-	public static final DeferredItem<StargateIrisItem> NAQUADAH_IRIS = ITEMS.register("naquadah_iris",
-			() -> new StargateIrisItem(new Item.Properties().stacksTo(1).fireResistant(), StargateIrisItem.NAQUADAH_IRIS, () -> CommonIrisConfig.naquadah_iris_durability.get()));
-	public static final DeferredItem<StargateIrisItem> NAQUADAH_COPPER_IRIS = ITEMS.register("naquadah_copper_iris",
-			() -> new StargateIrisItem(new Item.Properties().stacksTo(1).fireResistant(), StargateIrisItem.NAQUADAH_COPPER_ALLOY_IRIS, () -> CommonIrisConfig.naquadah_copper_alloy_iris_durability.get()));
-	public static final DeferredItem<StargateIrisItem> NAQUADAH_IRON_IRIS = ITEMS.register("naquadah_iron_iris",
-			() -> new StargateIrisItem(new Item.Properties().stacksTo(1).fireResistant(), StargateIrisItem.NAQUADAH_IRON_ALLOY_IRIS, () -> CommonIrisConfig.naquadah_iron_alloy_iris_durability.get()));
-	public static final DeferredItem<StargateIrisItem> TRINIUM_IRIS = ITEMS.register("trinium_iris",
-			() -> new StargateIrisItem(new Item.Properties().stacksTo(1), StargateIrisItem.TRINIUM_IRIS, () -> CommonIrisConfig.trinium_iris_durability.get()));
+	public static final DeferredItem<StargateIrisItem> ZANITE_IRIS = ITEMS.register("zanite_iris",
+			() -> new StargateIrisItem(new Item.Properties().stacksTo(1).fireResistant(), StargateIrisItem.ZANITE_IRIS, () -> CommonIrisConfig.zanite_iris_durability.get()));
+	public static final DeferredItem<StargateIrisItem> BRASS_IRIS = ITEMS.register("brass_iris",
+			() -> new StargateIrisItem(new Item.Properties().stacksTo(1).fireResistant(), StargateIrisItem.BRASS_ALLOY_IRIS, () -> CommonIrisConfig.brass_alloy_iris_durability.get()));
+	public static final DeferredItem<StargateIrisItem> ANDESITE_ALLOY_IRIS = ITEMS.register("andesite_alloy_iris",
+			() -> new StargateIrisItem(new Item.Properties().stacksTo(1).fireResistant(), StargateIrisItem.ANDESITE_ALLOY_IRIS, () -> CommonIrisConfig.andesite_alloy_iris_durability.get()));
+	public static final DeferredItem<StargateIrisItem> THALLASIUM_IRIS = ITEMS.register("thallasium_iris",
+			() -> new StargateIrisItem(new Item.Properties().stacksTo(1), StargateIrisItem.THALLASIUM_IRIS, () -> CommonIrisConfig.thallasium_iris_durability.get()));
 
 	public static final DeferredItem<StargateIrisItem> BRONZE_IRIS = ITEMS.register("bronze_iris",
 			() -> new StargateIrisItem(new Item.Properties().stacksTo(1), StargateIrisItem.BRONZE_IRIS, () -> CommonIrisConfig.bronze_iris_durability.get()));
