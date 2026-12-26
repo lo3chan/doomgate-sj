@@ -1,12 +1,13 @@
 # Doomgate — a names-only reskin of Stargate Journey
 
-Doomgate is a **names-only reskin** of [Stargate Journey](https://github.com/Povstalec/StargateJourney) for Minecraft 1.21.1 (NeoForge). Only human-readable display text has been changed; the mod is Stargate Journey underneath.
+Doomgate is a **names-only reskin** of [Stargate Journey](https://github.com/Povstalec/StargateJourney) for Minecraft 1.21.1 (NeoForge). Display names and branding have been changed, and the mod ID was renamed to `doomgate`; the mod is Stargate Journey underneath.
 
 ## What changed
 
+- Mod ID and Java package renamed: `sgjourney` → `doomgate` / `io.github.lo3chan.doomgate` (commit 76a08b7). Resource paths and translation keys moved to the `doomgate` namespace; registry entry names were kept (e.g. `doomgate:universe_stargate`).
 - Mod display name: `Doomgate` (mod list / `neoforge.mods.toml` displayName).
 - Mod description and author credit updated in `gradle.properties`.
-- English display text (`en_us.json`, values only) reskinned:
+- English display text (`en_us.json`, values) reskinned:
   - Stargate → Doomgate (and plural)
   - DHD / Dial Home Device → Doom Dialer (and plural)
   - Chevron → Rune Locksocket (and plural/possessive forms adjusted)
@@ -14,14 +15,14 @@ Doomgate is a **names-only reskin** of [Stargate Journey](https://github.com/Pov
 
 ## What did NOT change
 
-- Mod ID remains `sgjourney` in this phase, as do all registry IDs, keys, packages, classes, mechanics, recipes, loot, textures, and models.
-- Only `en_us.json` was reskinned; other locales (`fr_fr`, `de` etc. that exist) are untouched.
-- `LICENSE.txt` and `CREDITS.txt` are preserved untouched.
+- Registry entry names (now under `doomgate:`, e.g. `doomgate:universe_stargate`), mechanics, recipes, loot, textures, and models are otherwise unchanged; only the namespace and package/class names were renamed.
+- Only `en_us.json` display values were reskinned; other locales (`fr_fr`, `de` etc. that exist) keep their original values (their keys were renamed to the `doomgate` namespace).
+- `CREDITS.txt` is preserved untouched. `LICENSE.txt` is the canonical CC BY-NC-SA 4.0 legal code plus a fork erratum (see below).
 - No texture rethemes. All gameplay, code, and assets are original Stargate Journey.
 
 ## Installation
 
-Drop the built jar into your Minecraft 1.21.1 NeoForge `mods/` folder. It replaces the original Stargate Journey jar (same internal mod ID `sgjourney` in this phase, so do not install both at once). Worlds and configs from Stargate Journey are compatible because identifiers are unchanged.
+Drop the built jar into your Minecraft 1.21.1 NeoForge `mods/` folder. Its internal mod ID is now `doomgate`, not `sgjourney`, so it does not share Stargate Journey's mod ID. Stargate Journey worlds and configs are not drop-in compatible because the registry namespace, data identifiers, and config filenames changed to `doomgate` (registry entry names within the namespace are kept).
 
 ## Building
 
@@ -35,7 +36,7 @@ The jar is produced in `build/libs/`. Run a dev server with `./gradlew runServer
 
 ## License and credit
 
-Original Stargate Journey © Povstalec (a.k.a. Woldericz_Junior), licensed under **CC BY-NC-SA 4.0** (see `LICENSE.txt`). This reskin fork is distributed under the same license, with credit to the original author. Full original credits are in `CREDITS.txt`.
+Original Stargate Journey © Povstalec (a.k.a. Woldericz_Junior), licensed under **CC BY-NC-SA 4.0** (Attribution-NonCommercial-ShareAlike 4.0 International; commercial use is not permitted). Upstream shipped a defective BY-SA deed copy as `LICENSE.txt` that omitted the NonCommercial term; this fork's `LICENSE.txt` carries a short fork erratum followed by the canonical CC BY-NC-SA 4.0 legal code, which governs the work. (CC deeds are summaries and have no legal value; the legal code is the license.) This reskin fork is distributed under the same license, with credit to the original author. Full original credits are in `CREDITS.txt`.
 
 - Original repository: https://github.com/Povstalec/StargateJourney
 - Reskin by lo3chan.
