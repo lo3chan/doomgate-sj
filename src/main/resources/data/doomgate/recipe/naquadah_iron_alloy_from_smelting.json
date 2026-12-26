@@ -1,7 +1,0 @@
-{
-	"type": "minecraft:smelting",
-	"ingredient": { "item": "doomgate:naquadah_iron_mixture" },
-	"result": { "id": "doomgate:naquadah_iron_alloy" },
-	"experience": 1.0,
-	"cookingtime": 200
-}

@@ -1,22 +1,35 @@
 {
 	"type": "doomgate:nbt_retaining_shaped_recipe",
 	"category": "misc",
-	"pattern":
-	[
+	"pattern": [
 		"CNN",
 		"AIE",
 		"CNN"
 	],
-	
-	"key": 
-	{
-		"C": { "item": "doomgate:communication_crystal" },
-		"N": { "tag": "doomgate:naquadah_ingot" },
-		"I": { "item": "doomgate:basic_interface" },
-		"E": { "item": "doomgate:energy_crystal" },
-		"A": { "item": "doomgate:crystal_adapter" }
-		
+	"key": {
+		"C": {
+			"item": "doomgate:communication_crystal"
+		},
+		"N": {
+			"item": "aether:zanite_gemstone"
+		},
+		"I": {
+			"item": "doomgate:basic_interface"
+		},
+		"E": {
+			"item": "doomgate:energy_crystal"
+		},
+		"A": {
+			"item": "doomgate:crystal_adapter"
+		}
 	},
-	
-	"result": { "id": "doomgate:crystal_interface" }
+	"result": {
+		"id": "doomgate:crystal_interface"
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "aether"
+		}
+	]
 }

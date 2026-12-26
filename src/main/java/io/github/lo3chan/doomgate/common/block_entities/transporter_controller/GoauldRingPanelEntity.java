@@ -1,4 +1,5 @@
 package io.github.lo3chan.doomgate.common.block_entities.transporter_controller;
+import io.github.lo3chan.doomgate.common.init.ItemInit;
 
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
@@ -35,7 +36,6 @@ import io.github.lo3chan.doomgate.common.config.*;
 import io.github.lo3chan.doomgate.common.data.BlockEntityList;
 import io.github.lo3chan.doomgate.common.init.BlockEntityInit;
 import io.github.lo3chan.doomgate.common.init.SoundInit;
-import io.github.lo3chan.doomgate.common.items.PowerCellItem;
 import io.github.lo3chan.doomgate.common.items.crystals.AbstractCrystalItem;
 import io.github.lo3chan.doomgate.common.items.crystals.CommunicationCrystalItem;
 import io.github.lo3chan.doomgate.common.items.crystals.CrystalCache;
@@ -96,7 +96,7 @@ public class GoauldRingPanelEntity extends TransporterControllerEntity implement
 		if(!tag.contains(ENERGY_INVENTORY, CompoundTag.TAG_COMPOUND))
 		{
 			energyStorage.setEnergyNoUpdate(energyStorage.getTrueMaxEnergyStored());
-			energyItemHandler.setStackInSlot(0, PowerCellItem.randomLiquidNaquadahSetup(CommonTechConfig.vial_capacity.get() / 3, CommonTechConfig.vial_capacity.get()));
+			energyItemHandler.setStackInSlot(0, new ItemStack(ItemInit.ENERGY_CRYSTAL.get()));
 		}
 	}
 	
@@ -846,6 +846,6 @@ public class GoauldRingPanelEntity extends TransporterControllerEntity implement
 	@Override
 	public void generateEnergyItem()
 	{
-		energyItemHandler.setStackInSlot(0, PowerCellItem.randomLiquidNaquadahSetup(CommonTechConfig.vial_capacity.get() / 3, CommonTechConfig.vial_capacity.get()));
+		energyItemHandler.setStackInSlot(0, new ItemStack(ItemInit.ENERGY_CRYSTAL.get()));
 	}
 }

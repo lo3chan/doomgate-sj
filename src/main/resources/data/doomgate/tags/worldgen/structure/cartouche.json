@@ -1,12 +1,11 @@
 {
-	"values":
-	[
-		"doomgate:cartouche/abydos_cartouche",
-		"doomgate:cartouche/chulak_cartouche_monument",
+	"values": [
 		"doomgate:cartouche/stone_cartouche_monument",
 		"doomgate:cartouche/sandstone_cartouche_monument",
 		"doomgate:cartouche/red_sandstone_cartouche_monument",
-		
-		{"id": "#common_stargates:cartouche", "required": false}
+		{
+			"id": "#common_stargates:cartouche",
+			"required": false
+		}
 	]
 }

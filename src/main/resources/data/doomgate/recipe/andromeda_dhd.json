@@ -1,23 +1,37 @@
 {
 	"type": "minecraft:crafting_shaped",
-	
-	"pattern":
-	[
+	"pattern": [
 		"BEB",
 		"ICI",
 		"NXN"
 	],
-	"key":
-	{
-		"E": {"item": "minecraft:emerald"},
-		"I": {"tag": "doomgate:naquadah_copper_alloy"},
-		"B": {"item": "minecraft:stone_button"},
-		"C": {"item": "doomgate:communication_crystal"},
-		"X": {"item": "doomgate:control_crystal"},
-		"N": {"tag": "doomgate:naquadah"}
+	"key": {
+		"E": {
+			"item": "minecraft:emerald"
+		},
+		"I": {
+			"item": "create:brass_ingot"
+		},
+		"B": {
+			"item": "minecraft:stone_button"
+		},
+		"C": {
+			"item": "doomgate:communication_crystal"
+		},
+		"X": {
+			"item": "doomgate:control_crystal"
+		},
+		"N": {
+			"item": "create:polished_rose_quartz"
+		}
 	},
-	"result":
-	{
+	"result": {
 		"id": "doomgate:andromeda_dhd"
-	}
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "create"
+		}
+	]
 }

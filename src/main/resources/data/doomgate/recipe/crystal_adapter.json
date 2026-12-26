@@ -1,22 +1,43 @@
 {
 	"type": "minecraft:crafting_shaped",
 	"category": "misc",
-	"pattern":
-	[
+	"pattern": [
 		" CS",
 		"NTR",
 		"WN "
 	],
-	
-	"key": 
-	{
-		"S": { "item": "doomgate:control_crystal" },
-		"W": { "item": "doomgate:naquadah_wire" },
-		"N": { "tag": "doomgate:naquadah_ingot" },
-		"T": { "item": "minecraft:redstone_torch" },
-		"R": { "item": "minecraft:repeater" },
-		"C": { "item": "minecraft:comparator" }
+	"key": {
+		"S": {
+			"item": "doomgate:control_crystal"
+		},
+		"W": {
+			"item": "create:copper_sheet"
+		},
+		"N": {
+			"item": "aether:zanite_gemstone"
+		},
+		"T": {
+			"item": "minecraft:redstone_torch"
+		},
+		"R": {
+			"item": "minecraft:repeater"
+		},
+		"C": {
+			"item": "minecraft:comparator"
+		}
 	},
-	
-	"result": { "id": "doomgate:crystal_adapter", "count": 1 }
+	"result": {
+		"id": "doomgate:crystal_adapter",
+		"count": 1
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "aether"
+		},
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "create"
+		}
+	]
 }

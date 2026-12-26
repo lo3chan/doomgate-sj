@@ -11,7 +11,6 @@ import dev.emi.emi.api.stack.EmiStack;
 import io.github.lo3chan.doomgate.common.init.BlockInit;
 import io.github.lo3chan.doomgate.common.init.RecipeTypeInit;
 import io.github.lo3chan.doomgate.common.recipe.CrystallizingRecipe;
-import io.github.lo3chan.doomgate.common.recipe.LiquidizingRecipe;
 
 /**
  * Fork-native EMI plugin (EMI 1.1.24, NeoForge 1.21.1).
@@ -26,13 +25,9 @@ public class DoomgateEmiPlugin implements EmiPlugin
 	{
 		registry.addCategory(DoomgateEmiCategories.CRYSTALLIZING);
 		registry.addCategory(DoomgateEmiCategories.ADVANCED_CRYSTALLIZING);
-		registry.addCategory(DoomgateEmiCategories.NAQUADAH_LIQUIDIZING);
-		registry.addCategory(DoomgateEmiCategories.HEAVY_NAQUADAH_LIQUIDIZING);
 
 		registry.addWorkstation(DoomgateEmiCategories.CRYSTALLIZING, EmiStack.of(BlockInit.CRYSTALLIZER.get()));
 		registry.addWorkstation(DoomgateEmiCategories.ADVANCED_CRYSTALLIZING, EmiStack.of(BlockInit.ADVANCED_CRYSTALLIZER.get()));
-		registry.addWorkstation(DoomgateEmiCategories.NAQUADAH_LIQUIDIZING, EmiStack.of(BlockInit.NAQUADAH_LIQUIDIZER.get()));
-		registry.addWorkstation(DoomgateEmiCategories.HEAVY_NAQUADAH_LIQUIDIZING, EmiStack.of(BlockInit.HEAVY_NAQUADAH_LIQUIDIZER.get()));
 
 		Minecraft minecraft = Minecraft.getInstance();
 		RecipeManager recipeManager = registry.getRecipeManager();
@@ -52,18 +47,5 @@ public class DoomgateEmiPlugin implements EmiPlugin
 					DoomgateEmiCategories.ADVANCED_CRYSTALLIZER_TEXTURE, registryAccess));
 		}
 
-		// Naquadah Liquidizer
-		for(RecipeHolder<LiquidizingRecipe.NaquadahLiquidizer> holder : recipeManager.getAllRecipesFor(RecipeTypeInit.LIQUIDIZING_TYPE.get()))
-		{
-			registry.addRecipe(new LiquidizingEmiRecipe(DoomgateEmiCategories.NAQUADAH_LIQUIDIZING, holder,
-					DoomgateEmiCategories.LIQUIDIZER_TEXTURE));
-		}
-
-		// Heavy Naquadah Liquidizer
-		for(RecipeHolder<LiquidizingRecipe.HeavyNaquadahLiquidizer> holder : recipeManager.getAllRecipesFor(RecipeTypeInit.HEAVY_LIQUIDIZING_TYPE.get()))
-		{
-			registry.addRecipe(new LiquidizingEmiRecipe(DoomgateEmiCategories.HEAVY_NAQUADAH_LIQUIDIZING, holder,
-					DoomgateEmiCategories.HEAVY_LIQUIDIZER_TEXTURE));
-		}
 	}
 }

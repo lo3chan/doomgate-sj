@@ -1,11 +1,4 @@
 {
 	"replace": false,
-	"values":
-	[
-		"doomgate:naquadah_chestplate",
-		"doomgate:trinium_chestplate",
-		
-		"doomgate:jaffa_chestplate",
-		"doomgate:system_lord_chestplate"
-	]
+	"values": []
 }

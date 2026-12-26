@@ -49,19 +49,10 @@ import io.github.lo3chan.doomgate.api.stargate.DHDControlledStargate;
 import io.github.lo3chan.doomgate.api.stargate.Stargate;
 import io.github.lo3chan.doomgate.api.transporter.Transporter;
 import io.github.lo3chan.doomgate.client.Layers;
-import io.github.lo3chan.doomgate.client.models.block.CableModelLoader;
 import io.github.lo3chan.doomgate.client.models.block.CartoucheModelLoader;
 import io.github.lo3chan.doomgate.client.models.block.SymbolBlockModelLoader;
-import io.github.lo3chan.doomgate.client.render.FalconArmorRenderProperties;
-import io.github.lo3chan.doomgate.client.render.JackalArmorRenderProperties;
 import io.github.lo3chan.doomgate.client.render.block_entity.stargate.*;
 import io.github.lo3chan.doomgate.client.render.block_entity.transporter.TransportRingsRenderer;
-import io.github.lo3chan.doomgate.client.render.block_entity.zpm.ZPMHolderRenderer;
-import io.github.lo3chan.doomgate.client.render.block_entity.zpm.ZPMHubRenderer;
-import io.github.lo3chan.doomgate.client.render.block_entity.zpm.ZPMPlugRenderer;
-import io.github.lo3chan.doomgate.client.render.block_entity.zpm.ZPMPortRenderer;
-import io.github.lo3chan.doomgate.client.render.entity.*;
-import io.github.lo3chan.doomgate.client.render.level.SGJourneyDimensionSpecialEffects;
 import io.github.lo3chan.doomgate.client.resourcepack.ResourcepackReloadListener;
 import io.github.lo3chan.doomgate.client.screens.*;
 import io.github.lo3chan.doomgate.client.screens.config.ConfigScreen;
@@ -73,30 +64,20 @@ import io.github.lo3chan.doomgate.client.screens.graver.SymbolBlockEngravingScre
 import io.github.lo3chan.doomgate.common.block_entities.dhd.CrystalDHDEntity;
 import io.github.lo3chan.doomgate.common.block_entities.stargate.AbstractStargateEntity;
 import io.github.lo3chan.doomgate.common.block_entities.tech.AbstractCrystallizerEntity;
-import io.github.lo3chan.doomgate.common.block_entities.tech.AbstractLiquidizerEntity;
-import io.github.lo3chan.doomgate.common.block_entities.tech.CableBlockEntity;
 import io.github.lo3chan.doomgate.common.block_entities.tech.EnergyBlockEntity;
 import io.github.lo3chan.doomgate.common.block_entities.transporter.AbstractTransportRingsEntity;
-import io.github.lo3chan.doomgate.common.block_entities.zpm.AbstractZPMEnergyExtractorEntity;
 import io.github.lo3chan.doomgate.common.blocks.stargate.AbstractStargateBlock;
 import io.github.lo3chan.doomgate.common.capabilities.AncientGene;
-import io.github.lo3chan.doomgate.common.capabilities.GoauldHost;
-import io.github.lo3chan.doomgate.common.capabilities.JaffaPouch;
 import io.github.lo3chan.doomgate.common.capabilities.SGJourneyEnergy;
 import io.github.lo3chan.doomgate.common.compatibility.cctweaked.CCTweakedCompatibility;
 import io.github.lo3chan.doomgate.common.config.ClientStargateConfig;
 import io.github.lo3chan.doomgate.common.config.StargateJourneyConfig;
-import io.github.lo3chan.doomgate.common.fluids.HeavyNaquadahFluidType;
-import io.github.lo3chan.doomgate.common.fluids.NaquadahFluidType;
 import io.github.lo3chan.doomgate.common.init.*;
 import io.github.lo3chan.doomgate.common.items.*;
-import io.github.lo3chan.doomgate.common.items.armor.PersonalShieldItem;
 import io.github.lo3chan.doomgate.common.items.crystals.EnergyCrystalItem;
 import io.github.lo3chan.doomgate.common.items.properties.FluidPropertyFunction;
-import io.github.lo3chan.doomgate.common.items.properties.WeaponStatePropertyFunction;
 import io.github.lo3chan.doomgate.common.misc.RenderAMD;
 import io.github.lo3chan.doomgate.common.sgjourney.*;
-import io.github.lo3chan.doomgate.common.world.biomemod.BiomeModifiers;
 import org.apache.commons.lang3.SystemUtils;
 import org.jetbrains.annotations.NotNull;
 import org.joml.Vector3f;
@@ -130,13 +111,11 @@ public class StargateJourney
 		ItemInit.register(eventBus);
 		BlockInit.register(eventBus);
 		FluidInit.register(eventBus);
-		FluidTypeInit.register(eventBus);
 		BlockEntityInit.register(eventBus);
 		MenuInit.register(eventBus);
 		VillagerInit.register(eventBus);
 		FeatureInit.register(eventBus);
 		StructureInit.register(eventBus);
-		BiomeModifiers.register(eventBus);
 		EntityInit.register(eventBus);
 		SoundInit.register(eventBus);
 		TabInit.register(eventBus);
@@ -201,20 +180,13 @@ public class StargateJourney
 		
 		// Energy
 		event.registerItem(Capabilities.EnergyStorage.ITEM, (stack, context) -> new EnergyCrystalItem.Energy(stack), ItemInit.ENERGY_CRYSTAL, ItemInit.ADVANCED_ENERGY_CRYSTAL);
-		event.registerItem(Capabilities.EnergyStorage.ITEM, (stack, context) -> new PowerCellItem.Energy(stack), ItemInit.NAQUADAH_POWER_CELL);
 		event.registerItem(Capabilities.EnergyStorage.ITEM, (stack, context) -> new ZeroPointModule.Energy(stack), ItemInit.ZPM);
 		
 		// Items
 		event.registerItem(Capabilities.ItemHandler.ITEM, (stack, context) -> new RingRemoteItem.ItemHandler(stack, DataComponents.CONTAINER), ItemInit.GOAULD_RING_REMOTE);
-		event.registerItem(Capabilities.ItemHandler.ITEM, (stack, context) -> new StaffWeaponItem.FluidItemHandler(stack, DataComponents.CONTAINER), ItemInit.MATOK);
-		event.registerItem(Capabilities.ItemHandler.ITEM, (stack, context) -> new PowerCellItem.FluidItemHandler(stack, DataComponents.CONTAINER), ItemInit.NAQUADAH_POWER_CELL);
 		event.registerItem(Capabilities.ItemHandler.ITEM, (stack, context) -> new CrystalComputerItem.ItemHandler(stack, DataComponents.CONTAINER), ItemInit.POCKET_CRYSTAL_COMPUTER);
 		
 		// Fluids
-		event.registerItem(Capabilities.FluidHandler.ITEM, (stack, context) -> new StaffWeaponItem.FluidItemHandler(stack, DataComponents.CONTAINER), ItemInit.MATOK);
-		event.registerItem(Capabilities.FluidHandler.ITEM, (stack, context) -> new VialItem.FluidHandler(DataComponentInit.FLUID, stack), ItemInit.VIAL);
-		event.registerItem(Capabilities.FluidHandler.ITEM, (stack, context) -> new PowerCellItem.FluidItemHandler(stack, DataComponents.CONTAINER), ItemInit.NAQUADAH_POWER_CELL);
-		event.registerItem(Capabilities.FluidHandler.ITEM, (stack, context) -> new PersonalShieldItem.FluidHandler(DataComponentInit.FLUID, stack), ItemInit.PERSONAL_SHIELD_EMITTER);
 		
 		
 		
@@ -250,29 +222,17 @@ public class StargateJourney
 		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.GOAULD_TRANSPORT_RINGS.get(), EnergyBlockEntity::getEnergyHandler);
 		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.GOAULD_RING_PANEL.get(), EnergyBlockEntity::getEnergyHandler);
 		
-		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.NAQUADAH_GENERATOR_MARK_I.get(), EnergyBlockEntity::getEnergyHandler);
-		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.NAQUADAH_GENERATOR_MARK_II.get(), EnergyBlockEntity::getEnergyHandler);
 		
 		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.BASIC_INTERFACE.get(), EnergyBlockEntity::getEnergyHandler);
 		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.CRYSTAL_INTERFACE.get(), EnergyBlockEntity::getEnergyHandler);
 		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.ADVANCED_CRYSTAL_INTERFACE.get(), EnergyBlockEntity::getEnergyHandler);
 		
-		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.ZPM_PLUG.get(), AbstractZPMEnergyExtractorEntity::getEnergyHandler);
-		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.ZPM_PORT.get(), AbstractZPMEnergyExtractorEntity::getEnergyHandler);
-		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.ZPM_HUB.get(), AbstractZPMEnergyExtractorEntity::getEnergyHandler);
 		
-		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.NAQUADAH_WIRE.get(), CableBlockEntity::getEnergyHandler);
-		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.SMALL_NAQUADAH_CABLE.get(), CableBlockEntity::getEnergyHandler);
-		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.MEDIUM_NAQUADAH_CABLE.get(), CableBlockEntity::getEnergyHandler);
-		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.LARGE_NAQUADAH_CABLE.get(), CableBlockEntity::getEnergyHandler);
 		
-		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.LARGE_NAQUADAH_BATTERY.get(), EnergyBlockEntity::getEnergyHandler);
 		
 		
 		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.CRYSTALLIZER.get(), EnergyBlockEntity::getEnergyHandler);
 		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.ADVANCED_CRYSTALLIZER.get(), EnergyBlockEntity::getEnergyHandler);
-		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.NAQUADAH_LIQUIDIZER.get(), EnergyBlockEntity::getEnergyHandler);
-		event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, BlockEntityInit.HEAVY_NAQUADAH_LIQUIDIZER.get(), EnergyBlockEntity::getEnergyHandler);
 		
 		// Items
 		event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, BlockEntityInit.CLASSIC_DHD.get(), CrystalDHDEntity::getItemHandler);
@@ -283,27 +243,17 @@ public class StargateJourney
 		event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, BlockEntityInit.CRYSTALLIZER.get(), AbstractCrystallizerEntity::getItemHandler);
 		event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, BlockEntityInit.ADVANCED_CRYSTALLIZER.get(), AbstractCrystallizerEntity::getItemHandler);
 		
-		event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, BlockEntityInit.NAQUADAH_LIQUIDIZER.get(), AbstractLiquidizerEntity::getItemHandler);
-		event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, BlockEntityInit.HEAVY_NAQUADAH_LIQUIDIZER.get(), AbstractLiquidizerEntity::getItemHandler);
 		
 		event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, BlockEntityInit.ANCIENT_TRANSPORT_RINGS.get(), AbstractTransportRingsEntity::getEnergyItemHandler);
 		event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, BlockEntityInit.GOAULD_TRANSPORT_RINGS.get(), AbstractTransportRingsEntity::getEnergyItemHandler);
 		event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, BlockEntityInit.GOAULD_RING_PANEL.get(), (blockEntity, direction) -> blockEntity.getEnergyItemHandler());
 		
-		event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, BlockEntityInit.ZPM_HOLDER.get(), (blockEntity, direction) -> blockEntity.getItemHandler());
-		event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, BlockEntityInit.ZPM_PLUG.get(), (blockEntity, direction) -> blockEntity.getItemHandler());
-		event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, BlockEntityInit.ZPM_PORT.get(), (blockEntity, direction) -> blockEntity.getItemHandler());
-		event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, BlockEntityInit.ZPM_HUB.get(), (blockEntity, direction) -> blockEntity.getItemHandler());
 		
-		event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, BlockEntityInit.NAQUADAH_GENERATOR_MARK_I.get(), (blockEntity, direction) -> blockEntity.getItemHandler());
-		event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, BlockEntityInit.NAQUADAH_GENERATOR_MARK_II.get(), (blockEntity, direction) -> blockEntity.getItemHandler());
 		
 		// Fluids
 		event.registerBlockEntity(Capabilities.FluidHandler.BLOCK, BlockEntityInit.CRYSTALLIZER.get(), AbstractCrystallizerEntity::getFluidHandler);
 		event.registerBlockEntity(Capabilities.FluidHandler.BLOCK, BlockEntityInit.ADVANCED_CRYSTALLIZER.get(), AbstractCrystallizerEntity::getFluidHandler);
 		
-		event.registerBlockEntity(Capabilities.FluidHandler.BLOCK, BlockEntityInit.NAQUADAH_LIQUIDIZER.get(), AbstractLiquidizerEntity::getFluidHandler);
-		event.registerBlockEntity(Capabilities.FluidHandler.BLOCK, BlockEntityInit.HEAVY_NAQUADAH_LIQUIDIZER.get(), AbstractLiquidizerEntity::getFluidHandler);
 		
 		// ComputerCraft
 		if(ModList.get().isLoaded(COMPUTERCRAFT_MODID))
@@ -367,15 +317,9 @@ public class StargateJourney
 		
 		// Entity Capabilities
 		event.registerEntity(AncientGene.ANCIENT_GENE_CAPABILITY, EntityType.VILLAGER, (entity, context) -> new AncientGene(entity));
-		event.registerEntity(AncientGene.ANCIENT_GENE_CAPABILITY, EntityInit.HUMAN.get(), (entity, context) -> new AncientGene(entity));
 		event.registerEntity(AncientGene.ANCIENT_GENE_CAPABILITY, EntityType.PLAYER, (entity, context) -> new AncientGene(entity));
   
-		event.registerEntity(GoauldHost.GOAULD_HOST_CAPABILITY, EntityType.VILLAGER, (entity, context) -> new GoauldHost(entity));
-		event.registerEntity(GoauldHost.GOAULD_HOST_CAPABILITY, EntityInit.HUMAN.get(), (entity, context) -> new GoauldHost(entity));
-		event.registerEntity(GoauldHost.GOAULD_HOST_CAPABILITY, EntityType.PLAYER, (entity, context) -> new GoauldHost(entity));
 		
-		event.registerEntity(JaffaPouch.JAFFA_POUCH_CAPABILITY, EntityInit.HUMAN.get(), (entity, context) -> new JaffaPouch(entity));
-		event.registerEntity(JaffaPouch.JAFFA_POUCH_CAPABILITY, EntityType.PLAYER, (entity, context) -> new JaffaPouch(entity));
 	}
 	
 	public static SGJourneyEnergy getStargateEnergy(Level level, BlockPos pos, BlockState state, @Nullable BlockEntity blockEntity, Direction direction)
@@ -424,30 +368,12 @@ public class StargateJourney
 		@SubscribeEvent
 		public static void onClientSetup(FMLClientSetupEvent event)
 		{
-			ItemProperties.register(ItemInit.VIAL.get(), sgjourneyLocation("liquid_naquadah"), new FluidPropertyFunction());
-			ItemProperties.register(ItemInit.NAQUADAH_POWER_CELL.get(), sgjourneyLocation("liquid_naquadah"), new FluidPropertyFunction());
-			ItemProperties.register(ItemInit.MATOK.get(), sgjourneyLocation("open"), new WeaponStatePropertyFunction());
 			
-			ItemBlockRenderTypes.setRenderLayer(FluidInit.LIQUID_NAQUADAH_SOURCE.get(), RenderType.translucent());
-			ItemBlockRenderTypes.setRenderLayer(FluidInit.LIQUID_NAQUADAH_FLOWING.get(), RenderType.translucent());
-			ItemBlockRenderTypes.setRenderLayer(FluidInit.HEAVY_LIQUID_NAQUADAH_SOURCE.get(), RenderType.translucent());
-			ItemBlockRenderTypes.setRenderLayer(FluidInit.HEAVY_LIQUID_NAQUADAH_FLOWING.get(), RenderType.translucent());
 			
-			EntityRenderers.register(EntityInit.JAFFA_PLASMA.get(), PlasmaProjectileRenderer::new);
-			EntityRenderers.register(EntityInit.TRINIUM_ARROW.get(), TriniumArrowRenderer::new);
 			
-			EntityRenderers.register(EntityInit.ABYDOS_LIZARD.get(), AbydosLizardRenderer::new);
-			EntityRenderers.register(EntityInit.MASTADGE.get(), MastadgeRenderer::new);
 			
-			EntityRenderers.register(EntityInit.GOAULD.get(), GoauldRenderer::new);
 			
-			EntityRenderers.register(EntityInit.HUMAN.get(), AnthropoidRenderer::new);
-			EntityRenderers.register(EntityInit.JAFFA.get(), AnthropoidRenderer::new);
 			
-			BlockEntityRenderers.register(BlockEntityInit.ZPM_HOLDER.get(), ZPMHolderRenderer::new);
-			BlockEntityRenderers.register(BlockEntityInit.ZPM_PLUG.get(), ZPMPlugRenderer::new);
-			BlockEntityRenderers.register(BlockEntityInit.ZPM_PORT.get(), ZPMPortRenderer::new);
-			BlockEntityRenderers.register(BlockEntityInit.ZPM_HUB.get(), ZPMHubRenderer::new);
 			
 			BlockEntityRenderers.register(BlockEntityInit.ANCIENT_TRANSPORT_RINGS.get(), TransportRingsRenderer.Ancient::new);
 			BlockEntityRenderers.register(BlockEntityInit.GOAULD_TRANSPORT_RINGS.get(), TransportRingsRenderer.Goauld::new);
@@ -484,16 +410,12 @@ public class StargateJourney
 			event.register(MenuInit.ANDROMEDA_DHD_CRYSTAL.get(), DHDCrystalScreen.Andromeda::new);
 			event.register(MenuInit.ANDROMEDA_DHD.get(), AndromedaDHDScreen::new);
 			
-			event.register(MenuInit.NAQUADAH_GENERATOR.get(), NaquadahGeneratorScreen::new);
 			
-			event.register(MenuInit.NAQUADAH_LIQUIDIZER.get(), LiquidizerScreen.LiquidNaquadah::new);
-			event.register(MenuInit.HEAVY_NAQUADAH_LIQUIDIZER.get(), LiquidizerScreen.HeavyLiquidNaquadah::new);
 			event.register(MenuInit.CRYSTALLIZER.get(), CrystallizerScreen.Crystallizer::new);
 			event.register(MenuInit.ADVANCED_CRYSTALLIZER.get(), CrystallizerScreen.AdvancedCrystallizer::new);
 			
 			event.register(MenuInit.TRANSCEIVER.get(), TransceiverScreen::new);
 			
-			event.register(MenuInit.NAQUADAH_BATTERY.get(), BatteryScreen::new);
 			
 			event.register(MenuInit.ENGRAVING_STONE_CARTOUCHE.get(), CartoucheEngravingScreen.Stone::new);
 			event.register(MenuInit.ENGRAVING_SANDSTONE_CARTOUCHE.get(), CartoucheEngravingScreen.Sandstone::new);
@@ -518,110 +440,12 @@ public class StargateJourney
 		public static void registerClientExtensions(RegisterClientExtensionsEvent event)
 		{
 			// Items
-			event.registerItem(new IClientItemExtensions()
-			{
-				public HumanoidModel<?> getHumanoidArmorModel(LivingEntity livingEntity, ItemStack itemStack, EquipmentSlot equipmentSlot, HumanoidModel<?> original)
-				{
-					return JackalArmorRenderProperties.INSTANCE.getHumanoidArmorModel(livingEntity, itemStack, equipmentSlot, original);
-				}
-			}, ItemInit.JACKAL_HELMET);
 			
-			event.registerItem(new IClientItemExtensions()
-			{
-				public HumanoidModel<?> getHumanoidArmorModel(LivingEntity livingEntity, ItemStack itemStack, EquipmentSlot equipmentSlot, HumanoidModel<?> original)
-				{
-					return FalconArmorRenderProperties.INSTANCE.getHumanoidArmorModel(livingEntity, itemStack, equipmentSlot, original);
-				}
-			}, ItemInit.FALCON_HELMET);
 			
 			
 			
 			// Fluids
-			event.registerFluidType(new IClientFluidTypeExtensions()
-			{
-				@Override
-				public ResourceLocation getStillTexture()
-				{
-					return NaquadahFluidType.STILL_TEXTURE;
-				}
 
-				@Override
-				public ResourceLocation getFlowingTexture()
-				{
-					return NaquadahFluidType.FLOWING_TEXTURE;
-				}
-
-				@Override
-				public @Nullable ResourceLocation getOverlayTexture()
-				{
-					return NaquadahFluidType.OVERLAY_TEXTURE;
-				}
-
-				@Override
-				public int getTintColor()
-				{
-					return 0xffb0f329;
-				}
-
-				@Override
-				public @NotNull Vector3f modifyFogColor(Camera camera, float partialTick, ClientLevel level, int renderDistance, float darkenWorldAmount, Vector3f fluidFogColor)
-				{
-					return new Vector3f(115.0F / 255.0F, 197.0F / 255.0F, 34.0F / 255.0F);
-				}
-
-				@Override
-				public void modifyFogRender(Camera camera, FogRenderer.FogMode mode, float renderDistance, float partialTick, float nearDistance, float farDistance, FogShape shape)
-				{
-					RenderSystem.setShaderFogStart(1f);
-					RenderSystem.setShaderFogEnd(6f);
-				}
-			}, FluidTypeInit.LIQUID_NAQUADAH_FLUID_TYPE.get());
-
-			event.registerFluidType(new IClientFluidTypeExtensions()
-			{
-				@Override
-				public ResourceLocation getStillTexture()
-				{
-					return HeavyNaquadahFluidType.STILL_TEXTURE;
-				}
-
-				@Override
-				public ResourceLocation getFlowingTexture()
-				{
-					return HeavyNaquadahFluidType.FLOWING_TEXTURE;
-				}
-
-				@Override
-				public @Nullable ResourceLocation getOverlayTexture()
-				{
-					return HeavyNaquadahFluidType.OVERLAY_TEXTURE;
-				}
-
-				@Override
-				public int getTintColor()
-				{
-					return 0xff096c00;
-				}
-
-				@Override
-				public @NotNull Vector3f modifyFogColor(Camera camera, float partialTick, ClientLevel level, int renderDistance, float darkenWorldAmount, Vector3f fluidFogColor)
-				{
-					return new Vector3f(115.0F / 255.0F, 197.0F / 255.0F, 34.0F / 255.0F);
-				}
-
-				@Override
-				public void modifyFogRender(Camera camera, FogRenderer.FogMode mode, float renderDistance, float partialTick, float nearDistance, float farDistance, FogShape shape)
-				{
-					RenderSystem.setShaderFogStart(1f);
-					RenderSystem.setShaderFogEnd(6f);
-				}
-			}, FluidTypeInit.HEAVY_LIQUID_NAQUADAH_FLUID_TYPE.get());
-		}
-		
-		@SubscribeEvent
-		public static void registerDimensionEffects(RegisterDimensionSpecialEffectsEvent event)
-		{
-			SGJourneyDimensionSpecialEffects.registerStargateJourneyEffects(event);
 		}
 		
 		@SubscribeEvent
@@ -633,7 +457,6 @@ public class StargateJourney
 		@SubscribeEvent
 		public static void modelLoaderInit(ModelEvent.RegisterGeometryLoaders event)
 		{
-			CableModelLoader.register(event);
 			SymbolBlockModelLoader.register(event);
 			CartoucheModelLoader.register(event);
 		}

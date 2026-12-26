@@ -1,20 +1,33 @@
 {
 	"type": "minecraft:crafting_shaped",
 	"category": "misc",
-	"pattern":
-	[
+	"pattern": [
 		" DN",
 		"BDC",
 		" DN"
 	],
-	
-	"key": 
-	{
-		"D": { "tag": "doomgate:crafting_crystal" },
-		"N": { "item": "doomgate:pure_naquadah" },
-		"C": { "item": "doomgate:crystal_base" },
-		"B": { "item": "doomgate:liquid_naquadah_bucket" }
+	"key": {
+		"D": {
+			"item": "aether:ambrosium_shard"
+		},
+		"N": {
+			"item": "minecraft:diamond"
+		},
+		"C": {
+			"item": "doomgate:crystal_base"
+		},
+		"B": {
+			"item": "minecraft:water_bucket"
+		}
 	},
-	
-	"result": { "id": "doomgate:advanced_crystal_base", "count": 1 }
+	"result": {
+		"id": "doomgate:advanced_crystal_base",
+		"count": 1
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "aether"
+		}
+	]
 }

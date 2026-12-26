@@ -1,7 +1,4 @@
 {
-  "replace": false,
-	
-   "values": [
-    "#doomgate:is_rima"
-  ]
+	"replace": false,
+	"values": []
 }

@@ -21,17 +21,10 @@ import io.github.lo3chan.doomgate.StargateJourney;
 
 public class PlacedFeatureInit
 {
-	public static final ResourceKey<PlacedFeature> STONE_NAQUADAH_SPIRE_PLACED_KEY = createKey("stone_naquadah_spire");
-	public static final ResourceKey<PlacedFeature> BLACKSTONE_NAQUADAH_SPIRE_PLACED_KEY = createKey("blackstone_naquadah_spire");
 
     public static void bootstrap(BootstrapContext<PlacedFeature> context)
     {
-        HolderGetter<ConfiguredFeature<?, ?>> configuredFeatures = context.lookup(Registries.CONFIGURED_FEATURE);
-        
-        register(context, STONE_NAQUADAH_SPIRE_PLACED_KEY, configuredFeatures.getOrThrow(FeatureInit.STONE_NAQUADAH_SPIRE_KEY), 
-        		oreSpirePlacement(PlacementUtils.countExtra(0, 0.01F, 1)));
-        register(context, BLACKSTONE_NAQUADAH_SPIRE_PLACED_KEY, configuredFeatures.getOrThrow(FeatureInit.BLACKSTONE_NAQUADAH_SPIRE_KEY), 
-        		oreSpirePlacement(PlacementUtils.countExtra(0, 0.01F, 1)));
+        // Port-2b: naquadah ore spires removed.
     }
 
 
@@ -52,14 +45,4 @@ public class PlacedFeatureInit
         register(context, key, configuration, List.of(modifiers));
     }
     
-	//============================================================================================
-	//******************************************Placement*****************************************
-	//============================================================================================
-    
-    private static final PlacementModifier ORE_SPIRE_THRESHOLD = SurfaceWaterDepthFilter.forMaxDepth(0);
-    
-	private static List<PlacementModifier> oreSpirePlacement(PlacementModifier modifier)
-	{
-    	return ImmutableList.<PlacementModifier>builder().add(modifier).add(InSquarePlacement.spread()).add(ORE_SPIRE_THRESHOLD).add(PlacementUtils.HEIGHTMAP_OCEAN_FLOOR).add(BiomeFilter.biome()).build();
-    }
 }

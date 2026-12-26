@@ -1,20 +1,29 @@
 {
 	"type": "minecraft:crafting_shaped",
 	"category": "building",
-	"pattern":
-	[
+	"pattern": [
 		"NIN",
 		"IRI",
 		"NIN"
 	],
-	"key":
-	{
-		"I": { "item": "minecraft:iron_ingot" }	,
-		"N": { "tag": "doomgate:naquadah_iron_nugget" },
-		"R": { "item": "minecraft:redstone" }
+	"key": {
+		"I": {
+			"item": "minecraft:iron_ingot"
+		},
+		"N": {
+			"item": "create:brass_nugget"
+		},
+		"R": {
+			"item": "minecraft:redstone"
+		}
 	},
-	"result":
-	{
+	"result": {
 		"id": "doomgate:stargate_shielding_ring"
-	}
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "create"
+		}
+	]
 }

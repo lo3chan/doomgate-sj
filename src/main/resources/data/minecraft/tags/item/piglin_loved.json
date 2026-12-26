@@ -1,11 +1,6 @@
 {
 	"replace": false,
-	"values":
-	[
-		"doomgate:golden_idol",
-		"doomgate:system_lord_helmet",
-		"doomgate:system_lord_chestplate",
-		"doomgate:system_lord_leggings",
-		"doomgate:system_lord_boots"
+	"values": [
+		"doomgate:golden_idol"
 	]
 }

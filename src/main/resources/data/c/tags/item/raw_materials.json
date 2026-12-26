@@ -1,9 +1,4 @@
 {
 	"replace": false,
-	"values":
-	[
-		"#c:raw_materials/naquadah",
-		"#c:raw_materials/naquadria",
-		"#c:raw_materials/trinium"
-	]
+	"values": []
 }

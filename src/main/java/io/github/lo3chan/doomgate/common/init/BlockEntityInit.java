@@ -17,10 +17,6 @@ import io.github.lo3chan.doomgate.common.block_entities.tech_interface.CrystalIn
 import io.github.lo3chan.doomgate.common.block_entities.transporter.AncientTransportRingsEntity;
 import io.github.lo3chan.doomgate.common.block_entities.transporter.GoauldTransportRingsEntity;
 import io.github.lo3chan.doomgate.common.block_entities.transporter_controller.GoauldRingPanelEntity;
-import io.github.lo3chan.doomgate.common.block_entities.zpm.ZPMHolderEntity;
-import io.github.lo3chan.doomgate.common.block_entities.zpm.ZPMHubEntity;
-import io.github.lo3chan.doomgate.common.block_entities.zpm.ZPMPlugEntity;
-import io.github.lo3chan.doomgate.common.block_entities.zpm.ZPMPortEntity;
 
 public class BlockEntityInit
 {
@@ -75,12 +71,6 @@ public class BlockEntityInit
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<SymbolBlockEntity.RedSandstone>> RED_SANDSTONE_SYMBOL = BLOCK_ENTITIES.register("red_sandstone_symbol",
 			() -> BlockEntityType.Builder.of(SymbolBlockEntity.RedSandstone::new, BlockInit.RED_SANDSTONE_SYMBOL.get()).build(null));
 	
-	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<NaquadahGeneratorEntity.Reactor>> NAQUADAH_REACTOR = BLOCK_ENTITIES.register("naquadah_reactor",
-			() -> BlockEntityType.Builder.of(NaquadahGeneratorEntity.Reactor::new, BlockInit.NAQUADAH_REACTOR.get()).build(null));
-	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<NaquadahGeneratorEntity.MarkI>> NAQUADAH_GENERATOR_MARK_I = BLOCK_ENTITIES.register("naquadah_generator_mark_i",
-            () -> BlockEntityType.Builder.of(NaquadahGeneratorEntity.MarkI::new, BlockInit.NAQUADAH_GENERATOR_MARK_I.get()).build(null));
-	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<NaquadahGeneratorEntity.MarkII>> NAQUADAH_GENERATOR_MARK_II = BLOCK_ENTITIES.register("naquadah_generator_mark_ii",
-            () -> BlockEntityType.Builder.of(NaquadahGeneratorEntity.MarkII::new, BlockInit.NAQUADAH_GENERATOR_MARK_II.get()).build(null));
 	
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<BasicInterfaceEntity>> BASIC_INTERFACE = BLOCK_ENTITIES.register("basic_interface",
             () -> BlockEntityType.Builder.of(BasicInterfaceEntity::new, BlockInit.BASIC_INTERFACE.get()).build(null));
@@ -89,19 +79,7 @@ public class BlockEntityInit
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<AdvancedCrystalInterfaceEntity>> ADVANCED_CRYSTAL_INTERFACE = BLOCK_ENTITIES.register("advanced_crystal_interface",
             () -> BlockEntityType.Builder.of(AdvancedCrystalInterfaceEntity::new, BlockInit.ADVANCED_CRYSTAL_INTERFACE.get()).build(null));
 	
-	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ZPMHolderEntity>> ZPM_HOLDER = BLOCK_ENTITIES.register("zpm_holder",
-		() -> BlockEntityType.Builder.of(ZPMHolderEntity::new, BlockInit.ZPM_HOLDER.get()).build(null));
-	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ZPMPlugEntity>> ZPM_PLUG = BLOCK_ENTITIES.register("zpm_plug",
-		() -> BlockEntityType.Builder.of(ZPMPlugEntity::new, BlockInit.ZPM_PLUG.get()).build(null));
-	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ZPMPortEntity>> ZPM_PORT = BLOCK_ENTITIES.register("zpm_port",
-		() -> BlockEntityType.Builder.of(ZPMPortEntity::new, BlockInit.ZPM_PORT.get()).build(null));
-	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<ZPMHubEntity>> ZPM_HUB = BLOCK_ENTITIES.register("zpm_hub",
-            () -> BlockEntityType.Builder.of(ZPMHubEntity::new, BlockInit.ZPM_HUB.get()).build(null));
 	
-	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<NaquadahLiquidizerEntity>> NAQUADAH_LIQUIDIZER = BLOCK_ENTITIES.register("naquadah_liquidizer",
-            () -> BlockEntityType.Builder.of(NaquadahLiquidizerEntity::new, BlockInit.NAQUADAH_LIQUIDIZER.get()).build(null));
-	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<HeavyNaquadahLiquidizerEntity>> HEAVY_NAQUADAH_LIQUIDIZER = BLOCK_ENTITIES.register("heavy_naquadah_liquidizer",
-            () -> BlockEntityType.Builder.of(HeavyNaquadahLiquidizerEntity::new, BlockInit.HEAVY_NAQUADAH_LIQUIDIZER.get()).build(null));
 	
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<CrystallizerEntity>> CRYSTALLIZER = BLOCK_ENTITIES.register("crystallizer",
             () -> BlockEntityType.Builder.of(CrystallizerEntity::new, BlockInit.CRYSTALLIZER.get()).build(null));
@@ -111,17 +89,7 @@ public class BlockEntityInit
 	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<TransceiverEntity>> TRANSCEIVER = BLOCK_ENTITIES.register("transciever",
             () -> BlockEntityType.Builder.of(TransceiverEntity::new, BlockInit.TRANSCEIVER.get()).build(null));
 	
-	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<CableBlockEntity.NaquadahWire>> NAQUADAH_WIRE = BLOCK_ENTITIES.register("naquadah_wire",
-			() -> BlockEntityType.Builder.of(CableBlockEntity.NaquadahWire::new, BlockInit.NAQUADAH_WIRE.get()).build(null));
-	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<CableBlockEntity.SmallNaquadahCable>> SMALL_NAQUADAH_CABLE = BLOCK_ENTITIES.register("small_naquadah_cable",
-			() -> BlockEntityType.Builder.of(CableBlockEntity.SmallNaquadahCable::new, BlockInit.SMALL_NAQUADAH_CABLE.get()).build(null));
-	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<CableBlockEntity.MediumNaquadahCable>> MEDIUM_NAQUADAH_CABLE = BLOCK_ENTITIES.register("medium_naquadah_cable",
-			() -> BlockEntityType.Builder.of(CableBlockEntity.MediumNaquadahCable::new, BlockInit.MEDIUM_NAQUADAH_CABLE.get()).build(null));
-	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<CableBlockEntity.LargeNaquadahCable>> LARGE_NAQUADAH_CABLE = BLOCK_ENTITIES.register("large_naquadah_cable",
-			() -> BlockEntityType.Builder.of(CableBlockEntity.LargeNaquadahCable::new, BlockInit.LARGE_NAQUADAH_CABLE.get()).build(null));
 	
-	public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<BatteryBlockEntity.Naquadah>> LARGE_NAQUADAH_BATTERY = BLOCK_ENTITIES.register("large_naquadah_battery",
-			() -> BlockEntityType.Builder.of(BatteryBlockEntity.Naquadah::new, BlockInit.LARGE_NAQUADAH_BATTERY.get()).build(null));
 	
 	public static void register(IEventBus eventBus)
 	{

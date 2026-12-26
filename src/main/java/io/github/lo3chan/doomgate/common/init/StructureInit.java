@@ -12,7 +12,6 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import io.github.lo3chan.doomgate.StargateJourney;
 import io.github.lo3chan.doomgate.common.structures.BuriedStargate;
 import io.github.lo3chan.doomgate.common.structures.Cartouche;
-import io.github.lo3chan.doomgate.common.structures.City;
 import io.github.lo3chan.doomgate.common.structures.CommonStargate;
 import io.github.lo3chan.doomgate.common.structures.GoauldTemple;
 import io.github.lo3chan.doomgate.common.structures.JaffaHouse;
@@ -45,9 +44,6 @@ public class StructureInit
 	
 	public static final DeferredHolder<StructureType<?>, StructureType<?>> GOAULD_TEMPLE =
             DEFERRED_REGISTRY_STRUCTURE.register("goauld_temple", () -> typeConvert(GoauldTemple.CODEC));
-	
-	public static final DeferredHolder<StructureType<?>, StructureType<?>> CITY =
-            DEFERRED_REGISTRY_STRUCTURE.register("city", () -> typeConvert(City.CODEC));
 	
 	public static final DeferredHolder<StructureType<?>, StructureType<?>> CARTOUCHE =
             DEFERRED_REGISTRY_STRUCTURE.register("cartouche", () -> typeConvert(Cartouche.CODEC));

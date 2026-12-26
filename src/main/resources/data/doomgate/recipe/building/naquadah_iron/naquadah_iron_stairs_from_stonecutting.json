@@ -1,9 +1,0 @@
-{
-	"type": "minecraft:stonecutting",
-	
-	"ingredient":
-	{
-		"item": "doomgate:naquadah_iron_block"
-	},
-	"result": { "id": "doomgate:naquadah_iron_stairs" }
-}

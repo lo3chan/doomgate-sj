@@ -1,12 +1,31 @@
 {
 	"type": "doomgate:advanced_crystallizing",
-	"crystal_base": {"ingredient": {"item": "doomgate:advanced_crystal_base"}, "amount": 1},
-	"primary_ingredient": {"ingredient": {"item": "doomgate:memory_crystal"}, "amount": 1, "deplete": true},
-	"secondary_ingredient": {"ingredient": {"item": "doomgate:memory_crystal"}, "amount": 1, "deplete": true},
-	"output":
-	{
+	"crystal_base": {
+		"ingredient": {
+			"item": "doomgate:advanced_crystal_base"
+		},
+		"amount": 1
+	},
+	"primary_ingredient": {
+		"ingredient": {
+			"item": "doomgate:memory_crystal"
+		},
+		"amount": 1,
+		"deplete": true
+	},
+	"secondary_ingredient": {
+		"ingredient": {
+			"item": "doomgate:memory_crystal"
+		},
+		"amount": 1,
+		"deplete": true
+	},
+	"output": {
 		"id": "doomgate:advanced_memory_crystal"
 	},
 	"progress": 100,
-	"input_fluid": { "id": "doomgate:heavy_liquid_naquadah", "amount": 100 }
+	"input_fluid": {
+		"id": "minecraft:lava",
+		"amount": 100
+	}
 }

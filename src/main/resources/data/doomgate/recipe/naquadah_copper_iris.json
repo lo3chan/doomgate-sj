@@ -1,19 +1,26 @@
 {
 	"type": "minecraft:crafting_shaped",
 	"category": "building",
-	"pattern":
-	[
+	"pattern": [
 		"III",
 		"ISI",
 		"III"
 	],
-	"key":
-	{
-		"I": { "item": "doomgate:naquadah_copper_alloy" },
-		"S": { "item": "doomgate:stargate_shielding_ring" }
+	"key": {
+		"I": {
+			"item": "create:brass_ingot"
+		},
+		"S": {
+			"item": "doomgate:stargate_shielding_ring"
+		}
 	},
-	"result":
-	{
+	"result": {
 		"id": "doomgate:naquadah_copper_iris"
-	}
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "create"
+		}
+	]
 }

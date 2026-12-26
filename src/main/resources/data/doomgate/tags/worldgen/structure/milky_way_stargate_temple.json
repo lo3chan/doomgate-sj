@@ -1,8 +1,5 @@
 {
-	"values":
-	[
-		"doomgate:stargate/milky_way/temple/abydos_pyramid",
-
+	"values": [
 		"doomgate:stargate/milky_way/temple/stargate_temple_nether"
 	]
 }

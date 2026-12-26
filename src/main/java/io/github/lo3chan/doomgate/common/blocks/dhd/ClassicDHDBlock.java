@@ -17,7 +17,10 @@ import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraft.world.inventory.ContainerLevelAccess;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.component.CustomData;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
@@ -232,8 +235,10 @@ public class ClassicDHDBlock extends CrystalDHDBlock implements SpecialEngravabl
 	{
 		ListTag nbtTagList = new ListTag();
 		
-		nbtTagList.add(InventoryUtil.addItem(registries, 0, new ItemStack(ItemInit.NAQUADAH_GENERATOR_CORE.get())));
-		nbtTagList.add(InventoryUtil.addItem(registries, 1, new ItemStack(ItemInit.NAQUADAH_FUEL_ROD.get())));
+		// Port-2b: naquadah core/fuel rod removed; inert brass placeholder (see ClassicDHDEntity).
+		var brass = BuiltInRegistries.ITEM.getOptional(ResourceLocation.fromNamespaceAndPath("create", "brass_ingot")).orElse(Items.IRON_INGOT);
+		nbtTagList.add(InventoryUtil.addItem(registries, 0, new ItemStack(brass)));
+		nbtTagList.add(InventoryUtil.addItem(registries, 1, new ItemStack(brass)));
 		
 		return nbtTagList;
 	}

@@ -1,11 +1,9 @@
 {
-	"structures":
-	[
+	"structures": [
 		{
 			"structure": "common_stargates:stargate/universe/pedestal/stargate_pedestal_end",
 			"weight": 1
 		},
-		
 		{
 			"structure": "common_stargates:stargate/milky_way/pedestal/stargate_pedestal",
 			"weight": 1
@@ -34,7 +32,6 @@
 			"structure": "common_stargates:stargate/milky_way/pedestal/stargate_pedestal_snow",
 			"weight": 1
 		},
-
 		{
 			"structure": "common_stargates:stargate/milky_way/pedestal/stargate_pedestal_nether",
 			"weight": 1
@@ -46,25 +43,12 @@
 		{
 			"structure": "common_stargates:stargate/milky_way/pedestal/stargate_pedestal_basalt",
 			"weight": 1
-		},
-
-		{
-			"structure": "common_stargates:stargate/pegasus/pegasus_stargate_grass",
-			"weight": 1
-		},
-		{
-			"structure": "common_stargates:stargate/pegasus/outpost/pegasus_stargate_outpost",
-			"weight": 1
 		}
 	],
-	"placement":
-	{
+	"placement": {
 		"salt": 1875847473,
-		
 		"spacing": 80,
-
 		"separation": 64,
-
 		"type": "minecraft:random_spread"
 	}
 }

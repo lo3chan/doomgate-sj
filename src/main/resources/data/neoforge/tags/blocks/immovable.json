@@ -1,35 +1,27 @@
 {
 	"replace": false,
-	"values":
-	[
+	"values": [
 		"doomgate:universe_stargate",
 		"doomgate:universe_ring",
 		"doomgate:universe_shielding",
 		"doomgate:universe_dhd",
-
 		"doomgate:milky_way_stargate",
 		"doomgate:milky_way_ring",
 		"doomgate:milky_way_shielding",
 		"doomgate:milky_way_dhd",
-
 		"doomgate:pegasus_stargate",
 		"doomgate:pegasus_ring",
 		"doomgate:pegasus_shielding",
 		"doomgate:pegasus_dhd",
-
 		"doomgate:classic_stargate",
 		"doomgate:classic_ring",
 		"doomgate:classic_shielding",
 		"doomgate:classic_dhd",
-
 		"doomgate:tollan_stargate",
 		"doomgate:tollan_ring",
-		
 		"doomgate:andromeda_stargate",
 		"doomgate:andromeda_ring",
 		"doomgate:andromeda_dhd",
-
-		"doomgate:goauld_transport_rings",
-		"doomgate:zpm_hub"
+		"doomgate:goauld_transport_rings"
 	]
 }

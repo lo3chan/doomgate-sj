@@ -11,7 +11,6 @@ import net.neoforged.neoforge.items.SlotItemHandler;
 import io.github.lo3chan.doomgate.common.block_entities.dhd.*;
 import io.github.lo3chan.doomgate.common.init.BlockInit;
 import io.github.lo3chan.doomgate.common.init.MenuInit;
-import io.github.lo3chan.doomgate.common.items.NaquadahFuelRodItem;
 import io.github.lo3chan.doomgate.common.items.ZeroPointModule;
 import io.github.lo3chan.doomgate.common.items.energy_cores.IEnergyCore;
 import io.github.lo3chan.doomgate.common.menu.InventoryMenu;
@@ -105,8 +104,6 @@ public abstract class DHDCrystalMenu<T extends CrystalDHDEntity<? extends SGJour
 		if((sourceStack.getCapability(Capabilities.EnergyStorage.ITEM) != null || sourceStack.getItem() instanceof IEnergyCore || sourceStack.getItem() instanceof ZeroPointModule) && moveItemStackTo(sourceStack, energySlotIndex, energySlotIndex + 1, false))
 			return true;
 		
-		if(sourceStack.getItem() instanceof NaquadahFuelRodItem && moveItemStackTo(sourceStack, energyFeederSlotIndex, energyFeederSlotIndex + 1, false))
-			return true;
 		
 		return moveItemStackToBlockEntity(sourceStack, 0, blockEntityInventorySlotCount(), false);
 	}

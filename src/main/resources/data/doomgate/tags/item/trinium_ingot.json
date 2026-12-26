@@ -1,8 +1,0 @@
-{
-	"replace": false,
-	"values":
-	[
-		"doomgate:trinium_ingot",
-		{"id": "#c:ingots/trinium", "required": false}
-	]
-}

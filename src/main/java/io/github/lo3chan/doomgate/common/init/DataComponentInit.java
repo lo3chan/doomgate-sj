@@ -16,8 +16,6 @@ import net.neoforged.neoforge.fluids.SimpleFluidContent;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import io.github.lo3chan.doomgate.StargateJourney;
-import io.github.lo3chan.doomgate.common.items.KaraKeshItem;
-import io.github.lo3chan.doomgate.common.items.SyringeItem;
 import io.github.lo3chan.doomgate.common.sgjourney.Address;
 import io.github.lo3chan.doomgate.common.sgjourney.PointOfOrigin;
 import io.github.lo3chan.doomgate.common.sgjourney.Symbols;
@@ -37,7 +35,6 @@ public class DataComponentInit
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<SimpleFluidContent>> FLUID = register("fluid", builder -> builder.persistent(SimpleFluidContent.CODEC));
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> ENTROPY = register("entropy", builder -> builder.persistent(Codec.INT));
     
-    public static final DeferredHolder<DataComponentType<?>, DataComponentType<KaraKeshItem.Mode>> KARA_KESH_MODE = register("kara_kesh_mode", builder -> builder.persistent(KaraKeshItem.Mode.CODEC));
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<Boolean>> IS_OPEN = register("is_open", builder -> builder.persistent(Codec.BOOL));
     
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<ResourceLocation>> SHIELD_TEXTURE = register("shield_texture", builder -> builder.persistent(ResourceLocation.CODEC));
@@ -49,13 +46,10 @@ public class DataComponentInit
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<String>> IDC = register("idc", builder -> builder.persistent(Codec.STRING));
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> FREQUENCY = register("frequency", builder -> builder.persistent(Codec.INT));
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<CompoundTag>> CRYSTAL_MEMORY = register("crystal_memory", builder -> builder.persistent(CompoundTag.CODEC));
-    public static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> NAQUADAH_FUEL = register("naquadah_fuel", builder -> builder.persistent(Codec.INT));
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> FUSION_FUEL = register("fusion_fuel", builder -> builder.persistent(Codec.INT));
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<Long>> REACTION_PROGRESS = register("reaction_progress", builder -> builder.persistent(Codec.LONG));
-    public static final DeferredHolder<DataComponentType<?>, DataComponentType<SyringeItem.Contents>> SYRINGE_CONTENTS = register("syringe_contents", builder -> builder.persistent(SyringeItem.CONTENTS_CODEC));
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<Integer>> INDEX = register("index", builder -> builder.persistent(Codec.INT));
     
-    public static final DeferredHolder<DataComponentType<?>, DataComponentType<CompoundTag>> GOAULD_INFO = register("goauld_info", builder -> builder.persistent(CompoundTag.CODEC));
 	
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<ResourceKey<Level>>> DIMENSION = register("dimension", builder -> builder.persistent(Level.RESOURCE_KEY_CODEC));
     public static final DeferredHolder<DataComponentType<?>, DataComponentType<Boolean>> SKIP_LOADED_CHUNKS = register("skip_loaded_chunks", builder -> builder.persistent(Codec.BOOL));

@@ -12,9 +12,7 @@ import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvi
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import io.github.lo3chan.doomgate.StargateJourney;
-import io.github.lo3chan.doomgate.common.world.features.SpireFeature;
 import io.github.lo3chan.doomgate.common.world.features.CrystalPatchFeature;
-import io.github.lo3chan.doomgate.common.world.features.configuration.SpireConfiguration;
 import io.github.lo3chan.doomgate.common.world.features.configuration.CrystalPatchConfiguration;
 
 public class FeatureInit
@@ -27,7 +25,6 @@ public class FeatureInit
 	
     
     
-	public static final Feature<SpireConfiguration> ORE_SPIRE_FEATURE = register("ore_spire", new SpireFeature(SpireConfiguration.CODEC));
 	public static final Feature<CrystalPatchConfiguration> CRYSTAL_PATCH_FEATURE = register("crystal_patch", new CrystalPatchFeature(CrystalPatchConfiguration.CODEC));
 	
 	
@@ -47,15 +44,11 @@ public class FeatureInit
 	//****************************************Feature Keys****************************************
 	//============================================================================================
 	
-    public static final ResourceKey<ConfiguredFeature<?, ?>> STONE_NAQUADAH_SPIRE_KEY = createKey("stone_naquadah_spire");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> BLACKSTONE_NAQUADAH_SPIRE_KEY = createKey("blackstone_naquadah_spire");
 	
     
     
 	public static void bootstrap(BootstrapContext<ConfiguredFeature<?, ?>> context)
 	{
-		register(context, STONE_NAQUADAH_SPIRE_KEY, ORE_SPIRE_FEATURE, new SpireConfiguration.SpireConfigurationBuilder(BlockStateProvider.simple(Blocks.STONE), BlockStateProvider.simple(BlockInit.NAQUADAH_ORE.get()), TagInit.Blocks.STONE_SPIRE_PROTRUDES_THROUGH).build());
-		register(context, BLACKSTONE_NAQUADAH_SPIRE_KEY, ORE_SPIRE_FEATURE, new SpireConfiguration.SpireConfigurationBuilder(BlockStateProvider.simple(Blocks.BLACKSTONE), BlockStateProvider.simple(BlockInit.NAQUADAH_ORE.get()), TagInit.Blocks.STONE_SPIRE_PROTRUDES_THROUGH).build());//TODO Change to Blackstone Naquadah
 	}
 	
 	

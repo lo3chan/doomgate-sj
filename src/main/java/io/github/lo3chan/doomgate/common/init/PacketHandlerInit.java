@@ -182,11 +182,6 @@ public final class PacketHandlerInit
 				ServerboundTransceiverUpdatePacket::handle);
 		
 		registrar.playToServer(
-				ServerboundLiquidizerUpdatePacket.TYPE,
-				ServerboundLiquidizerUpdatePacket.STREAM_CODEC,
-				ServerboundLiquidizerUpdatePacket::handle);
-		
-		registrar.playToServer(
 				ServerboundCrystallizerUpdatePacket.TYPE,
 				ServerboundCrystallizerUpdatePacket.STREAM_CODEC,
 				ServerboundCrystallizerUpdatePacket::handle);

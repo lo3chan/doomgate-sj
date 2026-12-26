@@ -58,10 +58,6 @@ public class StargateJourneyConfig
 		CommonTransmissionConfig.init(COMMON_BUILDER);
 		COMMON_BUILDER.pop();
 		
-		COMMON_BUILDER.push("Naquadah Generator Config");
-		CommonNaquadahGeneratorConfig.init(COMMON_BUILDER);
-		COMMON_BUILDER.pop();
-		
 		COMMON_BUILDER.push("Stargate Network Config");
 		CommonStargateNetworkConfig.init(COMMON_BUILDER);
 		COMMON_BUILDER.pop();
@@ -76,10 +72,6 @@ public class StargateJourneyConfig
 		
 		COMMON_BUILDER.push("Crystal Config");
 		CommonCrystalConfig.init(COMMON_BUILDER);
-		COMMON_BUILDER.pop();
-		
-		COMMON_BUILDER.push("Cable Config");
-		CommonCableConfig.init(COMMON_BUILDER);
 		COMMON_BUILDER.pop();
 		
 		COMMON_BUILDER.push("Genetic Config");
@@ -103,10 +95,6 @@ public class StargateJourneyConfig
 		ClientDHDConfig.init(CLIENT_BUILDER);
 		CLIENT_BUILDER.pop();
 		
-		CLIENT_BUILDER.push("Sky Config");
-		ClientSkyConfig.init(CLIENT_BUILDER);
-		CLIENT_BUILDER.pop();
-		
 		CLIENT_BUILDER.pop();
 		CLIENT_CONFIG = CLIENT_BUILDER.build();
 	}
@@ -126,8 +114,8 @@ public class StargateJourneyConfig
 		server.comment("Stargate Journey General Config");
 		
 		disable_energy_use = new SGJourneyConfigValue.BooleanValue(server, "server.disable_energy_requirements", 
-				false,
-				"Disable energy requirements for blocks added by Stargate Journey");
+				true, 
+				"Disable energy requirements for blocks added by Stargate Journey (port-2b default: naquadah generators removed)");
 	}
 	
 	private static void generalClientConfig(ModConfigSpec.Builder client)

@@ -1,11 +1,4 @@
 {
 	"replace": false,
-	"values":
-	[
-		"doomgate:naquadah_boots",
-		"doomgate:trinium_boots",
-		
-		"doomgate:jaffa_boots",
-		"doomgate:system_lord_boots"
-	]
+	"values": []
 }

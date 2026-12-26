@@ -1,8 +1,0 @@
-{
-	"replace": false,
-	"values":
-	[
-		"doomgate:naquadah_rod",
-		{"id": "#c:rods/naquadah", "required": false}
-	]
-}

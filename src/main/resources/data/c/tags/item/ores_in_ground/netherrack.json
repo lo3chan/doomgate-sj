@@ -1,9 +1,4 @@
 {
 	"replace": false,
-	"values":
-	[
-		"doomgate:nether_naquadah_ore",
-		"doomgate:nether_naquadria_ore",
-		"doomgate:nether_trinium_ore"
-	]
+	"values": []
 }

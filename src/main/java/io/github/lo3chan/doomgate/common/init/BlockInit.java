@@ -29,12 +29,7 @@ import io.github.lo3chan.doomgate.common.blocks.tech_interface.CrystalInterfaceB
 import io.github.lo3chan.doomgate.common.blocks.transporter.AncientTransportRingsBlock;
 import io.github.lo3chan.doomgate.common.blocks.transporter.GoauldTransportRingsBlock;
 import io.github.lo3chan.doomgate.common.blocks.transporter_controller.GoauldRingPanelBlock;
-import io.github.lo3chan.doomgate.common.blocks.zpm.ZPMHolderBlock;
-import io.github.lo3chan.doomgate.common.blocks.zpm.ZPMHubBlock;
-import io.github.lo3chan.doomgate.common.blocks.zpm.ZPMPlugBlock;
-import io.github.lo3chan.doomgate.common.blocks.zpm.ZPMPortBlock;
 import io.github.lo3chan.doomgate.common.config.CommonInterfaceConfig;
-import io.github.lo3chan.doomgate.common.config.CommonNaquadahGeneratorConfig;
 import io.github.lo3chan.doomgate.common.config.CommonTechConfig;
 import io.github.lo3chan.doomgate.common.items.blocks.*;
 
@@ -188,395 +183,41 @@ public class BlockInit
 			() -> new UnityClusterBlock(7, 3, BlockBehaviour.Properties.of().mapColor(MapColor.DIAMOND).strength(1.5F).sound(SoundType.GLASS).requiresCorrectToolForDrops()));
 	
 	// Ores
-	public static final DeferredBlock<NaquadriaOreBlock> NAQUADRIA_ORE = registerBlock("naquadria_ore",
-			() -> new NaquadriaOreBlock(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(3.0F).requiresCorrectToolForDrops(), 8.0F));
-	public static final DeferredBlock<NaquadriaOreBlock> NETHER_NAQUADRIA_ORE = registerBlock("nether_naquadria_ore",
-			() -> new NaquadriaOreBlock(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(3.0F).requiresCorrectToolForDrops(), 8.0F));
-	public static final DeferredBlock<NaquadriaOreBlock> DEEPSLATE_NAQUADRIA_ORE = registerBlock("deepslate_naquadria_ore",
-			() -> new NaquadriaOreBlock(BlockBehaviour.Properties.of().mapColor(MapColor.DEEPSLATE).strength(4.5F, 3.0F).requiresCorrectToolForDrops(), 8.0F));
-	public static final DeferredBlock<NaquadahOreBlock> NAQUADAH_ORE = registerBlock("naquadah_ore",
-			() -> new NaquadahOreBlock(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(3.0F).requiresCorrectToolForDrops(), NAQUADRIA_ORE::get, 4.0F));
-	public static final DeferredBlock<NaquadahOreBlock> NETHER_NAQUADAH_ORE = registerBlock("nether_naquadah_ore",
-			() -> new NaquadahOreBlock(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(3.0F).requiresCorrectToolForDrops(), NETHER_NAQUADRIA_ORE::get, 4.0F));
-	public static final DeferredBlock<NaquadahOreBlock> DEEPSLATE_NAQUADAH_ORE = registerBlock("deepslate_naquadah_ore",
-			() -> new NaquadahOreBlock(BlockBehaviour.Properties.of().mapColor(MapColor.DEEPSLATE).strength(4.5F, 3.0F).requiresCorrectToolForDrops(), DEEPSLATE_NAQUADRIA_ORE::get, 4.0F));
-	public static final DeferredBlock<Block> TRINIUM_ORE = registerBlock("trinium_ore",
-			() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.DEEPSLATE).strength(4.5F, 3.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> NETHER_TRINIUM_ORE = registerBlock("nether_trinium_ore",
-			() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(3.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> DEEPSLATE_TRINIUM_ORE = registerBlock("deepslate_trinium_ore",
-			() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.DEEPSLATE).strength(4.5F, 3.0F).requiresCorrectToolForDrops()));
 	// Raw Blocks
-	public static final DeferredBlock<NaquadriaOreBlock> RAW_NAQUADRIA_BLOCK = registerBlock("raw_naquadria_block",
-			() -> new NaquadriaOreBlock(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(5.0F, 6.0F).requiresCorrectToolForDrops(), 16.0F));
-	public static final DeferredBlock<NaquadahOreBlock> RAW_NAQUADAH_BLOCK = registerBlock("raw_naquadah_block",
-			() -> new NaquadahOreBlock(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(5.0F, 6.0F).requiresCorrectToolForDrops(), RAW_NAQUADRIA_BLOCK::get, 8.0F));
-	public static final DeferredBlock<ExplosiveBlock> PURE_NAQUADAH_BLOCK = registerBlock("pure_naquadah_block",
-			() -> new ExplosiveBlock(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(5.0F, 6.0F).requiresCorrectToolForDrops(), 16.0F), Rarity.UNCOMMON, 64);
-	public static final DeferredBlock<Block> RAW_TRINIUM_BLOCK = registerBlock("raw_trinium_block",
-			() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
 	// Liquids
-	public static final DeferredBlock<LiquidBlock> LIQUID_NAQUADAH_BLOCK = BLOCKS.register("liquid_naquadah",
-			() -> new LiquidBlock(FluidInit.LIQUID_NAQUADAH_SOURCE.get(), BlockBehaviour.Properties.of().mapColor(MapColor.WATER).replaceable().noCollission().strength(100.0F).pushReaction(PushReaction.DESTROY).noLootTable().liquid().sound(SoundType.EMPTY)));
-	public static final DeferredBlock<LiquidBlock> HEAVY_LIQUID_NAQUADAH_BLOCK = BLOCKS.register("heavy_liquid_naquadah",
-			() -> new LiquidBlock(FluidInit.HEAVY_LIQUID_NAQUADAH_SOURCE.get(), BlockBehaviour.Properties.of().mapColor(MapColor.WATER).replaceable().noCollission().strength(100.0F).pushReaction(PushReaction.DESTROY).noLootTable().liquid().sound(SoundType.EMPTY)));
 	// Naquadah Blocks
-	public static final DeferredBlock<Block> NAQUADAH_BLOCK = registerBlock("naquadah_block",
-			() -> new RotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(4.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> NAQUADAH_STAIRS = registerBlock("naquadah_stairs",
-			() -> new StairBlock(NAQUADAH_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(4.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> NAQUADAH_SLAB = registerBlock("naquadah_slab",
-			() -> new SlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(4.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<Block> CUT_NAQUADAH_BLOCK = registerBlock("cut_naquadah_block",
-			() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(4.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> CUT_NAQUADAH_STAIRS = registerBlock("cut_naquadah_stairs",
-			() -> new StairBlock(CUT_NAQUADAH_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(4.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> CUT_NAQUADAH_SLAB = registerBlock("cut_naquadah_slab",
-			() -> new SlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(4.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<Block> NAQUADAH_PILLAR = registerBlock("naquadah_pillar",
-			() -> new RotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(4.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<Block> POLISHED_NAQUADAH_BLOCK = registerBlock("polished_naquadah_block",
-			() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(4.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> POLISHED_NAQUADAH_STAIRS = registerBlock("polished_naquadah_stairs",
-			() -> new StairBlock(POLISHED_NAQUADAH_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(4.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> POLISHED_NAQUADAH_SLAB = registerBlock("polished_naquadah_slab",
-			() -> new SlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(4.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<Block> CHISELED_NAQUADAH_BLOCK = registerBlock("chiseled_naquadah_block",
-			() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(4.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<Block> SMOOTH_NAQUADAH_BLOCK = registerBlock("smooth_naquadah_block",
-			() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(4.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> SMOOTH_NAQUADAH_STAIRS = registerBlock("smooth_naquadah_stairs",
-			() -> new StairBlock(SMOOTH_NAQUADAH_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(4.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> SMOOTH_NAQUADAH_SLAB = registerBlock("smooth_naquadah_slab",
-			() -> new SlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(4.0F, 6.0F).requiresCorrectToolForDrops()));
 	// Naquadah-Copper Blocks
-	public static final DeferredBlock<WeatheringRotatedPillarBlock> NAQUADAH_COPPER_BLOCK = registerBlock("naquadah_copper_block",
-			() -> new WeatheringRotatedPillarBlock(SGJourneyWeatheringBlock.WeatherState.UNAFFECTED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringRotatedPillarBlock> EXPOSED_NAQUADAH_COPPER_BLOCK = registerBlock("exposed_naquadah_copper_block",
-			() -> new WeatheringRotatedPillarBlock(SGJourneyWeatheringBlock.WeatherState.EXPOSED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringRotatedPillarBlock> WEATHERED_NAQUADAH_COPPER_BLOCK = registerBlock("weathered_naquadah_copper_block",
-			() -> new WeatheringRotatedPillarBlock(SGJourneyWeatheringBlock.WeatherState.WEATHERED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringRotatedPillarBlock> OXIDIZED_NAQUADAH_COPPER_BLOCK = registerBlock("oxidized_naquadah_copper_block",
-			() -> new WeatheringRotatedPillarBlock(SGJourneyWeatheringBlock.WeatherState.OXIDIZED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedRotatedPillarBlock> WAXED_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_naquadah_copper_block",
-			() -> new WaxedRotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedRotatedPillarBlock> WAXED_EXPOSED_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_exposed_naquadah_copper_block",
-			() -> new WaxedRotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedRotatedPillarBlock> WAXED_WEATHERED_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_weathered_naquadah_copper_block",
-			() -> new WaxedRotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedRotatedPillarBlock> WAXED_OXIDIZED_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_oxidized_naquadah_copper_block",
-			() -> new WaxedRotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<WeatheringStairBlock> NAQUADAH_COPPER_STAIRS = registerBlock("naquadah_copper_stairs",
-			() -> new WeatheringStairBlock(SGJourneyWeatheringBlock.WeatherState.UNAFFECTED, NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringStairBlock> EXPOSED_NAQUADAH_COPPER_STAIRS = registerBlock("exposed_naquadah_copper_stairs",
-			() -> new WeatheringStairBlock(SGJourneyWeatheringBlock.WeatherState.EXPOSED, EXPOSED_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringStairBlock> WEATHERED_NAQUADAH_COPPER_STAIRS = registerBlock("weathered_naquadah_copper_stairs",
-			() -> new WeatheringStairBlock(SGJourneyWeatheringBlock.WeatherState.WEATHERED, WEATHERED_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringStairBlock> OXIDIZED_NAQUADAH_COPPER_STAIRS = registerBlock("oxidized_naquadah_copper_stairs",
-			() -> new WeatheringStairBlock(SGJourneyWeatheringBlock.WeatherState.OXIDIZED, OXIDIZED_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedStairBlock> WAXED_NAQUADAH_COPPER_STAIRS = registerBlock("waxed_naquadah_copper_stairs",
-			() -> new WaxedStairBlock(WAXED_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedStairBlock> WAXED_EXPOSED_NAQUADAH_COPPER_STAIRS = registerBlock("waxed_exposed_naquadah_copper_stairs",
-			() -> new WaxedStairBlock(WAXED_EXPOSED_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedStairBlock> WAXED_WEATHERED_NAQUADAH_COPPER_STAIRS = registerBlock("waxed_weathered_naquadah_copper_stairs",
-			() -> new WaxedStairBlock(WAXED_WEATHERED_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedStairBlock> WAXED_OXIDIZED_NAQUADAH_COPPER_STAIRS = registerBlock("waxed_oxidized_naquadah_copper_stairs",
-			() -> new WaxedStairBlock(WAXED_OXIDIZED_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<WeatheringSlabBlock> NAQUADAH_COPPER_SLAB = registerBlock("naquadah_copper_slab",
-			() -> new WeatheringSlabBlock(SGJourneyWeatheringBlock.WeatherState.UNAFFECTED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringSlabBlock> EXPOSED_NAQUADAH_COPPER_SLAB = registerBlock("exposed_naquadah_copper_slab",
-			() -> new WeatheringSlabBlock(SGJourneyWeatheringBlock.WeatherState.EXPOSED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringSlabBlock> WEATHERED_NAQUADAH_COPPER_SLAB = registerBlock("weathered_naquadah_copper_slab",
-			() -> new WeatheringSlabBlock(SGJourneyWeatheringBlock.WeatherState.WEATHERED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringSlabBlock> OXIDIZED_NAQUADAH_COPPER_SLAB = registerBlock("oxidized_naquadah_copper_slab",
-			() -> new WeatheringSlabBlock(SGJourneyWeatheringBlock.WeatherState.OXIDIZED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedSlabBlock> WAXED_NAQUADAH_COPPER_SLAB = registerBlock("waxed_naquadah_copper_slab",
-			() -> new WaxedSlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedSlabBlock> WAXED_EXPOSED_NAQUADAH_COPPER_SLAB = registerBlock("waxed_exposed_naquadah_copper_slab",
-			() -> new WaxedSlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedSlabBlock> WAXED_WEATHERED_NAQUADAH_COPPER_SLAB = registerBlock("waxed_weathered_naquadah_copper_slab",
-			() -> new WaxedSlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedSlabBlock> WAXED_OXIDIZED_NAQUADAH_COPPER_SLAB = registerBlock("waxed_oxidized_naquadah_copper_slab",
-			() -> new WaxedSlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<WeatheringFullBlock> CUT_NAQUADAH_COPPER_BLOCK = registerBlock("cut_naquadah_copper_block",
-			() -> new WeatheringFullBlock(SGJourneyWeatheringBlock.WeatherState.UNAFFECTED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringFullBlock> EXPOSED_CUT_NAQUADAH_COPPER_BLOCK = registerBlock("exposed_cut_naquadah_copper_block",
-			() -> new WeatheringFullBlock(SGJourneyWeatheringBlock.WeatherState.EXPOSED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringFullBlock> WEATHERED_CUT_NAQUADAH_COPPER_BLOCK = registerBlock("weathered_cut_naquadah_copper_block",
-			() -> new WeatheringFullBlock(SGJourneyWeatheringBlock.WeatherState.WEATHERED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringFullBlock> OXIDIZED_CUT_NAQUADAH_COPPER_BLOCK = registerBlock("oxidized_cut_naquadah_copper_block",
-			() -> new WeatheringFullBlock(SGJourneyWeatheringBlock.WeatherState.OXIDIZED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedFullBlock> WAXED_CUT_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_cut_naquadah_copper_block",
-			() -> new WaxedFullBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedFullBlock> WAXED_EXPOSED_CUT_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_exposed_cut_naquadah_copper_block",
-			() -> new WaxedFullBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedFullBlock> WAXED_WEATHERED_CUT_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_weathered_cut_naquadah_copper_block",
-			() -> new WaxedFullBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedFullBlock> WAXED_OXIDIZED_CUT_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_oxidized_cut_naquadah_copper_block",
-			() -> new WaxedFullBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<WeatheringStairBlock> CUT_NAQUADAH_COPPER_STAIRS = registerBlock("cut_naquadah_copper_stairs",
-			() -> new WeatheringStairBlock(SGJourneyWeatheringBlock.WeatherState.UNAFFECTED, CUT_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringStairBlock> EXPOSED_CUT_NAQUADAH_COPPER_STAIRS = registerBlock("exposed_cut_naquadah_copper_stairs",
-			() -> new WeatheringStairBlock(SGJourneyWeatheringBlock.WeatherState.EXPOSED, EXPOSED_CUT_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringStairBlock> WEATHERED_CUT_NAQUADAH_COPPER_STAIRS = registerBlock("weathered_cut_naquadah_copper_stairs",
-			() -> new WeatheringStairBlock(SGJourneyWeatheringBlock.WeatherState.WEATHERED, WEATHERED_CUT_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringStairBlock> OXIDIZED_CUT_NAQUADAH_COPPER_STAIRS = registerBlock("oxidized_cut_naquadah_copper_stairs",
-			() -> new WeatheringStairBlock(SGJourneyWeatheringBlock.WeatherState.OXIDIZED, OXIDIZED_CUT_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedStairBlock> WAXED_CUT_NAQUADAH_COPPER_STAIRS = registerBlock("waxed_cut_naquadah_copper_stairs",
-			() -> new WaxedStairBlock(WAXED_CUT_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedStairBlock> WAXED_EXPOSED_CUT_NAQUADAH_COPPER_STAIRS = registerBlock("waxed_exposed_cut_naquadah_copper_stairs",
-			() -> new WaxedStairBlock(WAXED_EXPOSED_CUT_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedStairBlock> WAXED_WEATHERED_CUT_NAQUADAH_COPPER_STAIRS = registerBlock("waxed_weathered_cut_naquadah_copper_stairs",
-			() -> new WaxedStairBlock(WAXED_WEATHERED_CUT_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedStairBlock> WAXED_OXIDIZED_CUT_NAQUADAH_COPPER_STAIRS = registerBlock("waxed_oxidized_cut_naquadah_copper_stairs",
-			() -> new WaxedStairBlock(WAXED_OXIDIZED_CUT_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<WeatheringSlabBlock> CUT_NAQUADAH_COPPER_SLAB = registerBlock("cut_naquadah_copper_slab",
-			() -> new WeatheringSlabBlock(SGJourneyWeatheringBlock.WeatherState.UNAFFECTED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringSlabBlock> EXPOSED_CUT_NAQUADAH_COPPER_SLAB = registerBlock("exposed_cut_naquadah_copper_slab",
-			() -> new WeatheringSlabBlock(SGJourneyWeatheringBlock.WeatherState.EXPOSED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringSlabBlock> WEATHERED_CUT_NAQUADAH_COPPER_SLAB = registerBlock("weathered_cut_naquadah_copper_slab",
-			() -> new WeatheringSlabBlock(SGJourneyWeatheringBlock.WeatherState.WEATHERED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringSlabBlock> OXIDIZED_CUT_NAQUADAH_COPPER_SLAB = registerBlock("oxidized_cut_naquadah_copper_slab",
-			() -> new WeatheringSlabBlock(SGJourneyWeatheringBlock.WeatherState.OXIDIZED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedSlabBlock> WAXED_CUT_NAQUADAH_COPPER_SLAB = registerBlock("waxed_cut_naquadah_copper_slab",
-			() -> new WaxedSlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedSlabBlock> WAXED_EXPOSED_CUT_NAQUADAH_COPPER_SLAB = registerBlock("waxed_exposed_cut_naquadah_copper_slab",
-			() -> new WaxedSlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedSlabBlock> WAXED_WEATHERED_CUT_NAQUADAH_COPPER_SLAB = registerBlock("waxed_weathered_cut_naquadah_copper_slab",
-			() -> new WaxedSlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedSlabBlock> WAXED_OXIDIZED_CUT_NAQUADAH_COPPER_SLAB = registerBlock("waxed_oxidized_cut_naquadah_copper_slab",
-			() -> new WaxedSlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<Block> NAQUADAH_COPPER_PILLAR = registerBlock("naquadah_copper_pillar",
-			() -> new WeatheringRotatedPillarBlock(SGJourneyWeatheringBlock.WeatherState.UNAFFECTED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> EXPOSED_NAQUADAH_COPPER_PILLAR = registerBlock("exposed_naquadah_copper_pillar",
-			() -> new WeatheringRotatedPillarBlock(SGJourneyWeatheringBlock.WeatherState.EXPOSED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> WEATHERED_NAQUADAH_COPPER_PILLAR = registerBlock("weathered_naquadah_copper_pillar",
-			() -> new WeatheringRotatedPillarBlock(SGJourneyWeatheringBlock.WeatherState.WEATHERED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> OXIDIZED_NAQUADAH_COPPER_PILLAR = registerBlock("oxidized_naquadah_copper_pillar",
-			() -> new WeatheringRotatedPillarBlock(SGJourneyWeatheringBlock.WeatherState.OXIDIZED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> WAXED_NAQUADAH_COPPER_PILLAR = registerBlock("waxed_naquadah_copper_pillar",
-			() -> new WaxedRotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> WAXED_EXPOSED_NAQUADAH_COPPER_PILLAR = registerBlock("waxed_exposed_naquadah_copper_pillar",
-			() -> new WaxedRotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> WAXED_WEATHERED_NAQUADAH_COPPER_PILLAR = registerBlock("waxed_weathered_naquadah_copper_pillar",
-			() -> new WaxedRotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> WAXED_OXIDIZED_NAQUADAH_COPPER_PILLAR = registerBlock("waxed_oxidized_naquadah_copper_pillar",
-			() -> new WaxedRotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<WeatheringFullBlock> POLISHED_NAQUADAH_COPPER_BLOCK = registerBlock("polished_naquadah_copper_block",
-			() -> new WeatheringFullBlock(SGJourneyWeatheringBlock.WeatherState.UNAFFECTED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringFullBlock> EXPOSED_POLISHED_NAQUADAH_COPPER_BLOCK = registerBlock("exposed_polished_naquadah_copper_block",
-			() -> new WeatheringFullBlock(SGJourneyWeatheringBlock.WeatherState.EXPOSED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringFullBlock> WEATHERED_POLISHED_NAQUADAH_COPPER_BLOCK = registerBlock("weathered_polished_naquadah_copper_block",
-			() -> new WeatheringFullBlock(SGJourneyWeatheringBlock.WeatherState.WEATHERED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringFullBlock> OXIDIZED_POLISHED_NAQUADAH_COPPER_BLOCK = registerBlock("oxidized_polished_naquadah_copper_block",
-			() -> new WeatheringFullBlock(SGJourneyWeatheringBlock.WeatherState.OXIDIZED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedFullBlock> WAXED_POLISHED_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_polished_naquadah_copper_block",
-			() -> new WaxedFullBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedFullBlock> WAXED_EXPOSED_POLISHED_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_exposed_polished_naquadah_copper_block",
-			() -> new WaxedFullBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedFullBlock> WAXED_WEATHERED_POLISHED_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_weathered_polished_naquadah_copper_block",
-			() -> new WaxedFullBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedFullBlock> WAXED_OXIDIZED_POLISHED_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_oxidized_polished_naquadah_copper_block",
-			() -> new WaxedFullBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<WeatheringStairBlock> POLISHED_NAQUADAH_COPPER_STAIRS = registerBlock("polished_naquadah_copper_stairs",
-			() -> new WeatheringStairBlock(SGJourneyWeatheringBlock.WeatherState.UNAFFECTED, POLISHED_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringStairBlock> EXPOSED_POLISHED_NAQUADAH_COPPER_STAIRS = registerBlock("exposed_polished_naquadah_copper_stairs",
-			() -> new WeatheringStairBlock(SGJourneyWeatheringBlock.WeatherState.EXPOSED, EXPOSED_POLISHED_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringStairBlock> WEATHERED_POLISHED_NAQUADAH_COPPER_STAIRS = registerBlock("weathered_polished_naquadah_copper_stairs",
-			() -> new WeatheringStairBlock(SGJourneyWeatheringBlock.WeatherState.WEATHERED, WEATHERED_POLISHED_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringStairBlock> OXIDIZED_POLISHED_NAQUADAH_COPPER_STAIRS = registerBlock("oxidized_polished_naquadah_copper_stairs",
-			() -> new WeatheringStairBlock(SGJourneyWeatheringBlock.WeatherState.OXIDIZED, OXIDIZED_POLISHED_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedStairBlock> WAXED_POLISHED_NAQUADAH_COPPER_STAIRS = registerBlock("waxed_polished_naquadah_copper_stairs",
-			() -> new WaxedStairBlock(WAXED_POLISHED_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedStairBlock> WAXED_EXPOSED_POLISHED_NAQUADAH_COPPER_STAIRS = registerBlock("waxed_exposed_polished_naquadah_copper_stairs",
-			() -> new WaxedStairBlock(WAXED_EXPOSED_POLISHED_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedStairBlock> WAXED_WEATHERED_POLISHED_NAQUADAH_COPPER_STAIRS = registerBlock("waxed_weathered_polished_naquadah_copper_stairs",
-			() -> new WaxedStairBlock(WAXED_WEATHERED_POLISHED_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedStairBlock> WAXED_OXIDIZED_POLISHED_NAQUADAH_COPPER_STAIRS = registerBlock("waxed_oxidized_polished_naquadah_copper_stairs",
-			() -> new WaxedStairBlock(WAXED_OXIDIZED_POLISHED_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<WeatheringSlabBlock> POLISHED_NAQUADAH_COPPER_SLAB = registerBlock("polished_naquadah_copper_slab",
-			() -> new WeatheringSlabBlock(SGJourneyWeatheringBlock.WeatherState.UNAFFECTED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringSlabBlock> EXPOSED_POLISHED_NAQUADAH_COPPER_SLAB = registerBlock("exposed_polished_naquadah_copper_slab",
-			() -> new WeatheringSlabBlock(SGJourneyWeatheringBlock.WeatherState.EXPOSED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringSlabBlock> WEATHERED_POLISHED_NAQUADAH_COPPER_SLAB = registerBlock("weathered_polished_naquadah_copper_slab",
-			() -> new WeatheringSlabBlock(SGJourneyWeatheringBlock.WeatherState.WEATHERED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringSlabBlock> OXIDIZED_POLISHED_NAQUADAH_COPPER_SLAB = registerBlock("oxidized_polished_naquadah_copper_slab",
-			() -> new WeatheringSlabBlock(SGJourneyWeatheringBlock.WeatherState.OXIDIZED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedSlabBlock> WAXED_POLISHED_NAQUADAH_COPPER_SLAB = registerBlock("waxed_polished_naquadah_copper_slab",
-			() -> new WaxedSlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedSlabBlock> WAXED_EXPOSED_POLISHED_NAQUADAH_COPPER_SLAB = registerBlock("waxed_exposed_polished_naquadah_copper_slab",
-			() -> new WaxedSlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedSlabBlock> WAXED_WEATHERED_POLISHED_NAQUADAH_COPPER_SLAB = registerBlock("waxed_weathered_polished_naquadah_copper_slab",
-			() -> new WaxedSlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedSlabBlock> WAXED_OXIDIZED_POLISHED_NAQUADAH_COPPER_SLAB = registerBlock("waxed_oxidized_polished_naquadah_copper_slab",
-			() -> new WaxedSlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<Block> CHISELED_NAQUADAH_COPPER_BLOCK = registerBlock("chiseled_naquadah_copper_block",
-			() -> new WeatheringFullBlock(SGJourneyWeatheringBlock.WeatherState.UNAFFECTED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> EXPOSED_CHISELED_NAQUADAH_COPPER_BLOCK = registerBlock("exposed_chiseled_naquadah_copper_block",
-			() -> new WeatheringFullBlock(SGJourneyWeatheringBlock.WeatherState.EXPOSED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> WEATHERED_CHISELED_NAQUADAH_COPPER_BLOCK = registerBlock("weathered_chiseled_naquadah_copper_block",
-			() -> new WeatheringFullBlock(SGJourneyWeatheringBlock.WeatherState.WEATHERED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> OXIDIZED_CHISELED_NAQUADAH_COPPER_BLOCK = registerBlock("oxidized_chiseled_naquadah_copper_block",
-			() -> new WeatheringFullBlock(SGJourneyWeatheringBlock.WeatherState.OXIDIZED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> WAXED_CHISELED_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_chiseled_naquadah_copper_block",
-			() -> new WaxedFullBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> WAXED_EXPOSED_CHISELED_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_exposed_chiseled_naquadah_copper_block",
-			() -> new WaxedFullBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> WAXED_WEATHERED_CHISELED_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_weathered_chiseled_naquadah_copper_block",
-			() -> new WaxedFullBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> WAXED_OXIDIZED_CHISELED_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_oxidized_chiseled_naquadah_copper_block",
-			() -> new WaxedFullBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<WeatheringPillarLampBlock> NAQUADAH_COPPER_LAMP = registerBlock("naquadah_copper_lamp",
-			() -> new WeatheringPillarLampBlock(SGJourneyWeatheringBlock.WeatherState.UNAFFECTED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops(), 15));
-	public static final DeferredBlock<WeatheringPillarLampBlock> EXPOSED_NAQUADAH_COPPER_LAMP = registerBlock("exposed_naquadah_copper_lamp",
-			() -> new WeatheringPillarLampBlock(SGJourneyWeatheringBlock.WeatherState.EXPOSED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops(), 12));
-	public static final DeferredBlock<WeatheringPillarLampBlock> WEATHERED_NAQUADAH_COPPER_LAMP = registerBlock("weathered_naquadah_copper_lamp",
-			() -> new WeatheringPillarLampBlock(SGJourneyWeatheringBlock.WeatherState.WEATHERED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops(), 9));
-	public static final DeferredBlock<WeatheringPillarLampBlock> OXIDIZED_NAQUADAH_COPPER_LAMP = registerBlock("oxidized_naquadah_copper_lamp",
-			() -> new WeatheringPillarLampBlock(SGJourneyWeatheringBlock.WeatherState.OXIDIZED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops(), 6));
-	public static final DeferredBlock<WaxedPillarLampBlock> WAXED_NAQUADAH_COPPER_LAMP = registerBlock("waxed_naquadah_copper_lamp",
-			() -> new WaxedPillarLampBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops(), 15));
-	public static final DeferredBlock<WaxedPillarLampBlock> WAXED_EXPOSED_NAQUADAH_COPPER_LAMP = registerBlock("waxed_exposed_naquadah_copper_lamp",
-			() -> new WaxedPillarLampBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops(), 12));
-	public static final DeferredBlock<WaxedPillarLampBlock> WAXED_WEATHERED_NAQUADAH_COPPER_LAMP = registerBlock("waxed_weathered_naquadah_copper_lamp",
-			() -> new WaxedPillarLampBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops(), 9));
-	public static final DeferredBlock<WaxedPillarLampBlock> WAXED_OXIDIZED_NAQUADAH_COPPER_LAMP = registerBlock("waxed_oxidized_naquadah_copper_lamp",
-			() -> new WaxedPillarLampBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops(), 6));
 	
-	public static final DeferredBlock<WeatheringFullBlock> SMOOTH_NAQUADAH_COPPER_BLOCK = registerBlock("smooth_naquadah_copper_block",
-			() -> new WeatheringFullBlock(SGJourneyWeatheringBlock.WeatherState.UNAFFECTED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringFullBlock> EXPOSED_SMOOTH_NAQUADAH_COPPER_BLOCK = registerBlock("exposed_smooth_naquadah_copper_block",
-			() -> new WeatheringFullBlock(SGJourneyWeatheringBlock.WeatherState.EXPOSED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringFullBlock> WEATHERED_SMOOTH_NAQUADAH_COPPER_BLOCK = registerBlock("weathered_smooth_naquadah_copper_block",
-			() -> new WeatheringFullBlock(SGJourneyWeatheringBlock.WeatherState.WEATHERED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringFullBlock> OXIDIZED_SMOOTH_NAQUADAH_COPPER_BLOCK = registerBlock("oxidized_smooth_naquadah_copper_block",
-			() -> new WeatheringFullBlock(SGJourneyWeatheringBlock.WeatherState.OXIDIZED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedFullBlock> WAXED_SMOOTH_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_smooth_naquadah_copper_block",
-			() -> new WaxedFullBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedFullBlock> WAXED_EXPOSED_SMOOTH_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_exposed_smooth_naquadah_copper_block",
-			() -> new WaxedFullBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedFullBlock> WAXED_WEATHERED_SMOOTH_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_weathered_smooth_naquadah_copper_block",
-			() -> new WaxedFullBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedFullBlock> WAXED_OXIDIZED_SMOOTH_NAQUADAH_COPPER_BLOCK = registerBlock("waxed_oxidized_smooth_naquadah_copper_block",
-			() -> new WaxedFullBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<WeatheringStairBlock> SMOOTH_NAQUADAH_COPPER_STAIRS = registerBlock("smooth_naquadah_copper_stairs",
-			() -> new WeatheringStairBlock(SGJourneyWeatheringBlock.WeatherState.UNAFFECTED, SMOOTH_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringStairBlock> EXPOSED_SMOOTH_NAQUADAH_COPPER_STAIRS = registerBlock("exposed_smooth_naquadah_copper_stairs",
-			() -> new WeatheringStairBlock(SGJourneyWeatheringBlock.WeatherState.EXPOSED, EXPOSED_SMOOTH_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringStairBlock> WEATHERED_SMOOTH_NAQUADAH_COPPER_STAIRS = registerBlock("weathered_smooth_naquadah_copper_stairs",
-			() -> new WeatheringStairBlock(SGJourneyWeatheringBlock.WeatherState.WEATHERED, WEATHERED_SMOOTH_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringStairBlock> OXIDIZED_SMOOTH_NAQUADAH_COPPER_STAIRS = registerBlock("oxidized_smooth_naquadah_copper_stairs",
-			() -> new WeatheringStairBlock(SGJourneyWeatheringBlock.WeatherState.OXIDIZED, OXIDIZED_SMOOTH_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedStairBlock> WAXED_SMOOTH_NAQUADAH_COPPER_STAIRS = registerBlock("waxed_smooth_naquadah_copper_stairs",
-			() -> new WaxedStairBlock(WAXED_SMOOTH_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedStairBlock> WAXED_EXPOSED_SMOOTH_NAQUADAH_COPPER_STAIRS = registerBlock("waxed_exposed_smooth_naquadah_copper_stairs",
-			() -> new WaxedStairBlock(WAXED_EXPOSED_SMOOTH_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedStairBlock> WAXED_WEATHERED_SMOOTH_NAQUADAH_COPPER_STAIRS = registerBlock("waxed_weathered_smooth_naquadah_copper_stairs",
-			() -> new WaxedStairBlock(WAXED_WEATHERED_SMOOTH_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedStairBlock> WAXED_OXIDIZED_SMOOTH_NAQUADAH_COPPER_STAIRS = registerBlock("waxed_oxidized_smooth_naquadah_copper_stairs",
-			() -> new WaxedStairBlock(WAXED_OXIDIZED_SMOOTH_NAQUADAH_COPPER_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<WeatheringSlabBlock> SMOOTH_NAQUADAH_COPPER_SLAB = registerBlock("smooth_naquadah_copper_slab",
-			() -> new WeatheringSlabBlock(SGJourneyWeatheringBlock.WeatherState.UNAFFECTED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringSlabBlock> EXPOSED_SMOOTH_NAQUADAH_COPPER_SLAB = registerBlock("exposed_smooth_naquadah_copper_slab",
-			() -> new WeatheringSlabBlock(SGJourneyWeatheringBlock.WeatherState.EXPOSED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringSlabBlock> WEATHERED_SMOOTH_NAQUADAH_COPPER_SLAB = registerBlock("weathered_smooth_naquadah_copper_slab",
-			() -> new WeatheringSlabBlock(SGJourneyWeatheringBlock.WeatherState.WEATHERED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WeatheringSlabBlock> OXIDIZED_SMOOTH_NAQUADAH_COPPER_SLAB = registerBlock("oxidized_smooth_naquadah_copper_slab",
-			() -> new WeatheringSlabBlock(SGJourneyWeatheringBlock.WeatherState.OXIDIZED, BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedSlabBlock> WAXED_SMOOTH_NAQUADAH_COPPER_SLAB = registerBlock("waxed_smooth_naquadah_copper_slab",
-			() -> new WaxedSlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedSlabBlock> WAXED_EXPOSED_SMOOTH_NAQUADAH_COPPER_SLAB = registerBlock("waxed_exposed_smooth_naquadah_copper_slab",
-			() -> new WaxedSlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedSlabBlock> WAXED_WEATHERED_SMOOTH_NAQUADAH_COPPER_SLAB = registerBlock("waxed_weathered_smooth_naquadah_copper_slab",
-			() -> new WaxedSlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<WaxedSlabBlock> WAXED_OXIDIZED_SMOOTH_NAQUADAH_COPPER_SLAB = registerBlock("waxed_oxidized_smooth_naquadah_copper_slab",
-			() -> new WaxedSlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).sound(SoundType.COPPER).strength(5.0F, 6.0F).requiresCorrectToolForDrops()));
 	// Naquadah-Iron Blocks
-	public static final DeferredBlock<Block> NAQUADAH_IRON_BLOCK = registerBlock("naquadah_iron_block",
-			() -> new RotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 9.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> NAQUADAH_IRON_STAIRS = registerBlock("naquadah_iron_stairs",
-			() -> new StairBlock(NAQUADAH_IRON_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 9.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> NAQUADAH_IRON_SLAB = registerBlock("naquadah_iron_slab",
-			() -> new SlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 9.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<Block> CUT_NAQUADAH_IRON_BLOCK = registerBlock("cut_naquadah_iron_block",
-			() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 9.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> CUT_NAQUADAH_IRON_STAIRS = registerBlock("cut_naquadah_iron_stairs",
-			() -> new StairBlock(CUT_NAQUADAH_IRON_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 9.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> CUT_NAQUADAH_IRON_SLAB = registerBlock("cut_naquadah_iron_slab",
-			() -> new SlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 9.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<Block> NAQUADAH_IRON_PILLAR = registerBlock("naquadah_iron_pillar",
-			() -> new RotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 9.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<Block> POLISHED_NAQUADAH_IRON_BLOCK = registerBlock("polished_naquadah_iron_block",
-			() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 9.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> POLISHED_NAQUADAH_IRON_STAIRS = registerBlock("polished_naquadah_iron_stairs",
-			() -> new StairBlock(POLISHED_NAQUADAH_IRON_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 9.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> POLISHED_NAQUADAH_IRON_SLAB = registerBlock("polished_naquadah_iron_slab",
-			() -> new SlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 9.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<Block> CHISELED_NAQUADAH_IRON_BLOCK = registerBlock("chiseled_naquadah_iron_block",
-			() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 9.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<Block> SMOOTH_NAQUADAH_IRON_BLOCK = registerBlock("smooth_naquadah_iron_block",
-			() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 9.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> SMOOTH_NAQUADAH_IRON_STAIRS = registerBlock("smooth_naquadah_iron_stairs",
-			() -> new StairBlock(SMOOTH_NAQUADAH_IRON_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 9.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> SMOOTH_NAQUADAH_IRON_SLAB = registerBlock("smooth_naquadah_iron_slab",
-			() -> new SlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 9.0F).requiresCorrectToolForDrops()));
 	// Trinium Blocks
-	public static final DeferredBlock<Block> TRINIUM_BLOCK = registerBlock("trinium_block",
-			() -> new RotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(7.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> TRINIUM_STAIRS = registerBlock("trinium_stairs",
-			() -> new StairBlock(TRINIUM_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(7.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> TRINIUM_SLAB = registerBlock("trinium_slab",
-			() -> new SlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(7.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<Block> CUT_TRINIUM_BLOCK = registerBlock("cut_trinium_block",
-			() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(7.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> CUT_TRINIUM_STAIRS = registerBlock("cut_trinium_stairs",
-			() -> new StairBlock(CUT_TRINIUM_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(7.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> CUT_TRINIUM_SLAB = registerBlock("cut_trinium_slab",
-			() -> new SlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(7.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<Block> TRINIUM_PILLAR = registerBlock("trinium_pillar",
-			() -> new RotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(7.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<Block> POLISHED_TRINIUM_BLOCK = registerBlock("polished_trinium_block",
-			() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(7.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> POLISHED_TRINIUM_STAIRS = registerBlock("polished_trinium_stairs",
-			() -> new StairBlock(POLISHED_TRINIUM_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(7.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> POLISHED_TRINIUM_SLAB = registerBlock("polished_trinium_slab",
-			() -> new SlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(7.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<Block> CHISELED_TRINIUM_BLOCK = registerBlock("chiseled_trinium_block",
-			() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(7.0F, 6.0F).requiresCorrectToolForDrops()));
 	
-	public static final DeferredBlock<Block> SMOOTH_TRINIUM_BLOCK = registerBlock("smooth_trinium_block",
-			() -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(7.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> SMOOTH_TRINIUM_STAIRS = registerBlock("smooth_trinium_stairs",
-			() -> new StairBlock(SMOOTH_TRINIUM_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(7.0F, 6.0F).requiresCorrectToolForDrops()));
-	public static final DeferredBlock<Block> SMOOTH_TRINIUM_SLAB = registerBlock("smooth_trinium_slab",
-			() -> new SlabBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(7.0F, 6.0F).requiresCorrectToolForDrops()));
 	// Archeology Blocks
 	public static final DeferredBlock<GoldenIdolBlock> GOLDEN_IDOL = registerBlock("golden_idol",
 			() -> new GoldenIdolBlock(BlockBehaviour.Properties.of().mapColor(MapColor.GOLD).strength(3.0F, 6.0F)
@@ -623,15 +264,6 @@ public class BlockInit
 	public static final DeferredBlock<SymbolBlock> STONE_SYMBOL = registerSymbolBlock("stone_symbol",
 			() -> new SymbolBlock.Stone(BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(1.5F, 6.0F).requiresCorrectToolForDrops()));
 	// Tech
-	public static final DeferredBlock<NaquadahReactorBlock> NAQUADAH_REACTOR = registerEnergyBlock("naquadah_reactor",
-			() -> new NaquadahReactorBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F)),
-			() -> CommonNaquadahGeneratorConfig.naquadah_reactor_capacity.get(), Rarity.COMMON);
-	public static final DeferredBlock<NaquadahGeneratorMarkIBlock> NAQUADAH_GENERATOR_MARK_I = registerEnergyBlock("naquadah_generator_mark_i",
-			() -> new NaquadahGeneratorMarkIBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F)),
-			() -> CommonNaquadahGeneratorConfig.naquadah_generator_mark_i_capacity.get(), Rarity.COMMON);
-	public static final DeferredBlock<NaquadahGeneratorMarkIIBlock> NAQUADAH_GENERATOR_MARK_II = registerEnergyBlock("naquadah_generator_mark_ii",
-			() -> new NaquadahGeneratorMarkIIBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).forceSolidOn()),
-			() -> CommonNaquadahGeneratorConfig.naquadah_generator_mark_ii_capacity.get(), Rarity.COMMON);
 	
 	public static final DeferredBlock<BasicInterfaceBlock> BASIC_INTERFACE = registerInterfaceBlock("basic_interface",
 			() -> new BasicInterfaceBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).isRedstoneConductor(BlockInit::never).strength(5.0F, 6.0F)),
@@ -643,22 +275,8 @@ public class BlockInit
 			() -> new AdvancedCrystalInterfaceBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).isRedstoneConductor(BlockInit::never).strength(5.0F, 6.0F)),
 			() -> CommonInterfaceConfig.advanced_crystal_interface_capacity.get(), Rarity.RARE);
 	
-	public static final DeferredBlock<ATAGeneDetectorBlock> ANCIENT_GENE_DETECTOR = registerBlock("ancient_gene_detector",
-			() -> new ATAGeneDetectorBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F)), Rarity.RARE, 1);
 	
-	public static final DeferredBlock<ZPMHolderBlock> ZPM_HOLDER = registerBlock("zpm_holder",
-		() -> new ZPMHolderBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()), Rarity.COMMON, 1);
-	public static final DeferredBlock<ZPMPlugBlock> ZPM_PLUG = registerBlock("zpm_plug",
-		() -> new ZPMPlugBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()), Rarity.UNCOMMON, 1);
-	public static final DeferredBlock<ZPMPortBlock> ZPM_PORT = registerBlock("zpm_port",
-		() -> new ZPMPortBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops().noOcclusion()), Rarity.RARE, 1);
-	public static final DeferredBlock<ZPMHubBlock> ZPM_HUB = registerBlock("zpm_hub",
-			() -> new ZPMHubBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).requiresCorrectToolForDrops()), Rarity.RARE, 1);
 	
-	public static final DeferredBlock<NaquadahLiquidizerBlock> NAQUADAH_LIQUIDIZER = registerBlock("naquadah_liquidizer",
-			() -> new NaquadahLiquidizerBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F)), 1);
-	public static final DeferredBlock<HeavyNaquadahLiquidizerBlock> HEAVY_NAQUADAH_LIQUIDIZER = registerBlock("heavy_naquadah_liquidizer",
-			() -> new HeavyNaquadahLiquidizerBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F)), Rarity.UNCOMMON, 1);
 	
 	public static final DeferredBlock<CrystallizerBlock> CRYSTALLIZER = registerBlock("crystallizer",
 			() -> new CrystallizerBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F)), Rarity.UNCOMMON, 1);
@@ -668,18 +286,7 @@ public class BlockInit
 	public static final DeferredBlock<TransceiverBlock> TRANSCEIVER = registerBlock("transceiver",
 			() -> new TransceiverBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(3.0F, 6.0F)), 1);
 	
-	public static final DeferredBlock<BatteryBlock> LARGE_NAQUADAH_BATTERY = registerEnergyBlock("large_naquadah_battery",
-			() -> new BatteryBlock.Naquadah(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(3.0F, 6.0F)),
-			() -> CommonTechConfig.large_naquadah_battery_capacity.get(), Rarity.RARE);
 	// Cables
-	public static final DeferredBlock<CableBlock> NAQUADAH_WIRE = registerBlock("naquadah_wire",
-			() -> new CableBlock.NaquadahWire(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(1.0F, 6.0F).noOcclusion()), 64);
-	public static final DeferredBlock<CableBlock> SMALL_NAQUADAH_CABLE = registerBlock("small_naquadah_cable",
-			() -> new CableBlock.SmallNaquadahCable(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(1.5F, 6.0F).noOcclusion().requiresCorrectToolForDrops()), 64);
-	public static final DeferredBlock<CableBlock> MEDIUM_NAQUADAH_CABLE = registerBlock("medium_naquadah_cable",
-			() -> new CableBlock.MediumNaquadahCable(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(2.0F, 6.0F).noOcclusion().requiresCorrectToolForDrops()), Rarity.UNCOMMON, 64);
-	public static final DeferredBlock<CableBlock> LARGE_NAQUADAH_CABLE = registerBlock("large_naquadah_cable",
-			() -> new CableBlock.LargeNaquadahCable(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(3.0F, 6.0F).noOcclusion().requiresCorrectToolForDrops()), Rarity.RARE, 64);
 	
 	
 	private static ToIntFunction<BlockState> litBlockEmission(int lightValue)

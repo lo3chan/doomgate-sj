@@ -45,28 +45,20 @@ import io.github.lo3chan.doomgate.StargateJourney;
 import io.github.lo3chan.doomgate.common.block_entities.stargate.AbstractStargateEntity;
 import io.github.lo3chan.doomgate.common.block_entities.tech.AdvancedCrystallizerEntity;
 import io.github.lo3chan.doomgate.common.block_entities.tech.CrystallizerEntity;
-import io.github.lo3chan.doomgate.common.block_entities.tech.HeavyNaquadahLiquidizerEntity;
-import io.github.lo3chan.doomgate.common.block_entities.tech.NaquadahLiquidizerEntity;
 import io.github.lo3chan.doomgate.common.blocks.ProtectedBlock;
 import io.github.lo3chan.doomgate.common.blocks.stargate.AbstractStargateBlock;
 import io.github.lo3chan.doomgate.common.blockstates.StargatePart;
 import io.github.lo3chan.doomgate.common.capabilities.AncientGene;
-import io.github.lo3chan.doomgate.common.capabilities.GoauldHost;
-import io.github.lo3chan.doomgate.common.capabilities.JaffaPouch;
-import io.github.lo3chan.doomgate.common.config.CommonCableConfig;
 import io.github.lo3chan.doomgate.common.config.CommonGeneticConfig;
 import io.github.lo3chan.doomgate.common.config.SyncedConfig;
-import io.github.lo3chan.doomgate.common.data.Factions;
 import io.github.lo3chan.doomgate.common.data.StargateNetwork;
 import io.github.lo3chan.doomgate.common.data.TransporterNetwork;
 import io.github.lo3chan.doomgate.common.data.Universe;
-import io.github.lo3chan.doomgate.common.entities.Human;
 import io.github.lo3chan.doomgate.common.init.BlockInit;
 import io.github.lo3chan.doomgate.common.init.ItemInit;
 import io.github.lo3chan.doomgate.common.init.TagInit;
 import io.github.lo3chan.doomgate.common.init.VillagerInit;
 import io.github.lo3chan.doomgate.common.items.GraverItem;
-import io.github.lo3chan.doomgate.common.items.armor.PersonalShieldItem;
 import io.github.lo3chan.doomgate.common.misc.TreasureMapForEmeraldsTrade;
 import io.github.lo3chan.doomgate.common.sgjourney.PointOfOriginTable;
 import io.github.lo3chan.doomgate.common.sgjourney.SpaceLocation;
@@ -85,9 +77,6 @@ public class ForgeEvents
 		// Reset valid fluid caches whenever Datapacks get reloaded
 		if(event.getPlayer() == null)
 		{
-			NaquadahLiquidizerEntity.VALID_FLUIDS_CACHE.clear();
-			HeavyNaquadahLiquidizerEntity.VALID_FLUIDS_CACHE.clear();
-			
 			CrystallizerEntity.VALID_FLUIDS_CACHE.clear();
 			AdvancedCrystallizerEntity.VALID_FLUIDS_CACHE.clear();
 		}
@@ -141,7 +130,6 @@ public class ForgeEvents
 	{
 		MinecraftServer server = event.getServer();
 		
-		Factions.get(server).tickFactions(server.getTickCount());
 		
 		StargateNetwork.get(server).handleConnections();
 		TransporterNetwork.get(server).handleConnections();
@@ -173,8 +161,6 @@ public class ForgeEvents
 		
 		if(event.getEntity() instanceof AbstractVillager villager)
 			AncientGene.spawnInheritedGene(villager, CommonGeneticConfig.villager_ata_gene_inheritance_chance.get());
-		else if(event.getEntity() instanceof Human human)
-			AncientGene.spawnInheritedGene(human, CommonGeneticConfig.human_ata_gene_inheritance_chance.get());
 		
 		// Lightning recharging the Stargate
 		if(entity instanceof LightningBolt lightning)
@@ -200,7 +186,7 @@ public class ForgeEvents
 			}
 
 			Set<AbstractStargateEntity<?>> set = new HashSet<>(list);
-			set.forEach(stargate -> stargate.energyStorage.receiveLongEnergy(CommonCableConfig.lightning_strike_energy.get(), false));
+			set.forEach(stargate -> stargate.energyStorage.receiveLongEnergy(100_000L, false)); // Port-2b: was CommonCableConfig.lightning_strike_energy (cables removed)
 		}
 	}
 	
@@ -238,17 +224,6 @@ public class ForgeEvents
 		Entity entity = event.getEntity();
 		Level level = entity.level();
 		
-		if(entity instanceof LivingEntity livingEntity)
-		{
-			JaffaPouch jaffaPouch = entity.getCapability(JaffaPouch.JAFFA_POUCH_CAPABILITY);
-			if(jaffaPouch != null)
-				jaffaPouch.tick(livingEntity);
-			
-			GoauldHost goauldHost = entity.getCapability(GoauldHost.GOAULD_HOST_CAPABILITY);
-			if(goauldHost != null)
-				goauldHost.tick(livingEntity);
-		}
-		
 		double parentGravity = level.isClientSide() ? SpaceLocation.currentGravity : SpaceLocation.fromDimension(level.getServer(), level.dimension()).getParentGravity();
 		if(parentGravity == 0.0)
 			return; // This planet's parent doesn't affect it with its gravity in any noticable way
@@ -283,54 +258,6 @@ public class ForgeEvents
 		
 		event.setCanceled(onAttackOrHurt(entity, attacker, damage));
 	}*/
-	
-	@SubscribeEvent
-	public static void onLivingDamage(LivingDamageEvent.Pre event)
-	{
-		LivingEntity entity = event.getEntity();
-		Entity attacker = event.getSource().getDirectEntity();
-		float damage = event.getOriginalDamage();
-		
-		if(onAttackOrHurt(entity, attacker, damage))
-			event.setNewDamage(0);
-	}
-	
-	private static boolean onAttackOrHurt(LivingEntity entity, Entity attacker, float damage)
-	{
-		ItemStack stack = entity.getItemBySlot(EquipmentSlot.CHEST);
-		if(stack.is(ItemInit.PERSONAL_SHIELD_EMITTER.get()) && PersonalShieldItem.getFluidAmount(stack) > 0)
-		{
-			PersonalShieldItem.drainNaquadah(stack, Math.round(damage));
-			
-			if(attacker instanceof LivingEntity livingAttacker)
-				livingAttacker.knockback(0.5D, entity.getX() - attacker.getX(), entity.getZ() - attacker.getZ());
-			
-			return true;
-		}
-		
-		return false;
-	}
-	
-	@SubscribeEvent
-	public static void onProjectileHit(ProjectileImpactEvent event)
-	{
-		if(event.getRayTraceResult() instanceof EntityHitResult hitResult && hitResult.getEntity() instanceof LivingEntity entity)
-		{
-			ItemStack stack = entity.getItemBySlot(EquipmentSlot.CHEST);
-			if(stack.is(ItemInit.PERSONAL_SHIELD_EMITTER.get()) && PersonalShieldItem.getFluidAmount(stack) > 0)
-			{
-				Projectile projectile = event.getProjectile();
-				
-				int naquadahDepleted = (int) projectile.getDeltaMovement().length();
-				
-				PersonalShieldItem.drainNaquadah(stack, naquadahDepleted);
-				
-				projectile.setDeltaMovement(projectile.getDeltaMovement().reverse().scale(0.2));
-				
-				event.setCanceled(true);
-			}
-		}
-	}
 	
 	@SubscribeEvent
 	public static void onBlockRightClick(PlayerInteractEvent.RightClickBlock event) // Add cover block to Stargate when player is clicking on a face of another block
@@ -469,22 +396,6 @@ public class ForgeEvents
 	{
 		Player original = event.getOriginal();
 		Player clone = event.getEntity();
-		
-		GoauldHost goauldHost = original.getCapability(GoauldHost.GOAULD_HOST_CAPABILITY);
-		if(goauldHost != null)
-		{
-			GoauldHost newGoauldHost = clone.getCapability(GoauldHost.GOAULD_HOST_CAPABILITY);
-			if(newGoauldHost != null)
-				newGoauldHost.copyFrom(goauldHost);
-		}
-		
-		JaffaPouch jaffaPouch = original.getCapability(JaffaPouch.JAFFA_POUCH_CAPABILITY);
-		if(jaffaPouch != null)
-		{
-			JaffaPouch newJaffaPouch = clone.getCapability(JaffaPouch.JAFFA_POUCH_CAPABILITY);
-			if(newJaffaPouch != null)
-				newJaffaPouch.copyFrom(jaffaPouch);
-		}
 		
 		AncientGene ataGene = original.getCapability(AncientGene.ANCIENT_GENE_CAPABILITY);
 		if(ataGene != null)

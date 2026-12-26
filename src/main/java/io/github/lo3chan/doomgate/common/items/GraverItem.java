@@ -97,15 +97,6 @@ public class GraverItem extends TieredItem
 	
 	public boolean isCorrectForEngraving(BlockState state)
 	{
-		if(getTier() instanceof ToolMaterialInit tier)
-		{
-			return switch(tier)
-			{
-				case NAQUADAH, TRINIUM -> true;
-				default -> false;
-			};
-		}
-		
 		if(state.is(TagInit.Blocks.NEEDS_DIAMOND_GRAVER))
 		{
 			if(getTier() instanceof Tiers tier)

@@ -1,10 +1,4 @@
 {
 	"replace": false,
-	"values":
-	[
-		"doomgate:naquadah_rod",
-		"doomgate:naquadah_copper_rod",
-		"doomgate:naquadah_iron_rod",
-		"doomgate:trinium_rod"
-	]
+	"values": []
 }

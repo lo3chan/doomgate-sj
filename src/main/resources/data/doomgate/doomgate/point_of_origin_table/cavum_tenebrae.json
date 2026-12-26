@@ -1,7 +1,0 @@
-{
-	"copy_from": "doomgate:galaxy_milky_way",
-	"points_of_origin":
-	[
-		{ "point_of_origin": "doomgate:floating_islands", "weight": 2 }
-	]
-}

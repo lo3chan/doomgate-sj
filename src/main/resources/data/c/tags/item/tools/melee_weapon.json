@@ -1,10 +1,4 @@
 {
 	"replace": false,
-	"values": [
-		"doomgate:naquadah_sword",
-		"doomgate:trinium_sword",
-		"doomgate:naquadah_axe",
-		"doomgate:trinium_axe",
-		"doomgate:matok"
-	]
+	"values": []
 }

@@ -634,9 +634,6 @@ public class CommandInit
 		BlockEntityList.get(server).printTransporters();
 		TransporterNetwork.get(server).printDimensions();
 		
-		System.out.println("===============Conduit Networks===============");
-		ConduitNetworks.get(server).printConduits();
-		
 		context.getSource().sendSuccess(() -> Component.literal("Printed info onto the console"), false);
 		
 		return Command.SINGLE_SUCCESS;

@@ -17,7 +17,6 @@ import net.neoforged.neoforge.items.IItemHandler;
 import net.neoforged.neoforge.items.ItemStackHandler;
 import io.github.lo3chan.doomgate.common.block_entities.StructureGenEntity;
 import io.github.lo3chan.doomgate.common.block_entities.stargate.AbstractStargateEntity;
-import io.github.lo3chan.doomgate.common.items.StaffWeaponItem;
 
 import javax.annotation.Nullable;
 
@@ -121,9 +120,6 @@ public class InventoryUtil
 	public static boolean isWeapon(Item item)
 	{
 		if(item instanceof SwordItem)
-			return true;
-		
-		if(item instanceof StaffWeaponItem)
 			return true;
 		
 		if(item instanceof BowItem)

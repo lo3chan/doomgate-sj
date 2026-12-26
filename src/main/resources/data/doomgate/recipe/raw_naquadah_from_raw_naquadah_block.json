@@ -1,9 +1,0 @@
-{
-	"type": "minecraft:crafting_shapeless",
-	"category": "misc",
-	"ingredients": 
-	[
-		{ "item": "doomgate:raw_naquadah_block" }
-	],
-	"result": { "id": "doomgate:raw_naquadah", "count": 9 }
-}

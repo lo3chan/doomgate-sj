@@ -1,21 +1,32 @@
 {
 	"type": "minecraft:crafting_shaped",
-	
-	"pattern":
-	[
+	"category": "misc",
+	"pattern": [
 		"BBB",
-		"ICI",
-		"IRI"
+		"ZCZ",
+		"ZRZ"
 	],
-	"key":
-	{
-		"I": {"tag": "doomgate:naquadah_ingot"},
-		"B": {"item": "minecraft:stone_button"},
-		"R": {"item": "minecraft:redstone"},
-		"C": {"item": "doomgate:communication_crystal"}
+	"key": {
+		"B": {
+			"item": "minecraft:stone_button"
+		},
+		"Z": {
+			"item": "aether:zanite_gemstone"
+		},
+		"C": {
+			"item": "doomgate:communication_crystal"
+		},
+		"R": {
+			"item": "minecraft:redstone"
+		}
 	},
-	"result":
-	{
+	"result": {
 		"id": "doomgate:classic_dhd"
-	}
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "aether"
+		}
+	]
 }

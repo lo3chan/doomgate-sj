@@ -1,21 +1,11 @@
 {
 	"replace": false,
-	"values":
-	[
-		"#doomgate:naquadah_blocks",
-		"#doomgate:naquadah_copper_blocks",
-		"#doomgate:naquadah_iron_blocks",
-		"#doomgate:trinium_blocks",
-		
-		
-		
+	"values": [
 		"doomgate:universe_stargate",
 		"doomgate:universe_ring",
 		"doomgate:universe_shielding",
 		"doomgate:universe_dhd",
-		
 		"doomgate:universe_stargate_chevron",
-		
 		"doomgate:universe_stargate_bearing",
 		"doomgate:exposed_universe_stargate_bearing",
 		"doomgate:weathered_universe_stargate_bearing",
@@ -24,17 +14,14 @@
 		"doomgate:waxed_exposed_universe_stargate_bearing",
 		"doomgate:waxed_weathered_universe_stargate_bearing",
 		"doomgate:waxed_oxidized_universe_stargate_bearing",
-		
 		"doomgate:milky_way_stargate",
 		"doomgate:milky_way_ring",
 		"doomgate:milky_way_shielding",
 		"doomgate:milky_way_dhd",
-		
 		"doomgate:pegasus_stargate",
 		"doomgate:pegasus_ring",
 		"doomgate:pegasus_shielding",
 		"doomgate:pegasus_dhd",
-		
 		"doomgate:classic_stargate",
 		"doomgate:classic_ring",
 		"doomgate:classic_shielding",
@@ -42,85 +29,39 @@
 		"doomgate:classic_stargate_chevron_block",
 		"doomgate:classic_stargate_ring_block",
 		"doomgate:classic_dhd",
-		
 		"doomgate:tollan_stargate",
 		"doomgate:tollan_ring",
-		
 		"doomgate:andromeda_stargate",
 		"doomgate:andromeda_ring",
 		"doomgate:andromeda_dhd",
-		
 		"doomgate:ancient_transport_rings",
 		"doomgate:goauld_transport_rings",
 		"doomgate:goauld_ring_panel",
-		
-		"doomgate:naquadah_ore",
-		"doomgate:nether_naquadah_ore",
-		"doomgate:deepslate_naquadah_ore",
-		"doomgate:naquadria_ore",
-		"doomgate:nether_naquadria_ore",
-		"doomgate:deepslate_naquadria_ore",
-		"doomgate:trinium_ore",
-		"doomgate:nether_trinium_ore",
-		"doomgate:deepslate_trinium_ore",
-		
-		"doomgate:raw_naquadah_block",
-		"doomgate:pure_naquadah_block",
-		"doomgate:raw_naquadria_block",
-		"doomgate:raw_trinium_block",
-		
 		"doomgate:budding_unity",
 		"doomgate:unity_cluster",
 		"doomgate:small_unity_bud",
 		"doomgate:medium_unity_bud",
 		"doomgate:large_unity_bud",
-		
 		"doomgate:sandstone_with_lapis",
 		"doomgate:sandstone_with_gold",
 		"doomgate:sandstone_hieroglyphs",
 		"doomgate:sandstone_switch",
 		"doomgate:sandstone_cartouche",
 		"doomgate:sandstone_symbol",
-
 		"doomgate:red_sandstone_glyphs",
 		"doomgate:red_sandstone_with_lapis",
 		"doomgate:red_sandstone_with_gold",
 		"doomgate:red_sandstone_switch",
 		"doomgate:red_sandstone_cartouche",
 		"doomgate:red_sandstone_symbol",
-
 		"doomgate:stone_cartouche",
 		"doomgate:stone_symbol",
-		
 		"doomgate:golden_idol",
-		
-		"doomgate:naquadah_reactor",
-		"doomgate:naquadah_generator_mark_i",
-		"doomgate:naquadah_generator_mark_ii",
-		
 		"doomgate:basic_interface",
 		"doomgate:crystal_interface",
 		"doomgate:advanced_crystal_interface",
-		
-		"doomgate:naquadah_liquidizer",
-		"doomgate:heavy_naquadah_liquidizer",
-		
 		"doomgate:crystallizer",
 		"doomgate:advanced_crystallizer",
-		
-		"doomgate:ancient_gene_detector",
-		
-		"doomgate:zpm_holder",
-		"doomgate:zpm_plug",
-		"doomgate:zpm_port",
-		"doomgate:zpm_hub",
-		
-		"doomgate:transceiver",
-		
-		"doomgate:small_naquadah_cable",
-		"doomgate:medium_naquadah_cable",
-		"doomgate:large_naquadah_cable",
-		
-		"doomgate:large_naquadah_battery"
+		"doomgate:transceiver"
 	]
 }

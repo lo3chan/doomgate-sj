@@ -1,4 +1,5 @@
 package io.github.lo3chan.doomgate.common.blocks.transporter_controller;
+import io.github.lo3chan.doomgate.common.init.ItemInit;
 
 import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
@@ -36,7 +37,6 @@ import io.github.lo3chan.doomgate.common.block_entities.transporter_controller.G
 import io.github.lo3chan.doomgate.common.config.CommonTransporterConfig;
 import io.github.lo3chan.doomgate.common.init.BlockEntityInit;
 import io.github.lo3chan.doomgate.common.init.BlockInit;
-import io.github.lo3chan.doomgate.common.items.PowerCellItem;
 import io.github.lo3chan.doomgate.common.menu.RingPanelMenu;
 import io.github.lo3chan.doomgate.common.misc.ComponentHelper;
 import io.github.lo3chan.doomgate.common.misc.InventoryUtil;
@@ -193,7 +193,7 @@ public class GoauldRingPanelBlock extends TransporterControllerBlock
 	{
 		ListTag nbtTagList = new ListTag();
 		
-		ItemStack stack = PowerCellItem.liquidNaquadahSetup();
+		ItemStack stack = new ItemStack(ItemInit.ENERGY_CRYSTAL.get());
 		nbtTagList.add(InventoryUtil.addItem(registries, 0, stack));
 		
 		return nbtTagList;

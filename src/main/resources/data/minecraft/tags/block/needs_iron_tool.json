@@ -1,14 +1,6 @@
 {
 	"replace": false,
-	"values":
-	[
-		"#doomgate:naquadah_blocks",
-		"#doomgate:naquadah_copper_blocks",
-		"#doomgate:naquadah_iron_blocks",
-		"#doomgate:trinium_blocks",
-		
-		
-		
+	"values": [
 		"doomgate:universe_stargate_bearing",
 		"doomgate:exposed_universe_stargate_bearing",
 		"doomgate:weathered_universe_stargate_bearing",
@@ -17,50 +9,12 @@
 		"doomgate:waxed_exposed_universe_stargate_bearing",
 		"doomgate:waxed_weathered_universe_stargate_bearing",
 		"doomgate:waxed_oxidized_universe_stargate_bearing",
-		
 		"doomgate:goauld_transport_rings",
 		"doomgate:goauld_ring_panel",
-		
-		"doomgate:naquadah_ore",
-		"doomgate:nether_naquadah_ore",
-		"doomgate:deepslate_naquadah_ore",
-		"doomgate:naquadria_ore",
-		"doomgate:nether_naquadria_ore",
-		"doomgate:deepslate_naquadria_ore",
-		"doomgate:trinium_ore",
-		"doomgate:nether_trinium_ore",
-		"doomgate:deepslate_trinium_ore",
-		
-		"doomgate:raw_naquadah_block",
-		"doomgate:pure_naquadah_block",
-		"doomgate:raw_naquadria_block",
-		"doomgate:raw_trinium_block",
-		
-		"doomgate:naquadah_reactor",
-		"doomgate:naquadah_generator_mark_i",
-		"doomgate:naquadah_generator_mark_ii",
-		
 		"doomgate:basic_interface",
 		"doomgate:crystal_interface",
 		"doomgate:advanced_crystal_interface",
-		
-		"doomgate:naquadah_liquidizer",
-		"doomgate:heavy_naquadah_liquidizer",
-		
 		"doomgate:crystallizer",
-		"doomgate:advanced_crystallizer",
-		
-		"doomgate:ancient_gene_detector",
-		
-		"doomgate:zpm_holder",
-		"doomgate:zpm_plug",
-		"doomgate:zpm_port",
-		"doomgate:zpm_hub",
-		
-		"doomgate:small_naquadah_cable",
-		"doomgate:medium_naquadah_cable",
-		"doomgate:large_naquadah_cable",
-		
-		"doomgate:large_naquadah_battery"
+		"doomgate:advanced_crystallizer"
 	]
 }

@@ -1,16 +1,4 @@
 {
 	"replace": false,
-	"values":
-	[
-		"doomgate:raw_naquadah_block",
-		"doomgate:pure_naquadah_block",
-		"doomgate:naquadah_block",
-		"doomgate:naquadah_copper_block",
-		"doomgate:naquadah_iron_block",
-
-		"doomgate:raw_naquadria_block",
-		
-		"doomgate:raw_trinium_block",
-		"doomgate:trinium_block"
-	]
+	"values": []
 }

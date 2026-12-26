@@ -1,19 +1,26 @@
 {
 	"type": "minecraft:crafting_shaped",
 	"category": "building",
-	"pattern":
-	[
+	"pattern": [
 		"III",
 		"ISI",
 		"III"
 	],
-	"key":
-	{
-		"I": { "item": "doomgate:trinium_ingot" },
-		"S": { "item": "doomgate:stargate_shielding_ring" }
+	"key": {
+		"I": {
+			"item": "betterend:thallasium_ingot"
+		},
+		"S": {
+			"item": "doomgate:stargate_shielding_ring"
+		}
 	},
-	"result":
-	{
+	"result": {
 		"id": "doomgate:trinium_iris"
-	}
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "betterend"
+		}
+	]
 }

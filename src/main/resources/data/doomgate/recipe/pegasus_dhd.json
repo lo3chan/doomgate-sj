@@ -1,23 +1,41 @@
 {
 	"type": "minecraft:crafting_shaped",
-	
-	"pattern":
-	[
+	"pattern": [
 		"BLB",
 		"ICI",
 		"NXN"
 	],
-	"key":
-	{
-		"L": {"item": "minecraft:lapis_lazuli"},
-		"I": {"tag": "doomgate:naquadah_ingot"},
-		"B": {"item": "minecraft:stone_button"},
-		"C": {"item": "doomgate:advanced_communication_crystal"},
-		"X": {"item": "doomgate:advanced_control_crystal"},
-		"N": {"tag": "doomgate:naquadah"}
+	"key": {
+		"L": {
+			"item": "minecraft:lapis_lazuli"
+		},
+		"I": {
+			"item": "aether:zanite_gemstone"
+		},
+		"B": {
+			"item": "minecraft:stone_button"
+		},
+		"C": {
+			"item": "doomgate:advanced_communication_crystal"
+		},
+		"X": {
+			"item": "doomgate:advanced_control_crystal"
+		},
+		"N": {
+			"item": "create:polished_rose_quartz"
+		}
 	},
-	"result":
-	{
+	"result": {
 		"id": "doomgate:pegasus_dhd"
-	}
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "aether"
+		},
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "create"
+		}
+	]
 }

@@ -1,20 +1,29 @@
 {
 	"type": "minecraft:crafting_shaped",
 	"category": "misc",
-	"pattern":
-	[
+	"pattern": [
 		"RAR",
 		"ACA",
 		" A "
 	],
-	
-	"key": 
-	{
-		"C": { "item": "doomgate:advanced_control_crystal" },
-		"R": { "item": "minecraft:redstone" },
-		"A": { "tag": "doomgate:naquadah_copper_alloy" }
-		
+	"key": {
+		"C": {
+			"item": "doomgate:advanced_control_crystal"
+		},
+		"R": {
+			"item": "minecraft:redstone"
+		},
+		"A": {
+			"item": "create:brass_ingot"
+		}
 	},
-	
-	"result": { "id": "doomgate:call_forwarding_device" }
+	"result": {
+		"id": "doomgate:call_forwarding_device"
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "create"
+		}
+	]
 }

@@ -83,9 +83,9 @@ public class ComponentHelper
 	
 	public static ChatFormatting fluidComponentColor(Fluid fluid)
 	{
-		if(fluid == FluidInit.LIQUID_NAQUADAH_SOURCE.get())
+		if(fluid == net.minecraft.world.level.material.Fluids.WATER)
 			return ChatFormatting.GREEN;
-		else if(fluid == FluidInit.HEAVY_LIQUID_NAQUADAH_SOURCE.get())
+		else if(fluid == net.minecraft.world.level.material.Fluids.LAVA)
 			return ChatFormatting.DARK_GREEN;
 		
 		return ChatFormatting.WHITE;

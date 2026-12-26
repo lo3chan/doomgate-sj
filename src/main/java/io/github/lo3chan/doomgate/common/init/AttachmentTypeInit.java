@@ -21,16 +21,6 @@ public class AttachmentTypeInit
 			.copyHandler((ancientGene, holder, provider) -> ancientGene == AncientGene.ATAGene.UNDECIDED ? null : ancientGene)
 			.build());
 	
-	public static final DeferredHolder<AttachmentType<?>, AttachmentType<CompoundTag>> GOAULD_HOST = ATTACHMENT_TYPES.register("goauld_host", () -> AttachmentType.builder(() -> new CompoundTag())
-			.serialize(CompoundTag.CODEC, Objects::nonNull)
-			.copyHandler((goauldHost, holder, provider) -> goauldHost)
-			.build());
-	
-	public static final DeferredHolder<AttachmentType<?>, AttachmentType<CompoundTag>> JAFFA_POUCH = ATTACHMENT_TYPES.register("jaffa_pouch", () -> AttachmentType.builder(() -> new CompoundTag())
-			.serialize(CompoundTag.CODEC, Objects::nonNull)
-			.copyHandler((jaffaPouch, holder, provider) -> jaffaPouch)
-			.build());
-	
 	public static void register(IEventBus eventBus)
 	{
 		ATTACHMENT_TYPES.register(eventBus);

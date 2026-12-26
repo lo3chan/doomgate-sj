@@ -16,17 +16,11 @@ public final class DoomgateEmiCategories
 {
 	public static final ResourceLocation CRYSTALLIZER_TEXTURE = StargateJourney.sgjourneyLocation("textures/gui/jei/crystallizer_gui.png");
 	public static final ResourceLocation ADVANCED_CRYSTALLIZER_TEXTURE = StargateJourney.sgjourneyLocation("textures/gui/jei/advanced_crystallizer_gui.png");
-	public static final ResourceLocation LIQUIDIZER_TEXTURE = StargateJourney.sgjourneyLocation("textures/gui/jei/naquadah_liquidizer_gui.png");
-	public static final ResourceLocation HEAVY_LIQUIDIZER_TEXTURE = StargateJourney.sgjourneyLocation("textures/gui/jei/heavy_naquadah_liquidizer_gui.png");
 
 	public static final EmiRecipeCategory CRYSTALLIZING = category(
 			"crystallizing", BlockInit.CRYSTALLIZER.get().asItem(), "block.doomgate.crystallizer");
 	public static final EmiRecipeCategory ADVANCED_CRYSTALLIZING = category(
 			"advanced_crystallizing", BlockInit.ADVANCED_CRYSTALLIZER.get().asItem(), "block.doomgate.advanced_crystallizer");
-	public static final EmiRecipeCategory NAQUADAH_LIQUIDIZING = category(
-			"naquadah_liquidizing", BlockInit.NAQUADAH_LIQUIDIZER.get().asItem(), "block.doomgate.naquadah_liquidizer");
-	public static final EmiRecipeCategory HEAVY_NAQUADAH_LIQUIDIZING = category(
-			"naquadah_heavy_liquidizing", BlockInit.HEAVY_NAQUADAH_LIQUIDIZER.get().asItem(), "block.doomgate.heavy_naquadah_liquidizer");
 
 	private DoomgateEmiCategories() {}
 

@@ -1,6 +1,0 @@
-{
-	"type": "minecraft:stonecutting",
-	
-	"ingredient": [{ "item": "doomgate:naquadah_iron_block" }, { "item": "doomgate:cut_naquadah_iron_block" }],
-	"result": { "id": "doomgate:polished_naquadah_iron_block" }
-}

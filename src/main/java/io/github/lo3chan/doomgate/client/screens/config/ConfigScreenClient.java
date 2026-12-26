@@ -35,11 +35,8 @@ public class ConfigScreenClient extends Screen
 		this.addRenderableWidget(Button.builder(Component.translatable("gui.doomgate.dhd"),
 				(button) -> this.minecraft.setScreen(new ConfigScreenClientDHD(this))).bounds(this.width / 2 - 100, l + 24, 200, 20).build());
 		
-		this.addRenderableWidget(Button.builder(Component.translatable("gui.doomgate.config_sky"),
-				(button) -> this.minecraft.setScreen(new ConfigScreenClientSky(this))).bounds(this.width / 2 - 100, l + 48, 200, 20).build());
-		
 		this.addRenderableWidget(CycleButton.booleanBuilder(Component.translatable("gui.doomgate.true").withStyle(ChatFormatting.GREEN),
-				Component.translatable("gui.doomgate.false").withStyle(ChatFormatting.RED)).withInitialValue(StargateJourneyConfig.disable_smooth_animations.get()).create(this.width / 2 - 100, l + 72, 200, 20, Component.translatable("gui.doomgate.disable_smooth_animations"),
+				Component.translatable("gui.doomgate.false").withStyle(ChatFormatting.RED)).withInitialValue(StargateJourneyConfig.disable_smooth_animations.get()).create(this.width / 2 - 100, l + 48, 200, 20, Component.translatable("gui.doomgate.disable_smooth_animations"),
 						(cycleButton, isTrue)->StargateJourneyConfig.disable_smooth_animations.set(isTrue)));
 
 		this.addRenderableWidget(Button.builder(CommonComponents.GUI_BACK, 

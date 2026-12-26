@@ -1,19 +1,30 @@
 {
 	"type": "minecraft:crafting_shaped",
 	"category": "misc",
-	"pattern":
-	[
-		"AAA",
-		"NNN",
-		"AAA"
+	"pattern": [
+		"ABA",
+		"BQB",
+		"ABA"
 	],
-	
-	"key": 
-	{
-		"N": { "tag": "doomgate:refined_naquadah" },
-		"A": { "tag": "doomgate:naquadah_iron_alloy" }
-		
+	"key": {
+		"A": {
+			"item": "minecraft:iron_ingot"
+		},
+		"B": {
+			"item": "create:brass_ingot"
+		},
+		"Q": {
+			"item": "create:polished_rose_quartz"
+		}
 	},
-	
-	"result": { "id": "doomgate:classic_stargate_ring_block" }
+	"result": {
+		"id": "doomgate:classic_stargate_ring_block",
+		"count": 2
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "create"
+		}
+	]
 }

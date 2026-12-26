@@ -1,22 +1,35 @@
 {
 	"type": "minecraft:crafting_shaped",
 	"category": "misc",
-	"pattern":
-	[
+	"pattern": [
 		"AGA",
-		"NTN",
+		"BTB",
 		"ADA"
 	],
-	
-	"key": 
-	{
-		"N": { "tag": "doomgate:refined_naquadah" },
-		"A": { "tag": "doomgate:naquadah_iron_alloy" },
-		"T": { "item": "doomgate:transfer_crystal" },
-		"G": { "item": "doomgate:communication_crystal" },
-		"D": { "item": "doomgate:control_crystal" }
-		
+	"key": {
+		"A": {
+			"item": "minecraft:iron_ingot"
+		},
+		"B": {
+			"item": "create:brass_ingot"
+		},
+		"G": {
+			"item": "doomgate:communication_crystal"
+		},
+		"T": {
+			"item": "doomgate:transfer_crystal"
+		},
+		"D": {
+			"item": "doomgate:control_crystal"
+		}
 	},
-	
-	"result": { "id": "doomgate:classic_stargate_base_block" }
+	"result": {
+		"id": "doomgate:classic_stargate_base_block"
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "create"
+		}
+	]
 }

@@ -1,23 +1,39 @@
 {
 	"type": "minecraft:crafting_shaped",
 	"category": "misc",
-	"pattern":
-	[
+	"pattern": [
 		"NON",
 		"BCB",
 		"MAM"
 	],
-	
-	"key": 
-	{
-		"O": { "item": "doomgate:control_crystal" },
-		"N": { "tag": "doomgate:naquadah" },
-		"A": { "tag": "doomgate:naquadah_iron_alloy" },
-		"B": { "item": "doomgate:heavy_liquid_naquadah_bucket" },
-		"C": { "item": "doomgate:naquadah_power_cell" },
-		"M": { "item": "doomgate:materialization_crystal" }
-		
+	"key": {
+		"O": {
+			"item": "doomgate:control_crystal"
+		},
+		"N": {
+			"item": "create:polished_rose_quartz"
+		},
+		"A": {
+			"item": "create:brass_ingot"
+		},
+		"B": {
+			"item": "minecraft:lava_bucket"
+		},
+		"C": {
+			"item": "doomgate:energy_crystal"
+		},
+		"M": {
+			"item": "doomgate:materialization_crystal"
+		}
 	},
-	
-	"result": { "id": "doomgate:advanced_crystallizer", "count": 1 }
+	"result": {
+		"id": "doomgate:advanced_crystallizer",
+		"count": 1
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "create"
+		}
+	]
 }

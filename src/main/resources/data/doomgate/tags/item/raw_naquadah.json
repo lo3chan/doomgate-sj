@@ -1,8 +1,0 @@
-{
-	"replace": false,
-	"values":
-	[
-		"doomgate:raw_naquadah",
-		{"id": "#c:raw_materials/naquadah", "required": false}
-	]
-}

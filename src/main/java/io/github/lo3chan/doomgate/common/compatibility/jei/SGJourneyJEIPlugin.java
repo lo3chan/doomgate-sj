@@ -15,7 +15,6 @@ import io.github.lo3chan.doomgate.common.init.BlockInit;
 import io.github.lo3chan.doomgate.common.init.ItemInit;
 import io.github.lo3chan.doomgate.common.init.TabInit;
 import io.github.lo3chan.doomgate.common.recipe.CrystallizingRecipe;
-import io.github.lo3chan.doomgate.common.recipe.LiquidizingRecipe;
 import org.jetbrains.annotations.NotNull;
 
 import javax.annotation.Nonnull;
@@ -38,8 +37,6 @@ public class SGJourneyJEIPlugin implements IModPlugin
 	@Override
 	public void registerCategories(IRecipeCategoryRegistration registration)
 	{
-		registration.addRecipeCategories(new LiquidizingRecipeCategory.NaquadahLiquidizer(registration.getJeiHelpers().getGuiHelper()));
-		registration.addRecipeCategories(new LiquidizingRecipeCategory.HeavyNaquadahLiquidizer(registration.getJeiHelpers().getGuiHelper()));
 		
 		registration.addRecipeCategories(new CrystallizingRecipeCategory.Crystallizer(registration.getJeiHelpers().getGuiHelper()));
 		registration.addRecipeCategories(new CrystallizingRecipeCategory.AdvancedCrystallizer(registration.getJeiHelpers().getGuiHelper()));
@@ -50,25 +47,6 @@ public class SGJourneyJEIPlugin implements IModPlugin
 	{
 		RecipeManager recipeManager = Objects.requireNonNull(Minecraft.getInstance().level).getRecipeManager();
 		
-		// Naquadah Liquidizer
-		
-		List<RecipeHolder<LiquidizingRecipe.NaquadahLiquidizer>> naquadahLiquidizerHolders = recipeManager.getAllRecipesFor(LiquidizingRecipe.NaquadahLiquidizer.TYPE);
-		ArrayList<LiquidizingRecipe.NaquadahLiquidizer> naquadahLiquidizingRecipes = new ArrayList<>();
-		for(RecipeHolder<LiquidizingRecipe.NaquadahLiquidizer> holder : naquadahLiquidizerHolders)
-		{
-			naquadahLiquidizingRecipes.add(holder.value());
-		}
-		registration.addRecipes(LiquidizingRecipeCategory.NaquadahLiquidizer.TYPE, naquadahLiquidizingRecipes);
-		
-		// Heavy Naquadah Liquidizer
-		
-		List<RecipeHolder<LiquidizingRecipe.HeavyNaquadahLiquidizer>> heavyNaquadahLiquidizerHolders = recipeManager.getAllRecipesFor(LiquidizingRecipe.HeavyNaquadahLiquidizer.TYPE);
-		ArrayList<LiquidizingRecipe.HeavyNaquadahLiquidizer> heavyNaquadahLiquidizingRecipes = new ArrayList<>();
-		for(RecipeHolder<LiquidizingRecipe.HeavyNaquadahLiquidizer> holder : heavyNaquadahLiquidizerHolders)
-		{
-			heavyNaquadahLiquidizingRecipes.add(holder.value());
-		}
-		registration.addRecipes(LiquidizingRecipeCategory.HeavyNaquadahLiquidizer.TYPE, heavyNaquadahLiquidizingRecipes);
 		
 		// Crystallizer
 		
@@ -98,13 +76,6 @@ public class SGJourneyJEIPlugin implements IModPlugin
 	{
 		// Crystallizers
 		
-		var naquadahLiquidizerItem = BlockInit.NAQUADAH_LIQUIDIZER.asItem();
-		if(naquadahLiquidizerItem != null)
-			registration.addRecipeCatalyst(new ItemStack(naquadahLiquidizerItem), LiquidizingRecipeCategory.NaquadahLiquidizer.TYPE);
-		
-		var heavyNaquadahLiquidizerItem = BlockInit.HEAVY_NAQUADAH_LIQUIDIZER.asItem();
-		if(heavyNaquadahLiquidizerItem != null)
-			registration.addRecipeCatalyst(new ItemStack(heavyNaquadahLiquidizerItem), LiquidizingRecipeCategory.HeavyNaquadahLiquidizer.TYPE);
 		
 		// Crystallizers
 		
@@ -123,8 +94,6 @@ public class SGJourneyJEIPlugin implements IModPlugin
 		registration.registerSubtypeInterpreter(ItemInit.STARGATE_VARIANT_CRYSTAL.get(), SGJourneyItemSubtypeInterpreter.StargateVariant.INSTANCE);
 		registration.registerSubtypeInterpreter(ItemInit.STARGATE_UPGRADE_CRYSTAL.get(), SGJourneyItemSubtypeInterpreter.StargateUpgrade.INSTANCE);
 		
-		registration.registerSubtypeInterpreter(ItemInit.VIAL.get(), SGJourneyItemSubtypeInterpreter.FluidHolder.INSTANCE);
-		registration.registerSubtypeInterpreter(ItemInit.NAQUADAH_POWER_CELL.get(), SGJourneyItemSubtypeInterpreter.FluidHolder.INSTANCE);
 		
 		registration.registerSubtypeInterpreter(BlockInit.SANDSTONE_CARTOUCHE.get().asItem(), SGJourneyItemSubtypeInterpreter.Cartouche.INSTANCE);
 		registration.registerSubtypeInterpreter(BlockInit.RED_SANDSTONE_CARTOUCHE.get().asItem(), SGJourneyItemSubtypeInterpreter.Cartouche.INSTANCE);
@@ -159,10 +128,6 @@ public class SGJourneyJEIPlugin implements IModPlugin
 		https://github.com/mezz/JustEnoughItems/issues/3146
 		Can be solved with own custom RecipeTransferHandler implementation
 		 */
-		/*registration.addRecipeTransferHandler(LiquidizerMenu.LiquidNaquadah.class, MenuInit.NAQUADAH_LIQUIDIZER.get(), LiquidizingRecipeCategory.NaquadahLiquidizer.TYPE, 36, 1, 0, PLAYER_INVENTORY_SLOT_COUNT);
-		registration.addRecipeTransferHandler(LiquidizerMenu.HeavyLiquidNaquadah.class, MenuInit.HEAVY_NAQUADAH_LIQUIDIZER.get(), LiquidizingRecipeCategory.HeavyNaquadahLiquidizer.TYPE, 36, 1, 0, PLAYER_INVENTORY_SLOT_COUNT);
 		
-		registration.addRecipeTransferHandler(CrystallizerMenu.Crystallizer.class, MenuInit.CRYSTALLIZER.get(), CrystallizingRecipeCategory.Crystallizer.TYPE, 36, 5, 0, PLAYER_INVENTORY_SLOT_COUNT);
-		registration.addRecipeTransferHandler(CrystallizerMenu.AdvancedCrystallizer.class, MenuInit.ADVANCED_CRYSTALLIZER.get(), CrystallizingRecipeCategory.AdvancedCrystallizer.TYPE, 36, 5, 0, PLAYER_INVENTORY_SLOT_COUNT);*/
 	}
 }

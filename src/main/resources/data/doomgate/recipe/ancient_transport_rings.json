@@ -1,19 +1,35 @@
 {
 	"type": "minecraft:crafting_shaped",
 	"category": "misc",
-	"pattern":
-	[
+	"pattern": [
 		"TTT",
 		"TNT",
 		"EOC"
 	],
-	"key":
-	{
-		"T": { "item": "doomgate:ancient_transport_ring" },
-		"N": { "tag": "doomgate:naquadah_iron_alloy" },
-		"E": { "item": "doomgate:energy_crystal" },
-		"O": { "item": "doomgate:control_crystal" },
-		"C": { "item": "doomgate:communication_crystal" }
+	"key": {
+		"T": {
+			"item": "doomgate:ancient_transport_ring"
+		},
+		"N": {
+			"item": "create:andesite_alloy"
+		},
+		"E": {
+			"item": "doomgate:energy_crystal"
+		},
+		"O": {
+			"item": "doomgate:control_crystal"
+		},
+		"C": {
+			"item": "doomgate:communication_crystal"
+		}
 	},
-	"result": { "id": "doomgate:ancient_transport_rings" }
+	"result": {
+		"id": "doomgate:ancient_transport_rings"
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "create"
+		}
+	]
 }

@@ -25,11 +25,10 @@ import io.github.lo3chan.doomgate.common.capabilities.SGJourneyEnergy;
 import io.github.lo3chan.doomgate.common.misc.ComponentHelper;
 import io.github.lo3chan.doomgate.common.misc.PDAStatus;
 import io.github.lo3chan.doomgate.common.tech.AncientTech;
-import io.github.lo3chan.doomgate.common.tech.GoauldTech;
 
 import java.util.List;
 
-public class PDAItem extends Item implements AncientTech, GoauldTech
+public class PDAItem extends Item implements AncientTech
 {
 	public PDAItem(Properties properties)
 	{
@@ -127,9 +126,6 @@ public class PDAItem extends Item implements AncientTech, GoauldTech
 		
 		if(target instanceof LivingEntity livingEntity)
 		{
-			if(canUseGoauldTech(livingEntity))
-				user.sendSystemMessage(Component.translatable("message.doomgate.pda.has_naquadah_in_bloodstream").withStyle(ChatFormatting.DARK_GREEN));
-			
 			if(canUseAncientTech(livingEntity))
 				user.sendSystemMessage(Component.translatable("message.doomgate.pda.has_ancient_gene").withStyle(ChatFormatting.AQUA));
 		}

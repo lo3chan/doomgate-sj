@@ -1,8 +1,0 @@
-{
-	"replace": false,
-	"values":
-	[
-		"doomgate:naquadah_copper_rod",
-		{"id": "#c:rods/naquadah_copper_alloy", "required": false}
-	]
-}

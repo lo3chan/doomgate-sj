@@ -1,15 +1,11 @@
 {
 	"replace": false,
-	"values":
-	[
+	"values": [
 		"doomgate:wooden_graver",
 		"doomgate:stone_graver",
 		"doomgate:iron_graver",
 		"doomgate:golden_graver",
 		"doomgate:diamond_graver",
-		"doomgate:netherite_graver",
-		
-		"doomgate:naquadah_graver",
-		"doomgate:trinium_graver"
+		"doomgate:netherite_graver"
 	]
 }

@@ -1,13 +1,8 @@
 {
-	"values":
-	[
+	"values": [
 		"#doomgate:buried_stargate",
 		"#doomgate:stargate_pedestal",
 		"#doomgate:stargate_temple",
-		"#doomgate:stargate_outpost",
-
-		"doomgate:stargate/pegasus/pegasus_stargate",
-
-		"doomgate:stargate/universe/destiny"
+		"#doomgate:stargate_outpost"
 	]
 }

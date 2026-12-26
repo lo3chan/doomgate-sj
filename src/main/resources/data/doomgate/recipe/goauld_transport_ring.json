@@ -1,16 +1,26 @@
 {
 	"type": "minecraft:crafting_shaped",
 	"category": "misc",
-	"pattern":
-	[
+	"pattern": [
 		"NMN",
 		"M M",
 		"NMN"
 	],
-	"key":
-	{
-		"N": { "tag": "doomgate:naquadah_ingot" },
-		"M": { "item": "doomgate:matter_projector" }
+	"key": {
+		"N": {
+			"item": "aether:zanite_gemstone"
+		},
+		"M": {
+			"item": "doomgate:matter_projector"
+		}
 	},
-	"result": { "id": "doomgate:goauld_transport_ring" }
+	"result": {
+		"id": "doomgate:goauld_transport_ring"
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "aether"
+		}
+	]
 }

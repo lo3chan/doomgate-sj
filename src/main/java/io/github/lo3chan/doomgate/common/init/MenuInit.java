@@ -63,8 +63,6 @@ public class MenuInit
 	public static final DeferredHolder<MenuType<?>, MenuType<DHDCrystalMenu.Andromeda>> ANDROMEDA_DHD_CRYSTAL =
 		registerMenuType(DHDCrystalMenu.Andromeda::new, "andromeda_dhd_crystal");
 	
-	public static final DeferredHolder<MenuType<?>, MenuType<NaquadahGeneratorMenu>> NAQUADAH_GENERATOR =
-            registerMenuType(NaquadahGeneratorMenu::new, "naquadah_generator");
 	
 	public static final DeferredHolder<MenuType<?>, MenuType<CrystallizerMenu.Crystallizer>> CRYSTALLIZER =
             registerMenuType(CrystallizerMenu.Crystallizer::new, "crystallizer");
@@ -72,17 +70,11 @@ public class MenuInit
 	public static final DeferredHolder<MenuType<?>, MenuType<CrystallizerMenu.AdvancedCrystallizer>> ADVANCED_CRYSTALLIZER =
 			registerMenuType(CrystallizerMenu.AdvancedCrystallizer::new, "advanced_crystallizer");
 	
-	public static final DeferredHolder<MenuType<?>, MenuType<LiquidizerMenu.LiquidNaquadah>> NAQUADAH_LIQUIDIZER =
-            registerMenuType(LiquidizerMenu.LiquidNaquadah::new, "naquadah_liquidizer");
 	
-	public static final DeferredHolder<MenuType<?>, MenuType<LiquidizerMenu.HeavyLiquidNaquadah>> HEAVY_NAQUADAH_LIQUIDIZER =
-            registerMenuType(LiquidizerMenu.HeavyLiquidNaquadah::new, "heavy_naquadah_liquidizer");
 	
 	public static final DeferredHolder<MenuType<?>, MenuType<TransceiverMenu>> TRANSCEIVER =
             registerMenuType(TransceiverMenu::new, "transceiver");
 	
-	public static final DeferredHolder<MenuType<?>, MenuType<BatteryMenu>> NAQUADAH_BATTERY =
-			registerMenuType(BatteryMenu::new, "naquadah_battery");
 	
 	// Engraving
 	

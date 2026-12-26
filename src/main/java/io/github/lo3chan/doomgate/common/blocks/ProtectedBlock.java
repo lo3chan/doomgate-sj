@@ -7,7 +7,6 @@ import net.minecraft.world.level.Explosion;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import io.github.lo3chan.doomgate.common.block_entities.ProtectedBlockEntity;
-import io.github.lo3chan.doomgate.common.block_entities.zpm.AbstractZPMHolderEntity;
 import io.github.lo3chan.doomgate.common.config.CommonPermissionConfig;
 
 import javax.annotation.Nullable;

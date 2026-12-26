@@ -1,16 +1,34 @@
 {
 	"type": "doomgate:crystallizing",
-	"crystal_base": {"ingredient": {"item": "doomgate:crystal_base"}, "amount": 1},
-	"primary_ingredient": {"ingredient": {"item": "minecraft:iron_ingot"}, "amount": 12, "deplete": true},
-	"secondary_ingredient": {"ingredient": {"item": "minecraft:quartz"}, "amount": 9, "deplete": true},
-	"output":
-	{
+	"crystal_base": {
+		"ingredient": {
+			"item": "doomgate:crystal_base"
+		},
+		"amount": 1
+	},
+	"primary_ingredient": {
+		"ingredient": {
+			"item": "minecraft:iron_ingot"
+		},
+		"amount": 12,
+		"deplete": true
+	},
+	"secondary_ingredient": {
+		"ingredient": {
+			"item": "minecraft:quartz"
+		},
+		"amount": 9,
+		"deplete": true
+	},
+	"output": {
 		"id": "doomgate:stargate_upgrade_crystal",
-		"components":
-		{
+		"components": {
 			"doomgate:stargate_upgrade": "doomgate:tollan_stargate"
 		}
 	},
 	"progress": 100,
-	"input_fluid": { "id": "doomgate:liquid_naquadah", "amount": 100 }
+	"input_fluid": {
+		"id": "minecraft:water",
+		"amount": 100
+	}
 }

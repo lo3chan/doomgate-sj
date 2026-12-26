@@ -19,7 +19,7 @@ import net.neoforged.neoforge.energy.IEnergyStorage;
 import net.neoforged.neoforge.fluids.FluidStack;
 import io.github.lo3chan.doomgate.StargateJourney;
 import io.github.lo3chan.doomgate.common.capabilities.SGJourneyEnergy;
-import io.github.lo3chan.doomgate.common.init.FluidInit;
+import net.minecraft.world.level.material.Fluids;
 import io.github.lo3chan.doomgate.common.init.RecipeTypeInit;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
@@ -196,7 +196,7 @@ public abstract class CrystallizingRecipe extends ProgressRecipe<CrystallizingRe
 								CrystallizingIngredient.CODEC.fieldOf("crystal_base").forGetter((recipe) -> recipe.crystalBase),
 								CrystallizingIngredient.DEPLETABLE_CODEC.fieldOf("primary_ingredient").forGetter((recipe) -> recipe.primaryIngredient),
 								CrystallizingIngredient.DEPLETABLE_CODEC.fieldOf("secondary_ingredient").forGetter((recipe) -> recipe.secondaryIngredient),
-								FluidStack.CODEC.optionalFieldOf("input_fluid", new FluidStack(FluidInit.LIQUID_NAQUADAH_SOURCE.get(), 100)).forGetter((recipe) -> recipe.inputFluid))
+								FluidStack.CODEC.optionalFieldOf("input_fluid", new FluidStack(Fluids.WATER, 100)).forGetter((recipe) -> recipe.inputFluid))
 						.apply(recipeBuilder, Crystallizer::new));
 		
 		public static final StreamCodec<RegistryFriendlyByteBuf, Crystallizer> STREAM_CODEC = StreamCodec.of(CrystallizerSerializer::toNetwork, CrystallizerSerializer::fromNetwork);
@@ -295,7 +295,7 @@ public abstract class CrystallizingRecipe extends ProgressRecipe<CrystallizingRe
 								CrystallizingIngredient.CODEC.fieldOf("crystal_base").forGetter((recipe) -> recipe.crystalBase),
 								CrystallizingIngredient.DEPLETABLE_CODEC.fieldOf("primary_ingredient").forGetter((recipe) -> recipe.primaryIngredient),
 								CrystallizingIngredient.DEPLETABLE_CODEC.fieldOf("secondary_ingredient").forGetter((recipe) -> recipe.secondaryIngredient),
-								FluidStack.CODEC.optionalFieldOf("input_fluid", new FluidStack(FluidInit.HEAVY_LIQUID_NAQUADAH_SOURCE.get(), 100)).forGetter((recipe) -> recipe.inputFluid))
+								FluidStack.CODEC.optionalFieldOf("input_fluid", new FluidStack(Fluids.LAVA, 100)).forGetter((recipe) -> recipe.inputFluid))
 						.apply(recipeBuilder, AdvancedCrystallizer::new));
 		
 		public static final StreamCodec<RegistryFriendlyByteBuf, AdvancedCrystallizer> STREAM_CODEC = StreamCodec.of(AdvancedCrystallizerSerializer::toNetwork, AdvancedCrystallizerSerializer::fromNetwork);

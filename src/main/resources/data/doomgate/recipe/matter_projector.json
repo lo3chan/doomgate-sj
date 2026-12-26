@@ -1,22 +1,40 @@
 {
 	"type": "minecraft:crafting_shaped",
 	"category": "misc",
-	"pattern":
-	[
+	"pattern": [
 		"AIA",
 		"RMR",
 		"NIN"
 	],
-	
-	"key": 
-	{
-		"M": { "item": "doomgate:materialization_crystal" },
-		"I": { "tag": "doomgate:naquadah_ingot" },
-		"N": { "tag": "doomgate:naquadah_iron_rod" },
-		"A": { "tag": "doomgate:naquadah_iron_alloy" },
-		"R": { "item": "minecraft:redstone" }
-		
+	"key": {
+		"M": {
+			"item": "doomgate:materialization_crystal"
+		},
+		"I": {
+			"item": "aether:zanite_gemstone"
+		},
+		"N": {
+			"item": "create:brass_sheet"
+		},
+		"A": {
+			"item": "create:brass_ingot"
+		},
+		"R": {
+			"item": "minecraft:redstone"
+		}
 	},
-	
-	"result": { "id": "doomgate:matter_projector", "count": 8 }
+	"result": {
+		"id": "doomgate:matter_projector",
+		"count": 8
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "aether"
+		},
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "create"
+		}
+	]
 }

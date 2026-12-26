@@ -1,6 +1,0 @@
-{
-	"type": "minecraft:stonecutting",
-	
-	"ingredient": [{ "item": "doomgate:waxed_naquadah_copper_block" }, { "item": "doomgate:waxed_cut_naquadah_copper_block" }, { "item": "doomgate:waxed_polished_naquadah_copper_block" }],
-	"result": { "id": "doomgate:waxed_chiseled_naquadah_copper_block" }
-}

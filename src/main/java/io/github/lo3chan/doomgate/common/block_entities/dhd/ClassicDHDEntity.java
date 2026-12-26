@@ -4,16 +4,17 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.sounds.SoundEvent;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.state.BlockState;
 import io.github.lo3chan.doomgate.common.block_entities.StructureGenEntity;
 import io.github.lo3chan.doomgate.common.config.CommonDHDConfig;
-import io.github.lo3chan.doomgate.common.config.CommonNaquadahGeneratorConfig;
 import io.github.lo3chan.doomgate.common.config.SyncedConfig;
 import io.github.lo3chan.doomgate.common.init.BlockEntityInit;
 import io.github.lo3chan.doomgate.common.init.ItemInit;
 import io.github.lo3chan.doomgate.common.init.SoundInit;
-import io.github.lo3chan.doomgate.common.items.NaquadahFuelRodItem;
 import io.github.lo3chan.doomgate.common.sgjourney.PointOfOrigin;
 import io.github.lo3chan.doomgate.common.sgjourney.Symbols;
 import io.github.lo3chan.doomgate.common.sgjourney.dhd.classic.ClassicBlockEntityDHD;
@@ -80,8 +81,14 @@ public class ClassicDHDEntity extends CrystalDHDEntity<ClassicBlockEntityDHD>
 	@Override
 	protected void generateEnergyCore()
 	{
-		energyItemHandler.setStackInSlot(0, new ItemStack(ItemInit.NAQUADAH_GENERATOR_CORE.get()));
-		energyItemHandler.setStackInSlot(1, NaquadahFuelRodItem.randomFuelRod(CommonNaquadahGeneratorConfig.naquadah_rod_max_fuel.get() / 2, CommonNaquadahGeneratorConfig.naquadah_rod_max_fuel.get()));
+		// Port-2b: naquadah generator core/fuel rod removed; inert brass placeholder (power-free default, see StargateJourneyConfig).
+		energyItemHandler.setStackInSlot(0, brassIngot());
+		energyItemHandler.setStackInSlot(1, brassIngot());
+	}
+
+	private static ItemStack brassIngot()
+	{
+		return new ItemStack(BuiltInRegistries.ITEM.getOptional(ResourceLocation.fromNamespaceAndPath("create", "brass_ingot")).orElse(Items.IRON_INGOT));
 	}
 	
 	@Override

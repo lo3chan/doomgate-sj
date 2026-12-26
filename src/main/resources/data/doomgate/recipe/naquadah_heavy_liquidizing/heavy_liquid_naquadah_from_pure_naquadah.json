@@ -1,7 +1,0 @@
-{
-	"type": "doomgate:naquadah_heavy_liquidizing",
-	"ingredient": { "item": "doomgate:pure_naquadah" },
-	"input_fluid": { "id":  "doomgate:liquid_naquadah", "amount": 100 },
-	"output_fluid": { "id":  "doomgate:heavy_liquid_naquadah", "amount": 200 },
-	"progress": 100
-}

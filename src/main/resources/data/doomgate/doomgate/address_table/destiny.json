@@ -1,7 +1,0 @@
-{
-	"include_generated_addresses": false,
-	"addresses":
-	[
-		{ "address": { "dimension": "doomgate:destiny", "address_type": 9 }, "weight": 1 }
-	]
-}

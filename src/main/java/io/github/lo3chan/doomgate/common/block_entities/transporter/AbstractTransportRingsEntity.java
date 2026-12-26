@@ -1,4 +1,5 @@
 package io.github.lo3chan.doomgate.common.block_entities.transporter;
+import io.github.lo3chan.doomgate.common.init.ItemInit;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -30,7 +31,6 @@ import io.github.lo3chan.doomgate.common.compatibility.cctweaked.peripherals.Tra
 import io.github.lo3chan.doomgate.common.config.CommonPermissionConfig;
 import io.github.lo3chan.doomgate.common.config.CommonTechConfig;
 import io.github.lo3chan.doomgate.common.config.StargateJourneyConfig;
-import io.github.lo3chan.doomgate.common.items.PowerCellItem;
 import io.github.lo3chan.doomgate.common.items.crystals.*;
 import io.github.lo3chan.doomgate.common.packets.ClientBoundSoundPackets;
 import io.github.lo3chan.doomgate.common.sgjourney.TransporterConnection;
@@ -109,7 +109,7 @@ public abstract class AbstractTransportRingsEntity<TR extends BlockEntityTranspo
 		if(!tag.contains(ENERGY_INVENTORY, CompoundTag.TAG_COMPOUND))
 		{
 			energyStorage.setEnergyNoUpdate(energyStorage.getTrueMaxEnergyStored());
-			energyItemHandler.setStackInSlot(0, PowerCellItem.randomLiquidNaquadahSetup(CommonTechConfig.vial_capacity.get() / 3, CommonTechConfig.vial_capacity.get()));
+			energyItemHandler.setStackInSlot(0, new ItemStack(ItemInit.ENERGY_CRYSTAL.get()));
 		}
 	}
 	
@@ -770,6 +770,6 @@ public abstract class AbstractTransportRingsEntity<TR extends BlockEntityTranspo
 	@Override
 	public void generateEnergyItem()
 	{
-		energyItemHandler.setStackInSlot(0, PowerCellItem.randomLiquidNaquadahSetup(CommonTechConfig.vial_capacity.get() / 3, CommonTechConfig.vial_capacity.get()));
+		energyItemHandler.setStackInSlot(0, new ItemStack(ItemInit.ENERGY_CRYSTAL.get()));
 	}
 }

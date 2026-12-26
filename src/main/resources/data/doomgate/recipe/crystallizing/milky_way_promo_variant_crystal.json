@@ -1,16 +1,40 @@
 {
 	"type": "doomgate:crystallizing",
-	"crystal_base": {"ingredient": {"item": "doomgate:stargate_variant_crystal"}, "amount": 1},
-	"primary_ingredient": {"ingredient": {"item": "doomgate:naquadah"}, "amount": 1, "deplete": true},
-	"secondary_ingredient": {"ingredient": {"item": "minecraft:redstone_block"}, "amount": 1, "deplete": true},
-	"output":
-	{
+	"crystal_base": {
+		"ingredient": {
+			"item": "doomgate:stargate_variant_crystal"
+		},
+		"amount": 1
+	},
+	"primary_ingredient": {
+		"ingredient": {
+			"item": "create:polished_rose_quartz"
+		},
+		"amount": 1,
+		"deplete": true
+	},
+	"secondary_ingredient": {
+		"ingredient": {
+			"item": "minecraft:redstone_block"
+		},
+		"amount": 1,
+		"deplete": true
+	},
+	"output": {
 		"id": "doomgate:stargate_variant_crystal",
-		"components":
-		{
+		"components": {
 			"doomgate:stargate_variant": "doomgate:milky_way_promo"
 		}
 	},
 	"progress": 100,
-	"input_fluid": { "id": "doomgate:liquid_naquadah", "amount": 100 }
+	"input_fluid": {
+		"id": "minecraft:water",
+		"amount": 100
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "create"
+		}
+	]
 }

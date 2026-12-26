@@ -1,7 +1,0 @@
-{
-	"type": "minecraft:blasting",
-	"ingredient": { "item": "doomgate:naquadah_copper_mixture" },
-	"result": { "id": "doomgate:naquadah_copper_alloy" },
-	"experience": 1.0,
-	"cookingtime": 100
-}

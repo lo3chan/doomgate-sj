@@ -1,14 +1,5 @@
 {
-	"structures":
-	[
-		{
-			"structure": "doomgate:cartouche/chulak_cartouche_monument",
-			"weight": 1
-		},
-		{
-			"structure": "doomgate:cartouche/abydos_cartouche",
-			"weight": 1
-		},
+	"structures": [
 		{
 			"structure": "doomgate:cartouche/stone_cartouche_monument",
 			"weight": 1
@@ -22,14 +13,12 @@
 			"weight": 1
 		}
 	],
-	"placement":
-	{
+	"placement": {
 		"salt": 29878650,
 		"spacing": 24,
 		"separation": 16,
 		"type": "minecraft:random_spread",
-		"exclusion_zone":
-		{
+		"exclusion_zone": {
 			"chunk_count": 5,
 			"other_set": "doomgate:stargate_temple"
 		}

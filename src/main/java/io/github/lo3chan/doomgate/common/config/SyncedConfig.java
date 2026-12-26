@@ -33,9 +33,6 @@ public class SyncedConfig
 	public static SyncedValue<Long> goauld_ring_panel_energy_capacity = SYNCED_VALUES.create(CommonTransporterConfig.goauld_ring_panel_energy_capacity.get());
 	
 	// Naquadah Generators
-	public static SyncedValue<Long> naquadah_reactor_capacity = SYNCED_VALUES.create(CommonNaquadahGeneratorConfig.naquadah_reactor_capacity.get());
-	public static SyncedValue<Long> naquadah_generator_mark_i_capacity = SYNCED_VALUES.create(CommonNaquadahGeneratorConfig.naquadah_generator_mark_i_capacity.get());
-	public static SyncedValue<Long> naquadah_generator_mark_ii_capacity = SYNCED_VALUES.create(CommonNaquadahGeneratorConfig.naquadah_generator_mark_ii_capacity.get());
 	
 	// Tech
 	public static SyncedValue<Long> naquadah_liquidizer_energy_capacity = SYNCED_VALUES.create(CommonTechConfig.naquadah_liquidizer_energy_capacity.get());
@@ -82,16 +79,7 @@ public class SyncedConfig
 	public static SyncedValue<Long> zpm_energy_per_entropy_level = SYNCED_VALUES.create(CommonZPMConfig.zpm_energy_per_entropy_level.get());
 	public static SyncedValue<Boolean> dhd_holds_zpm = SYNCED_VALUES.create(CommonZPMConfig.dhd_holds_zpm.get());
 	
-	// Cable
-	public static SyncedValue<Long> naquadah_wire_max_transfer = SYNCED_VALUES.create(CommonCableConfig.naquadah_wire_max_transfer.get());
-	public static SyncedValue<Long> small_naquadah_cable_max_transfer = SYNCED_VALUES.create(CommonCableConfig.small_naquadah_cable_max_transfer.get());
-	public static SyncedValue<Long> medium_naquadah_cable_max_transfer = SYNCED_VALUES.create(CommonCableConfig.medium_naquadah_cable_max_transfer.get());
-	public static SyncedValue<Long> large_naquadah_cable_max_transfer = SYNCED_VALUES.create(CommonCableConfig.large_naquadah_cable_max_transfer.get());
 	
-	public static SyncedValue<Boolean> naquadah_wire_transfers_zero_point_energy = SYNCED_VALUES.create(CommonCableConfig.naquadah_wire_transfers_zero_point_energy.get());
-	public static SyncedValue<Boolean> small_naquadah_cable_transfers_zero_point_energy = SYNCED_VALUES.create(CommonCableConfig.small_naquadah_cable_transfers_zero_point_energy.get());
-	public static SyncedValue<Boolean> medium_naquadah_cable_transfers_zero_point_energy = SYNCED_VALUES.create(CommonCableConfig.medium_naquadah_cable_transfers_zero_point_energy.get());
-	public static SyncedValue<Boolean> large_naquadah_cable_transfers_zero_point_energy = SYNCED_VALUES.create(CommonCableConfig.large_naquadah_cable_transfers_zero_point_energy.get());
 	
 	
 	public static void syncConfig(ServerPlayer player)

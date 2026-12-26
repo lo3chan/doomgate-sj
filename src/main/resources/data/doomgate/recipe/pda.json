@@ -1,22 +1,39 @@
 {
 	"type": "minecraft:crafting_shaped",
 	"category": "misc",
-	"pattern":
-	[
+	"pattern": [
 		"NGN",
 		"IAI",
 		"NCN"
 	],
-	
-	"key": 
-	{
-		"A": { "item": "doomgate:advanced_control_crystal" },
-		"N": { "tag": "doomgate:naquadah_iron_alloy" },
-		"I": { "tag": "doomgate:naquadah_ingot" },
-		"C": { "item": "doomgate:advanced_communication_crystal" },
-		"G": { "item": "minecraft:glass_pane" }
-		
+	"key": {
+		"N": {
+			"item": "create:andesite_alloy"
+		},
+		"I": {
+			"item": "aether:zanite_gemstone"
+		},
+		"G": {
+			"item": "minecraft:glass_pane"
+		},
+		"A": {
+			"item": "doomgate:advanced_control_crystal"
+		},
+		"C": {
+			"item": "doomgate:advanced_communication_crystal"
+		}
 	},
-	
-	"result": { "id": "doomgate:pda" }
+	"result": {
+		"id": "doomgate:pda"
+	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "aether"
+		},
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "create"
+		}
+	]
 }

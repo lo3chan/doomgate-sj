@@ -28,7 +28,6 @@ import io.github.lo3chan.doomgate.common.config.CommonTransporterConfig;
 import io.github.lo3chan.doomgate.common.init.BlockEntityInit;
 import io.github.lo3chan.doomgate.common.init.BlockInit;
 import io.github.lo3chan.doomgate.common.init.ItemInit;
-import io.github.lo3chan.doomgate.common.items.PowerCellItem;
 import io.github.lo3chan.doomgate.common.items.crystals.EnergyCrystalItem;
 import io.github.lo3chan.doomgate.common.items.crystals.TransferCrystalItem;
 import io.github.lo3chan.doomgate.common.menu.TransportRingsMenu;
@@ -121,7 +120,7 @@ public class GoauldTransportRingsBlock extends AbstractTransportRingsBlock
 	{
 		ListTag nbtTagList = new ListTag();
 		
-		ItemStack stack = PowerCellItem.liquidNaquadahSetup();
+		ItemStack stack = new ItemStack(ItemInit.ENERGY_CRYSTAL.get());
 		nbtTagList.add(InventoryUtil.addItem(registries, 0, stack));
 		
 		return nbtTagList;

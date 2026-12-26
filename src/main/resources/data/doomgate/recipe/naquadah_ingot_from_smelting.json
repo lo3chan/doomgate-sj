@@ -1,7 +1,0 @@
-{
-	"type": "minecraft:smelting",
-	"ingredient": { "item": "doomgate:raw_naquadah" },
-	"result": { "id": "doomgate:naquadah_ingot" },
-	"experience": 1.0,
-	"cookingtime": 200
-}
