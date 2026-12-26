@@ -1,0 +1,268 @@
+package net.povstalec.sgjourney.common.sgjourney;
+
+import com.mojang.serialization.Codec;
+import com.mojang.serialization.codecs.RecordCodecBuilder;
+import net.minecraft.ChatFormatting;
+import net.minecraft.Util;
+import net.minecraft.core.Registry;
+import net.minecraft.nbt.CompoundTag;
+import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.MutableComponent;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.util.RandomSource;
+import net.povstalec.sgjourney.StargateJourney;
+import net.povstalec.sgjourney.common.init.GalaxyInit;
+
+import javax.annotation.Nullable;
+import java.util.*;
+import java.util.function.Predicate;
+
+public class Galaxy
+{
+	public static final ResourceKey<Registry<Galaxy>> REGISTRY_KEY = ResourceKey.createRegistryKey(StargateJourney.sgjourneyLocation("galaxy"));
+	public static final Codec<ResourceKey<Galaxy>> RESOURCE_KEY_CODEC = ResourceKey.codec(REGISTRY_KEY);
+	
+	public static final String NAME = "name";
+	public static final String TYPE = "type";
+	public static final String DEFAULT_SYMBOLS = "default_symbols";
+	public static final String SYMBOL_PREFIX = "symbol_prefix";
+	public static final String CAN_GENERATE_ADDRESS_REGIONS = "can_generate_address_regions";
+	
+	public static final String ADDRESS_REGIONS = "address_region";
+	public static final String POINT_OF_ORIGIN_TABLE = "point_of_origin_table";
+	
+	public static final int DEFAULT_SYMBOL_PREFIX = 3; // Symbol 3 (Virgo) as a reference to the Virgo cluster of galaxies
+	
+    public static final Codec<Galaxy> CODEC = RecordCodecBuilder.create(instance -> instance.group(
+    		Codec.STRING.fieldOf(NAME).forGetter(galaxy -> galaxy.name),
+    		GalaxyInit.CODEC.fieldOf(TYPE).forGetter(galaxy -> galaxy.type),
+			Symbols.RESOURCE_KEY_CODEC.fieldOf(DEFAULT_SYMBOLS).forGetter(galaxy -> galaxy.defaultSymbols),
+			Codec.intRange(1, Address.MAX_SYMBOL).optionalFieldOf(SYMBOL_PREFIX, DEFAULT_SYMBOL_PREFIX).forGetter(galaxy -> galaxy.symbolPrefix),
+			PointOfOriginTable.RESOURCE_KEY_CODEC.optionalFieldOf(POINT_OF_ORIGIN_TABLE).forGetter(spaceLocation -> Optional.ofNullable(spaceLocation.pointOfOriginTable)),
+			Codec.BOOL.optionalFieldOf(CAN_GENERATE_ADDRESS_REGIONS, false).forGetter(galaxy -> galaxy.canGenerateAddressRegions)
+			).apply(instance, Galaxy::new));
+	
+	private final ResourceKey<Galaxy> galaxyKey;
+	
+	public final String name;
+	public final GalaxyType type;
+	public final ResourceKey<Symbols> defaultSymbols;
+	public final int symbolPrefix;
+	public final boolean canGenerateAddressRegions;
+	
+	private final Map<Address.Immutable, AddressRegion> addressRegions;
+	@Nullable
+	private final ResourceKey<PointOfOriginTable> pointOfOriginTable;
+	
+	// Constructor made specifically for the codec
+	private Galaxy(String name, GalaxyType type, ResourceKey<Symbols> defaultSymbols, int symbolPrefix, Optional<ResourceKey<PointOfOriginTable>> pointOfOriginTable, boolean canGenerateAddressRegions)
+	{
+		this(null, name, type, defaultSymbols, symbolPrefix, pointOfOriginTable.orElse(null), canGenerateAddressRegions, new HashMap<>());
+	}
+	
+	public Galaxy(ResourceKey<Galaxy> galaxyKey, String name, GalaxyType type,
+				  ResourceKey<Symbols> defaultSymbols, int symbolPrefix, ResourceKey<PointOfOriginTable> pointOfOriginTable,
+				  boolean canGenerateAddressRegions, Map<Address.Immutable, AddressRegion> addressRegions)
+	{
+		this.galaxyKey = galaxyKey;
+		
+		this.name = name;
+		this.type = type;
+		this.defaultSymbols = defaultSymbols;
+		this.symbolPrefix = symbolPrefix;
+		this.canGenerateAddressRegions = canGenerateAddressRegions;
+		
+		this.addressRegions = new HashMap<>(addressRegions);
+		this.pointOfOriginTable = pointOfOriginTable;
+		
+		this.addressRegions.forEach((address, addressRegion) -> addressRegion.addToGalaxy(this, address));
+	}
+	
+	// Always copy the ones actually being used so they have a ResourceKey
+	public Galaxy copyTemplateWithKey(ResourceKey<Galaxy> galaxyKey, Map<Address.Immutable, AddressRegion> addressRegions)
+	{
+		return new Galaxy(galaxyKey, this.name, this.type, this.defaultSymbols, this.symbolPrefix, this.pointOfOriginTable, this.canGenerateAddressRegions, addressRegions);
+	}
+	
+	public ResourceKey<Galaxy> getResourceKey()
+	{
+		return this.galaxyKey;
+	}
+	
+	public MutableComponent toComponent()
+	{
+		return Component.translatable(name).withStyle(ChatFormatting.LIGHT_PURPLE);
+	}
+	
+	public ResourceKey<Symbols> getDefaultSymbols()
+	{
+		return defaultSymbols;
+	}
+	
+	@Nullable
+	public ResourceKey<PointOfOriginTable> getPointOfOriginTable()
+	{
+		return pointOfOriginTable;
+	}
+	
+	// Address Region
+	
+	public boolean containsAddressRegion(Address address)
+	{
+		return this.addressRegions.containsKey(address);
+	}
+	
+	public List<Map.Entry<Address.Immutable, AddressRegion>> getAddressRegions(Predicate<Map.Entry<Address.Immutable, AddressRegion>> predicate)
+	{
+		return this.addressRegions.entrySet().stream().filter(predicate).toList();
+	}
+	
+	@Nullable
+	public AddressRegion getAddressRegion(Address address)
+	{
+		return this.addressRegions.get(address);
+	}
+	
+	@Nullable
+	public ResourceKey<AddressRegion> getAddressRegionKey(Address address)
+	{
+		AddressRegion addressRegion = this.addressRegions.get(address);
+		if(addressRegion == null)
+			return null;
+		
+		return addressRegion.getResourceKey();
+	}
+	
+	public void addAddressRegion(Address.Immutable galacticAddress, AddressRegion addressRegion)
+	{
+		if(!addressRegions.containsKey(galacticAddress) && addressRegion.addToGalaxy(this, galacticAddress))
+			this.addressRegions.put(galacticAddress, addressRegion);
+	}
+	
+	public void removeAddressRegion(Address address)
+	{
+		if(containsAddressRegion(address))
+		{
+			AddressRegion removedRegion = this.addressRegions.remove(address);
+			if(removedRegion != null)
+				removedRegion.removeFromGalaxy(this.getResourceKey());
+		}
+	}
+	
+	public List<AddressRegion> getShuffledAddressRegions(RandomSource randomSource)
+	{
+		return Util.toShuffledList(this.addressRegions.values().stream(), randomSource);
+	}
+	
+	@Nullable
+	public AddressRegion getRandomAddressRegion(long seed)
+	{
+		int size = this.addressRegions.size();
+		
+		if(size < 1)
+			return null;
+		
+		Random random = new Random(seed);
+		
+		int randomValue = random.nextInt(0, size);
+		return (AddressRegion) this.addressRegions.entrySet().stream().toArray()[randomValue];
+	}
+	
+	public void printAddressRegions()
+	{
+		for(Map.Entry<Address.Immutable, AddressRegion> addressRegionEntry : this.addressRegions.entrySet())
+		{
+			System.out.println("--- " + addressRegionEntry.getKey().toString() + " " + addressRegionEntry.getValue().getName());
+		}
+	}
+	
+	// Points of Origin
+	
+	public ResourceKey<PointOfOrigin> getRandomPointOfOrigin(RandomSource randomSource)
+	{
+		PointOfOriginTable pointOfOriginTable = PointOfOriginTable.getPointOfOriginTable(this.pointOfOriginTable);
+		
+		ResourceKey<PointOfOrigin> pointOfOrigin = PointOfOriginTable.randomPointOfOrigin(randomSource, pointOfOriginTable);
+		
+		if(pointOfOrigin != null)
+			return pointOfOrigin;
+		
+		return PointOfOrigin.defaultPointOfOrigin();
+	}
+	
+	// Other
+	
+	@Override
+	public boolean equals(Object other)
+	{
+		if(other == this)
+			return true;
+		
+		if(other instanceof Galaxy otherGalaxy)
+			return this.galaxyKey.equals(otherGalaxy.galaxyKey);
+		
+		return false;
+	}
+	
+	public CompoundTag serialize()
+	{
+		CompoundTag galaxyTag = new CompoundTag();
+		
+		CompoundTag addressRegionsTag = new CompoundTag();
+		this.addressRegions.forEach((address, addressRegion) ->
+				addressRegionsTag.putIntArray(address.toString(), addressRegion.getExtragalacticAddress().toArray()));
+		
+		galaxyTag.put(ADDRESS_REGIONS, addressRegionsTag);
+		
+		return galaxyTag;
+	}
+	
+	public static Galaxy deserialize(Map<Address, AddressRegion> addressRegions, Registry<Galaxy> galaxyRegistry, ResourceKey<Galaxy> galaxyKey, CompoundTag galaxyTag)
+	{
+		final Galaxy galaxyTemplate = galaxyRegistry.get(galaxyKey);
+		Galaxy galaxy;
+		
+		if(galaxyTemplate == null) // Galaxy always has to be defined in a datapack //TODO Maybe stop requiring it to be defined in a datapack
+			return null;
+		
+		Map<Address.Immutable, AddressRegion> galaxyAddressRegions = new HashMap<>();
+		
+		CompoundTag addressRegionsTag = galaxyTag.getCompound(ADDRESS_REGIONS);
+		
+		for(String addressString : addressRegionsTag.getAllKeys())
+		{
+			Address.Immutable extragalacticAddress = new Address.Immutable(addressRegionsTag.getIntArray(addressString)); // 8-chevron address
+			Address.Immutable address = new Address.Immutable(addressString); // 7-chevron address
+			
+			if(addressRegions.containsKey(extragalacticAddress))
+			{
+				AddressRegion addressRegion = addressRegions.get(extragalacticAddress);
+				galaxyAddressRegions.put(address, addressRegion);
+			}
+		}
+		
+		galaxy = galaxyTemplate.copyTemplateWithKey(galaxyKey, galaxyAddressRegions);
+		
+		return galaxy;
+	}
+	
+	// Static functions
+	
+	public static ResourceKey<Symbols> getOrDefaultSymbols(@Nullable Galaxy galaxy)
+	{
+		return galaxy != null ? galaxy.getDefaultSymbols() : Symbols.defaultSymbols();
+	}
+	
+	public static ResourceKey<PointOfOrigin> randomOrDefaultPointOfOrigin(@Nullable Galaxy galaxy, RandomSource randomSource)
+	{
+		return galaxy != null ? galaxy.getRandomPointOfOrigin(randomSource) : PointOfOrigin.defaultPointOfOrigin();
+	}
+	
+	public static int getOrGenerateSymbolPrefix(@Nullable Galaxy galaxy, RandomSource randomSource)
+	{
+		if(galaxy != null)
+			return galaxy.symbolPrefix;
+		
+		return randomSource.nextInt(1, Address.ADDRESS_GENERATION_SYMBOLS);
+	}
+}

@@ -1,0 +1,126 @@
+{
+	"replace": false,
+	"values":
+	[
+		"#sgjourney:naquadah_blocks",
+		"#sgjourney:naquadah_copper_blocks",
+		"#sgjourney:naquadah_iron_blocks",
+		"#sgjourney:trinium_blocks",
+		
+		
+		
+		"sgjourney:universe_stargate",
+		"sgjourney:universe_ring",
+		"sgjourney:universe_shielding",
+		"sgjourney:universe_dhd",
+		
+		"sgjourney:universe_stargate_chevron",
+		
+		"sgjourney:universe_stargate_bearing",
+		"sgjourney:exposed_universe_stargate_bearing",
+		"sgjourney:weathered_universe_stargate_bearing",
+		"sgjourney:oxidized_universe_stargate_bearing",
+		"sgjourney:waxed_universe_stargate_bearing",
+		"sgjourney:waxed_exposed_universe_stargate_bearing",
+		"sgjourney:waxed_weathered_universe_stargate_bearing",
+		"sgjourney:waxed_oxidized_universe_stargate_bearing",
+		
+		"sgjourney:milky_way_stargate",
+		"sgjourney:milky_way_ring",
+		"sgjourney:milky_way_shielding",
+		"sgjourney:milky_way_dhd",
+		
+		"sgjourney:pegasus_stargate",
+		"sgjourney:pegasus_ring",
+		"sgjourney:pegasus_shielding",
+		"sgjourney:pegasus_dhd",
+		
+		"sgjourney:classic_stargate",
+		"sgjourney:classic_ring",
+		"sgjourney:classic_shielding",
+		"sgjourney:classic_stargate_base_block",
+		"sgjourney:classic_stargate_chevron_block",
+		"sgjourney:classic_stargate_ring_block",
+		"sgjourney:classic_dhd",
+		
+		"sgjourney:tollan_stargate",
+		"sgjourney:tollan_ring",
+		
+		"sgjourney:andromeda_stargate",
+		"sgjourney:andromeda_ring",
+		"sgjourney:andromeda_dhd",
+		
+		"sgjourney:ancient_transport_rings",
+		"sgjourney:goauld_transport_rings",
+		"sgjourney:goauld_ring_panel",
+		
+		"sgjourney:naquadah_ore",
+		"sgjourney:nether_naquadah_ore",
+		"sgjourney:deepslate_naquadah_ore",
+		"sgjourney:naquadria_ore",
+		"sgjourney:nether_naquadria_ore",
+		"sgjourney:deepslate_naquadria_ore",
+		"sgjourney:trinium_ore",
+		"sgjourney:nether_trinium_ore",
+		"sgjourney:deepslate_trinium_ore",
+		
+		"sgjourney:raw_naquadah_block",
+		"sgjourney:pure_naquadah_block",
+		"sgjourney:raw_naquadria_block",
+		"sgjourney:raw_trinium_block",
+		
+		"sgjourney:budding_unity",
+		"sgjourney:unity_cluster",
+		"sgjourney:small_unity_bud",
+		"sgjourney:medium_unity_bud",
+		"sgjourney:large_unity_bud",
+		
+		"sgjourney:sandstone_with_lapis",
+		"sgjourney:sandstone_with_gold",
+		"sgjourney:sandstone_hieroglyphs",
+		"sgjourney:sandstone_switch",
+		"sgjourney:sandstone_cartouche",
+		"sgjourney:sandstone_symbol",
+
+		"sgjourney:red_sandstone_glyphs",
+		"sgjourney:red_sandstone_with_lapis",
+		"sgjourney:red_sandstone_with_gold",
+		"sgjourney:red_sandstone_switch",
+		"sgjourney:red_sandstone_cartouche",
+		"sgjourney:red_sandstone_symbol",
+
+		"sgjourney:stone_cartouche",
+		"sgjourney:stone_symbol",
+		
+		"sgjourney:golden_idol",
+		
+		"sgjourney:naquadah_reactor",
+		"sgjourney:naquadah_generator_mark_i",
+		"sgjourney:naquadah_generator_mark_ii",
+		
+		"sgjourney:basic_interface",
+		"sgjourney:crystal_interface",
+		"sgjourney:advanced_crystal_interface",
+		
+		"sgjourney:naquadah_liquidizer",
+		"sgjourney:heavy_naquadah_liquidizer",
+		
+		"sgjourney:crystallizer",
+		"sgjourney:advanced_crystallizer",
+		
+		"sgjourney:ancient_gene_detector",
+		
+		"sgjourney:zpm_holder",
+		"sgjourney:zpm_plug",
+		"sgjourney:zpm_port",
+		"sgjourney:zpm_hub",
+		
+		"sgjourney:transceiver",
+		
+		"sgjourney:small_naquadah_cable",
+		"sgjourney:medium_naquadah_cable",
+		"sgjourney:large_naquadah_cable",
+		
+		"sgjourney:large_naquadah_battery"
+	]
+}

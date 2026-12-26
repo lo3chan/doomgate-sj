@@ -1,0 +1,7 @@
+{
+	"type": "minecraft:stonecutting",
+	"count": 1,
+	
+	"ingredient": { "item": "minecraft:stone" },
+	"result": { "id": "sgjourney:stone_symbol" }
+}

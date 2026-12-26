@@ -1,0 +1,100 @@
+package net.povstalec.sgjourney.common.blocks.stargate;
+
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.ItemInteractionResult;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.BlockHitResult;
+import net.minecraft.world.phys.shapes.CollisionContext;
+import net.minecraft.world.phys.shapes.VoxelShape;
+import net.povstalec.sgjourney.common.block_entities.stargate.AbstractStargateEntity;
+import net.povstalec.sgjourney.common.blockstates.Orientation;
+import net.povstalec.sgjourney.common.blockstates.StargatePart;
+import net.povstalec.sgjourney.common.misc.VoxelShapeProvider;
+import org.jetbrains.annotations.Nullable;
+
+public abstract class AbstractStargateRingBlock extends AbstractStargateBlock
+{
+	public AbstractStargateRingBlock(Properties properties, double width, double horizontalOffset)
+	{
+		super(properties, width, horizontalOffset);
+	}
+
+	@Override
+	protected VoxelShape shape(BlockState state, BlockGetter reader, BlockPos position, CollisionContext context)
+	{
+		Direction direction = state.getValue(FACING);
+		Orientation orientation = state.getValue(ORIENTATION);
+
+		return switch (state.getValue(PART)) 
+		{
+			case LEFT2, LEFT3_ABOVE -> VoxelShapeProvider.getShapeFromArray(shapeProvider.CORNER_TOP_RIGHT, direction, orientation);
+			case LEFT2_ABOVE -> VoxelShapeProvider.getShapeFromArray(shapeProvider.STAIR_TOP_RIGHT, direction, orientation);
+			case LEFT3_ABOVE5, LEFT2_ABOVE6 -> VoxelShapeProvider.getShapeFromArray(shapeProvider.CORNER_BOTTOM_RIGHT, direction, orientation);
+			case LEFT2_ABOVE5 -> VoxelShapeProvider.getShapeFromArray(shapeProvider.STAIR_BOTTOM_RIGHT, direction, orientation);
+			case RIGHT2_ABOVE6, RIGHT3_ABOVE5 -> VoxelShapeProvider.getShapeFromArray(shapeProvider.CORNER_BOTTOM_LEFT, direction, orientation);
+			case RIGHT2_ABOVE5 -> VoxelShapeProvider.getShapeFromArray(shapeProvider.STAIR_BOTTOM_LEFT, direction, orientation);
+			case RIGHT3_ABOVE, RIGHT2 -> VoxelShapeProvider.getShapeFromArray(shapeProvider.CORNER_TOP_LEFT, direction, orientation);
+			case RIGHT2_ABOVE -> VoxelShapeProvider.getShapeFromArray(shapeProvider.STAIR_TOP_LEFT, direction, orientation);
+			
+			// Shielded
+			case LEFT2_ABOVE_SHIELDED -> VoxelShapeProvider.getShapeFromArray(shapeProvider.STAIR_TOP_RIGHT_BLOCKED, direction, orientation);
+			case LEFT2_ABOVE5_SHIELDED -> VoxelShapeProvider.getShapeFromArray(shapeProvider.STAIR_BOTTOM_RIGHT_BLOCKED, direction, orientation);
+			case RIGHT2_ABOVE5_SHIELDED -> VoxelShapeProvider.getShapeFromArray(shapeProvider.STAIR_BOTTOM_LEFT_BLOCKED, direction, orientation);
+			case RIGHT2_ABOVE_SHIELDED -> VoxelShapeProvider.getShapeFromArray(shapeProvider.STAIR_TOP_LEFT_BLOCKED, direction, orientation);
+			
+			default -> VoxelShapeProvider.getShapeFromArray(shapeProvider.FULL, direction, orientation);
+		};
+	}
+	
+	@Override
+    public void onRemove(BlockState oldState, Level level, BlockPos pos, BlockState newState, boolean isMoving)
+	{
+		if(oldState.getBlock() != newState.getBlock())
+		{
+			BlockPos baseBlockPos = oldState.getValue(PART).getBaseBlockPos(pos, oldState.getValue(FACING), oldState.getValue(ORIENTATION));
+			
+			dropStargateItem(level, pos, oldState, null);
+			destroyStargate(level, baseBlockPos, getParts(false), getShieldingParts(), oldState.getValue(FACING), oldState.getValue(ORIENTATION), oldState.getValue(PART));
+			level.invalidateCapabilities(pos);
+			
+	        super.onRemove(oldState, level, pos, newState, isMoving);
+		}
+    }
+	
+	public BlockPos getBaseBlockPos(BlockPos pos, BlockState state)
+	{
+		return state.getValue(PART).getBaseBlockPos(pos, state.getValue(FACING), state.getValue(ORIENTATION));
+	}
+	
+	@Override
+	@Nullable
+	public AbstractStargateEntity<?> getStargate(BlockGetter reader, BlockPos pos, BlockState state)
+	{
+		BlockEntity blockentity = reader.getBlockEntity(getBaseBlockPos(pos, state));
+		
+		if(blockentity instanceof AbstractStargateEntity<?> stargate)
+			return stargate;
+		
+		return null;
+	}
+	
+	@Override
+	public ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, BlockHitResult hitResult)
+	{
+		StargatePart part = state.getValue(PART);
+		BlockPos baseBlockPos = part.getBaseBlockPos(pos, state.getValue(FACING), state.getValue(ORIENTATION));
+		
+		if(level.getBlockState(baseBlockPos).getBlock() instanceof AbstractStargateBaseBlock baseBlock)
+			return baseBlock.useItemOn(stack, state, level, baseBlockPos, player, hand, hitResult);
+		
+		return ItemInteractionResult.FAIL;
+	}
+}

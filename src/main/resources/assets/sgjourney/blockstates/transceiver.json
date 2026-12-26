@@ -1,0 +1,34 @@
+{
+	"variants":
+	{
+		"facing=north,receiving=false,transmitting=false": { "model": "sgjourney:block/transceiver" },
+		"facing=south,receiving=false,transmitting=false": { "model": "sgjourney:block/transceiver", "y": 180 },
+		"facing=west,receiving=false,transmitting=false": { "model": "sgjourney:block/transceiver", "y": 270 },
+		"facing=east,receiving=false,transmitting=false": { "model": "sgjourney:block/transceiver", "y": 90 },
+		
+		"facing=north,receiving=receiving_incorrect,transmitting=false": { "model": "sgjourney:block/transceiver_receiving_incorrect" },
+		"facing=south,receiving=receiving_incorrect,transmitting=false": { "model": "sgjourney:block/transceiver_receiving_incorrect", "y": 180 },
+		"facing=west,receiving=receiving_incorrect,transmitting=false": { "model": "sgjourney:block/transceiver_receiving_incorrect", "y": 270 },
+		"facing=east,receiving=receiving_incorrect,transmitting=false": { "model": "sgjourney:block/transceiver_receiving_incorrect", "y": 90 },
+		
+		"facing=north,receiving=receiving_correct,transmitting=false": { "model": "sgjourney:block/transceiver_receiving_correct" },
+		"facing=south,receiving=receiving_correct,transmitting=false": { "model": "sgjourney:block/transceiver_receiving_correct", "y": 180 },
+		"facing=west,receiving=receiving_correct,transmitting=false": { "model": "sgjourney:block/transceiver_receiving_correct", "y": 270 },
+		"facing=east,receiving=receiving_correct,transmitting=false": { "model": "sgjourney:block/transceiver_receiving_correct", "y": 90 },
+		
+		"facing=north,receiving=false,transmitting=true": { "model": "sgjourney:block/transceiver_transmitting" },
+		"facing=south,receiving=false,transmitting=true": { "model": "sgjourney:block/transceiver_transmitting", "y": 180 },
+		"facing=west,receiving=false,transmitting=true": { "model": "sgjourney:block/transceiver_transmitting", "y": 270 },
+		"facing=east,receiving=false,transmitting=true": { "model": "sgjourney:block/transceiver_transmitting", "y": 90 },
+		
+		"facing=north,receiving=receiving_incorrect,transmitting=true": { "model": "sgjourney:block/transceiver_transmitting_receiving_incorrect" },
+		"facing=south,receiving=receiving_incorrect,transmitting=true": { "model": "sgjourney:block/transceiver_transmitting_receiving_incorrect", "y": 180 },
+		"facing=west,receiving=receiving_incorrect,transmitting=true": { "model": "sgjourney:block/transceiver_transmitting_receiving_incorrect", "y": 270 },
+		"facing=east,receiving=receiving_incorrect,transmitting=true": { "model": "sgjourney:block/transceiver_transmitting_receiving_incorrect", "y": 90 },
+		
+		"facing=north,receiving=receiving_correct,transmitting=true": { "model": "sgjourney:block/transceiver_transmitting_receiving_correct" },
+		"facing=south,receiving=receiving_correct,transmitting=true": { "model": "sgjourney:block/transceiver_transmitting_receiving_correct", "y": 180 },
+		"facing=west,receiving=receiving_correct,transmitting=true": { "model": "sgjourney:block/transceiver_transmitting_receiving_correct", "y": 270 },
+		"facing=east,receiving=receiving_correct,transmitting=true": { "model": "sgjourney:block/transceiver_transmitting_receiving_correct", "y": 90 }
+	}
+}

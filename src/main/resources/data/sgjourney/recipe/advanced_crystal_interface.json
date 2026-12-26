@@ -1,0 +1,21 @@
+{
+	"type": "sgjourney:nbt_retaining_shaped_recipe",
+	"category": "misc",
+	"pattern":
+	[
+		"ANN",
+		"RIE",
+		"ANN"
+	],
+	
+	"key": 
+	{
+		"A": { "item": "sgjourney:advanced_crystal_adapter" },
+		"N": { "tag": "sgjourney:naquadah" },
+		"I": { "item": "sgjourney:crystal_interface" },
+		"E": { "item": "sgjourney:advanced_energy_crystal" },
+		"R": { "item": "sgjourney:advanced_communication_crystal" }
+	},
+	
+	"result": { "id": "sgjourney:advanced_crystal_interface" }
+}

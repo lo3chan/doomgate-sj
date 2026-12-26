@@ -1,0 +1,66 @@
+{
+	"replace": false,
+	"values":
+	[
+		"#sgjourney:naquadah_blocks",
+		"#sgjourney:naquadah_copper_blocks",
+		"#sgjourney:naquadah_iron_blocks",
+		"#sgjourney:trinium_blocks",
+		
+		
+		
+		"sgjourney:universe_stargate_bearing",
+		"sgjourney:exposed_universe_stargate_bearing",
+		"sgjourney:weathered_universe_stargate_bearing",
+		"sgjourney:oxidized_universe_stargate_bearing",
+		"sgjourney:waxed_universe_stargate_bearing",
+		"sgjourney:waxed_exposed_universe_stargate_bearing",
+		"sgjourney:waxed_weathered_universe_stargate_bearing",
+		"sgjourney:waxed_oxidized_universe_stargate_bearing",
+		
+		"sgjourney:goauld_transport_rings",
+		"sgjourney:goauld_ring_panel",
+		
+		"sgjourney:naquadah_ore",
+		"sgjourney:nether_naquadah_ore",
+		"sgjourney:deepslate_naquadah_ore",
+		"sgjourney:naquadria_ore",
+		"sgjourney:nether_naquadria_ore",
+		"sgjourney:deepslate_naquadria_ore",
+		"sgjourney:trinium_ore",
+		"sgjourney:nether_trinium_ore",
+		"sgjourney:deepslate_trinium_ore",
+		
+		"sgjourney:raw_naquadah_block",
+		"sgjourney:pure_naquadah_block",
+		"sgjourney:raw_naquadria_block",
+		"sgjourney:raw_trinium_block",
+		
+		"sgjourney:naquadah_reactor",
+		"sgjourney:naquadah_generator_mark_i",
+		"sgjourney:naquadah_generator_mark_ii",
+		
+		"sgjourney:basic_interface",
+		"sgjourney:crystal_interface",
+		"sgjourney:advanced_crystal_interface",
+		
+		"sgjourney:naquadah_liquidizer",
+		"sgjourney:heavy_naquadah_liquidizer",
+		
+		"sgjourney:crystallizer",
+		"sgjourney:advanced_crystallizer",
+		
+		"sgjourney:ancient_gene_detector",
+		
+		"sgjourney:zpm_holder",
+		"sgjourney:zpm_plug",
+		"sgjourney:zpm_port",
+		"sgjourney:zpm_hub",
+		
+		"sgjourney:small_naquadah_cable",
+		"sgjourney:medium_naquadah_cable",
+		"sgjourney:large_naquadah_cable",
+		
+		"sgjourney:large_naquadah_battery"
+	]
+}

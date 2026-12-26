@@ -1,0 +1,8 @@
+{
+	"replace": false,
+	"values":
+	[
+		"sgjourney:naquadah_iron_rod",
+		{"id": "#c:rods/naquadah_alloy", "required": false}
+	]
+}
