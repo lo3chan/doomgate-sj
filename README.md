@@ -17,10 +17,10 @@ SPDX-License-Identifier: CC-BY-NC-SA-4.0 — see [License and credit](#license-a
 
   (The End also has the Pegasus address `14, 30, 6, 13, 17, 23, 0`; 8-chevron extragalactic and 9-chevron direct gate addresses also work.) If `randomize_addresses` is enabled, these fixed sequences no longer apply.
 - **Kawoosh** — the lethal unstable-vortex surge phase when a gate opens. The Auto Dialer item stores an address with a kawoosh on/off toggle.
-- **Irises** — optional per-gate defense; per the rebalance design, the 11 iris variants would be kept with remapped metals (bronze→Create zinc, steel→Galosphere palladium, naquadah→Aether zanite, naquadah_copper→Create brass, naquadah_iron→Create andesite alloy, trinium→BetterEnd thallasium; copper/iron/gold/diamond/netherite unchanged). **PENDING-VERIFY:** which iris variants actually ship in the final stripped jar.
-- **Transporters** — transport rings and controllers (`matter_projector`, Go'auld/Ancient rings, ring panel/remote) would be kept and remapped per the rebalance design (brass/andesite/alloy/zanite). **PENDING-VERIFY:** transporter block/recipe survival in the final stripped jar.
+- **Irises** — optional per-gate defense; all 11 iris variants ship with remapped metals (bronze→Create zinc, steel→Galosphere palladium, naquadah→Aether zanite, naquadah_copper→Create brass, naquadah_iron→Create andesite alloy, trinium→BetterEnd thallasium; copper/iron/gold/diamond/netherite unchanged). The naquadah/trinium iris *item names* are kept (their crafting ingredients are the substitutes above).
+- **Transporters** — transport rings and controllers (`matter_projector`, Go'auld/Ancient rings, ring panel/remote) ship and are remapped per the rebalance (brass/andesite alloy/zanite).
 - **Gravers** — the 6 vanilla-tier engraving tools (wooden, stone, iron, golden, diamond, netherite) are kept for gate/cartouche engraving.
-- **Recipe browsing** — Doomgate ships an EMI plugin for the crystallizing chain with the `crystallizing` and `advanced_crystallizing` categories only (the liquidizing categories were stripped); JEI browsing also works via Stargate Journey's JEI plugin, though its liquidizing category code may be dead post-strip. **PENDING-VERIFY:** final shipped JEI plugin/category state after P2b.
+- **Recipe browsing** — Doomgate ships an EMI plugin for the crystallizing chain with the `crystallizing` and `advanced_crystallizing` categories only (the liquidizing categories were stripped with their recipe type). JEI browsing also works via Stargate Journey's JEI plugin, likewise reduced to the two crystallizing categories (its liquidizing category was deleted).
 
 ## What's NOT in
 
@@ -42,11 +42,11 @@ SPDX-License-Identifier: CC-BY-NC-SA-4.0 — see [License and credit](#license-a
   | `heavy_liquid_naquadah` | `minecraft:lava` (100 mB in advanced crystallizing) |
   | `trinium_*` | deleted with trinium ore (optional trinium iris → BetterEnd thallasium) |
 
-- **Power grid** — no FE power source or cable chain is included. Gates are meant to dial without an FE grid (`disable_energy_requirements=true`). **PENDING-VERIFY:** that the shipped config default is `true` and gates stay open past kawoosh.
+- **Power grid** — no FE power source or cable chain is included. Gates dial without an FE grid: the shipped `server.disable_energy_requirements` default is `true` (verified in a freshly generated `doomgate-common.toml`).
 
 ## Crafting costs
 
-Proposed rebalanced first gate pair (2 classic gates + 1 `classic_dhd`), from `SJ-BALANCE.md` §3.2. The classic ring block recipe yields 2, so each gate uses 7 ring crafts, 9 chevron crafts, and 1 base craft. **PENDING-VERIFY:** these figures against the final shipped recipes post-P2b strip.
+Rebalanced first gate pair (2 classic gates + 1 `classic_dhd`), per `SJ-BALANCE.md` §3.2 as shipped in the stripped recipes. The classic ring block recipe yields 2 (`iron_ingot`/`create:brass_ingot`/`create:polished_rose_quartz`), so each gate uses 7 ring crafts, 9 chevron crafts, and 1 base craft.
 
 | Component | Direct items | Diamonds | Water |
 |---|---|---|---|
@@ -62,10 +62,10 @@ The chain is mid-game tier: Create brass/polished rose quartz, Aether ambrosium/
 ## Installation
 
 - **Replace** the `sgjourney` jar in your `mods/` folder with the Doomgate jar. The mod ID is `doomgate`; it does not share Stargate Journey's mod ID, so the two can technically coexist, but **do not install both** — the fork has a different content set and design.
-- Minecraft **1.21.1**, NeoForge **21.1.248+** (`neo_version=21.1.248`, range `[21.1.248,)` in `gradle.properties` at HEAD; **PENDING-VERIFY:** the strip may raise the floor), Java **21**.
+- Minecraft **1.21.1**, NeoForge **21.1.248+** (`neo_version=21.1.248`, range `[21.1.248,)` in `gradle.properties`; the strip did not raise the floor), Java **21**.
 - Stargate Journey worlds/configs are not drop-in compatible: the registry namespace, data identifiers, and config filenames moved to `doomgate` (`doomgate-common.toml`, `doomgate-client.toml`). Start a fresh world or expect orphaned SJ data.
 - EMI or JEI is optional and only needed for in-game recipe browsing.
-- Other mods: `neoforge.mods.toml` declares only NeoForge and Minecraft as required; CC:Tweaked and Stellar View are optional. `build.gradle` at HEAD also references JEI, EMI, Stellar View, CC:Tweaked, and Mekanism (with runtime-only Mekanism generators/Architectury/Potentials/Stellaris). **PENDING-VERIFY:** final post-strip dependency list (Mekanism/CC/StellarView requirements may have been removed with the stripped content).
+- Other mods: `neoforge.mods.toml` declares only NeoForge and Minecraft as required; CC:Tweaked and Stellar View are optional. Recipe-item substitutions are gated on their mods being loaded (`neoforge:mod_loaded` conditions), so Create/Aether/BetterEnd/Galosphere items are only required by recipes that use them. `build.gradle` additionally references JEI, EMI, Stellar View, CC:Tweaked, and Mekanism (with runtime-only Mekanism generators/Architectury/Potentials/Stellaris) for the dev environment.
 
 ## Building from source
 
@@ -99,7 +99,7 @@ Condensed manual smoke checklist (full plan in `vanilla-stargate/docs/SJ-FINAL-V
 2. **Dial a known address:** right-click the Doom Dialer top, click the 6 Overworld/Nether/End symbols from the table above plus `0` (the screen closes after the 7th click), reopen and press the centre dial button.
 3. **Kawoosh and power:** 7 chevrons lock, the kawoosh forms, and the wormhole opens with no `NOT_ENOUGH_POWER`. Build a second gate + Dialer in another dimension and verify travel both ways (Overworld↔Nether, and reverse); return through the wormhole works in creative under default `two_way_wormholes="CREATIVE_ONLY"`.
 4. **Cross-dimension:** verify a Nether→Overworld reverse dial, plus a wrong/unknown address (`1,2,3,4,5,6,0`) returning red error feedback with no kawoosh or crash.
-5. **Iris:** if iris items survive the strip, install one on a gate, confirm closed blocks travel, then open/close it via a `basic_interface` and redstone; otherwise record N/A (stripped). Same for transport rings if present.
+5. **Iris:** install an iris on a gate (all 11 variants ship), confirm closed blocks travel, then open/close it via a `basic_interface` and redstone. Same for transport rings (kept) if present in your build.
 6. **Break test:** while connected (default `can_break_connected_stargate=false`), a gate part refuses to break; disconnect, break one part, and confirm the whole structure is removed and unregisters from `doomgate stargateNetwork getAllStargates <dimension>`.
 
 Server-side smoke commands: `/doomgate stargateNetwork address|extragalacticAddress|getAllStargates|dial|disconnect|version|settings get` and `/doomgate debugInfo` (expected: exactly 3 datapack regions `terra`/`nether`/`end`, zero assignment errors).

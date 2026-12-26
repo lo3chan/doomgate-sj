@@ -16,8 +16,9 @@ is the unmodified canonical CC BY-NC-SA 4.0 legal code, which governs.
 
 Changes made (CC BY-NC-SA 4.0 §3(a))
 Names-only reskin ("Doomgate" display names / en_us text), mod ID and
-Java package rename sgjourney -> doomgate, and content strip (removed
-extra planet dimensions, mobs, weapons/armor, and ores). Other code,
-mechanics, and assets remain upstream's. Distributed under
+Java package rename sgjourney -> doomgate, content strip (removed
+planet dimensions, mobs, weapons/armor, and ores), gate-crafting
+rebalance to substituted pack materials, and a native EMI recipe
+plugin. Other code, mechanics, and assets remain upstream's. Distributed under
 CC BY-NC-SA 4.0 for non-commercial use, with no additional restrictions;
 not endorsed by Povstalec. See README.md and CREDITS.txt.
