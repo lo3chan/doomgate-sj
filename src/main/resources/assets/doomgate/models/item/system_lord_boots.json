@@ -1,7 +1,0 @@
-{
-    "parent": "item/generated",
-    "textures": 
-	{
-        "layer0": "doomgate:item/system_lord_boots"
-    }
-}

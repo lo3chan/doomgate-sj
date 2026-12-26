@@ -1,7 +1,0 @@
-{
-    "parent": "item/generated",
-    "textures": 
-	{
-        "layer0": "doomgate:item/liquid_naquadah_bucket"
-    }
-}

@@ -1,6 +1,0 @@
-{
-    "parent": "item/handheld",
-    "textures": {
-        "layer0": "doomgate:item/jaffa_staff_weapon_inventory"
-    }
-}

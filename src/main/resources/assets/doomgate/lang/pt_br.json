@@ -1,15 +1,4 @@
 {
-  "block.doomgate.naquadah_ore": "Minério de Naquadah",
-  "block.doomgate.nether_naquadah_ore": "Minério de Naquadah do Nether",
-  "block.doomgate.deepslate_naquadah_ore": "Minério de Naquadah de Ardosiabissal",
-  "block.doomgate.raw_naquadah_block": "Bloco de Naquadah Bruto",
-  "block.doomgate.pure_naquadah_block": "Bloco de Naquadah Puro",
-  "block.doomgate.naquadah_block": "Bloco de Naquadah",
-  "block.doomgate.naquadah_stairs": "Escadas de Naquadah",
-  "block.doomgate.naquadah_slab": "Laje de Naquadah",
-  "block.doomgate.cut_naquadah_block": "Bloco de Naquadah Cortado",
-  "block.doomgate.cut_naquadah_stairs": "Escadas de Naquadah Cortado",
-  "block.doomgate.cut_naquadah_slab": "Laje de Naquadah Cortado",
   "block.doomgate.fire_pit": "Fogueira",
   "block.doomgate.archeology_table": "Mesa de Arqueologia",
   "block.doomgate.golden_idol": "Ídolo Dourado",
@@ -52,7 +41,6 @@
   "block.doomgate.pegasus_shielding": "Blindagem de Stargate",
   "block.doomgate.tollan_stargate": "Stargate de Tollan",
   "block.doomgate.tollan_ring": "Anel de Stargate de Tollan",
-  "block.doomgate.tollan_shielding": "Blindagem de Stargate",
   "block.doomgate.classic_stargate": "Stargate Clássico",
   "block.doomgate.classic_ring": "Anel de Stargate Clássico",
   "block.doomgate.classic_shielding": "Blindagem de Stargate",
@@ -74,13 +62,7 @@
 
   "block.doomgate.protected_permissions": "Protegido: Você não tem permissões para fazer isso",
 
-  "block.doomgate.transport_rings": "Anéis de Transporte",
-  "block.doomgate.ring_panel": "Painel de Anéis",
 
-  "block.doomgate.naquadah_generator_mark_i": "Gerador de Naquadah Mark I",
-  "block.doomgate.naquadah_generator_mark_i.description.mode": "Shift + Clique Direito no bloco para ativar/desativar",
-  "block.doomgate.naquadah_generator_mark_ii": "Gerador de Naquadah Mark II",
-  "block.doomgate.naquadah_generator_mark_ii.description.mode": "Shift + Clique Direito no bloco para ativar/desativar",
 
   "block.doomgate.basic_interface": "Interface Básica",
   "block.doomgate.basic_interface.description": "Dispositivo usado para interligar tecnologia alienígena com redstone e computadores",
@@ -103,44 +85,17 @@
 
   "block.doomgate.crystallizer": "Cristalizador",
   "block.doomgate.advanced_crystallizer": "Cristalizador Avançado",
-  "block.doomgate.naquadah_liquidizer": "Liquidificador de Naquadah",
-  "block.doomgate.heavy_naquadah_liquidizer": "Liquidificador de Naquadah Pesado",
 
-  "block.doomgate.ancient_gene_detector": "Detector de Gene Antigo",
-  "block.doomgate.ancient_gene_detector.description": "Dispositivo que ativa na presença do gene de Ativação de Tecnologia Antiga",
-  "block.doomgate.ancient_gene_detector.right_click": "Clique com o botão direito para detectar o gene ATA em você",
-  "block.doomgate.ancient_gene_detector.redstone": "Alimente com redstone para detectar o gene ATA em entidades próximas (raio aumenta em 2 blocos para cada nível de sinal redstone)",
 
-  "block.doomgate.zpm_hub": "Central de MPZ",
-  "block.doomgate.zpm_port": "Porta de MPZ",
-  "block.doomgate.zpm_plug": "Plugue de MPZ",
 
   "block.doomgate.transceiver": "Transceptor",
   "block.doomgate.transceiver.description": "Dispositivo usado para transmitir e receber sinais de outros Transceptores e GDOs",
 
-  "block.doomgate.naquadah_wire": "Fio de Naquadah",
-  "block.doomgate.small_naquadah_cable": "Cabo Pequeno de Naquadah",
-  "block.doomgate.medium_naquadah_cable": "Cabo Médio de Naquadah",
-  "block.doomgate.large_naquadah_cable": "Cabo Grande de Naquadah",
 
-  "block.doomgate.large_naquadah_battery": "Bateria Grande de Naquadah",
 
-  "fluid_type.doomgate.liquid_naquadah": "Naquadah Líquido",
-  "fluid_type.doomgate.heavy_liquid_naquadah": "Naquadah Líquido Pesado",
 
-  "item.doomgate.raw_naquadah": "Naquadah Bruto",
-  "item.doomgate.naquadah_alloy": "Liga de Naquadah",
-  "item.doomgate.naquadah_alloy_nugget": "Pepita de Naquadah",
-  "item.doomgate.refined_naquadah": "Naquadah Refinado",
-  "item.doomgate.pure_naquadah": "Naquadah Puro",
-  "item.doomgate.naquadah": "Naquadah para Armamento",
-  "item.doomgate.liquid_naquadah_bucket": "Balde de Naquadah Líquido",
-  "item.doomgate.heavy_liquid_naquadah_bucket": "Balde de Naquadah Líquido Pesado",
-  "item.doomgate.vial": "Frasco",
 
-  "item.doomgate.naquadah_rod": "Barra de Naquadah",
   "item.doomgate.reaction_chamber": "Câmara de Reação",
-  "item.doomgate.plasma_converter": "Conversor de Plasma",
 
   "item.doomgate.unity_shard": "Fragmento de Unidade",
 
@@ -167,49 +122,19 @@
 
   "item.doomgate.call_forwarding_device": "Dispositivo de Encaminhamento de Chamadas",
 
-  "item.doomgate.naquadah_sword": "Espada de Naquadah",
-  "item.doomgate.naquadah_pickaxe": "Picareta de Naquadah",
-  "item.doomgate.naquadah_axe": "Machado de Naquadah",
-  "item.doomgate.naquadah_shovel": "Pá de Naquadah",
-  "item.doomgate.naquadah_hoe": "Enxada de Naquadah",
 
-  "item.doomgate.kara_kesh": "Dispositivo de Mão",
-  "item.doomgate.ring_remote": "Controle Remoto de Anéis",
 
-  "item.doomgate.jaffa_staff_head": "Cabeça da Arma de Bastão Jaffa",
-  "item.doomgate.matok": "Cajado Ma'Tok",
 
   "item.doomgate.pda": "DAP",
-  "item.doomgate.liquid_naquadah_reactor_core": "Núcleo de Reator de Naquadah Líquido",
-  "item.doomgate.naquadah_generator_core": "Núcleo de Gerador de Naquadah",
   "item.doomgate.fusion_core": "Núcleo de Fusão",
   "item.doomgate.zero_point_module": "MPZ",
-  "item.doomgate.personal_shield_emitter": "Emissor de Escudo Pessoal",
 
-  "item.doomgate.naquadah_fuel_rod": "Barra de Combustível de Naquadah",
 
-  "item.doomgate.syringe": "Seringa",
 
   "item.doomgate.archeologist_notebook": "Caderno do Arqueólogo",
 
-  "item.doomgate.naquadah_helmet": "Capacete de Naquadah",
-  "item.doomgate.naquadah_chestplate": "Peitoral de Naquadah",
-  "item.doomgate.naquadah_leggings": "Calças de Naquadah",
-  "item.doomgate.naquadah_boots": "Botas de Naquadah",
-  "item.doomgate.jaffa_helmet": "Capacete de Jaffa",
-  "item.doomgate.jaffa_chestplate": "Peitoral de Jaffa",
-  "item.doomgate.jaffa_leggings": "Calças de Jaffa",
-  "item.doomgate.jaffa_boots": "Botas de Jaffa",
-  "item.doomgate.system_lord_helmet": "Capacete de Lorde do Sistema",
-  "item.doomgate.system_lord_chestplate": "Peitoral de Lorde do Sistema",
-  "item.doomgate.system_lord_leggings": "Calças de Lorde do Sistema",
-  "item.doomgate.system_lord_boots": "Botas de Lorde do Sistema",
 
-  "item.doomgate.jackal_helmet": "Capacete de Chacal",
-  "item.doomgate.falcon_helmet": "Capacete de Falcão",
 
-  "item.doomgate.anubis_helmet": "Capacete de Anúbis",
-  "item.doomgate.horus_helmet": "Capacete de Hórus",
 
   "item.doomgate.gdo": "GDO",
 
@@ -224,16 +149,8 @@
   "item.doomgate.bronze_iris": "Íris de Bronze",
   "item.doomgate.steel_iris": "Íris de Aço",
 
-  "item.doomgate.small_naquadah_battery": "Bateria Pequena de Naquadah",
-  "item.doomgate.naquadah_power_cell": "Célula de Energia de Naquadah",
 
-  "item.doomgate.goauld": "Goa'uld",
-  "item.doomgate.goauld_carcass": "Carcaça de Goa'uld",
-  "item.doomgate.cooked_goauld": "Goa'uld Cozido",
 
-  "entity.doomgate.goauld": "Goa'uld",
-  "entity.doomgate.human": "Humano",
-  "entity.doomgate.jaffa": "Jaffa",
 
   "sounds.doomgate.dial_start": "Stargate inicia a discagem",
   "sounds.doomgate.ring_spin_start": "Stargate inicia a rotação",
@@ -263,12 +180,8 @@
 
   "sounds.doomgate.dhd_press": "DHD pressionado",
 
-  "sounds.doomgate.matok_fire": "Arma de cajado dispara",
 
-  "sounds.doomgate.matok_attack": "Ataque com arma de cajado",
-  "sounds.doomgate.matok_open": "Arma de bastão abriu",
 
-  "sounds.doomgate.matok_close": "Arma de bastão fechou",
 
   "sounds.doomgate.nothing": "Nada",
 
@@ -300,19 +213,12 @@
   "screen.doomgate.crystal_interface": "Interface de Cristal",
   "screen.doomgate.advanced_crystal_interface": "Interface de Cristal Avançada",
   "screen.doomgate.transport_rings": "Anéis de Transporte",
-  "screen.doomgate.naquadah_generator": "Gerador de Naquadah",
   "screen.doomgate.dhd": "Dispositivo de Discagem",
 
-  "screen.doomgate.zpm_hub": "Central de MPZ",
-  "screen.doomgate.zpm_port": "Porta de MPZ",
-  "screen.doomgate.zpm_plug": "Plugue de MPZ",
 
   "screen.doomgate.crystallizer": "Cristalizador",
   "screen.doomgate.advanced_crystallizer": "Cristalizador Avançado",
-  "screen.doomgate.naquadah_liquidizer": "Liquidificador de Naquadah",
-  "screen.doomgate.heavy_naquadah_liquidizer": "Liquidificador de Naquadah Pesado",
 
-  "screen.doomgate.naquadah_battery": "Bateria de Naquadah",
 
   "screen.doomgate.transceiver": "Transceptor",
   "screen.doomgate.transceiver.symbol.toggle_frequency": "f",
@@ -329,17 +235,6 @@
   "screen.doomgate.gdo.symbol.delete": "←",
   "screen.doomgate.gdo.toggle_frequency": "Alternar entre edição de Frequência / edição de CDI",
 
-  "biome.doomgate.abydos_desert": "Deserto de Abydos",
-  "biome.doomgate.abydos_oasis": "Oásis de Abydos",
-  "biome.doomgate.abydos_spires": "Espirais de Abydos",
-  "biome.doomgate.athos_forest": "Floresta de Athos",
-  "biome.doomgate.cavum_tenebrae_shattered_crust": "Crosta Estilhaçada",
-  "biome.doomgate.chulak_forest": "Floresta de Chulak",
-  "biome.doomgate.chulak_plains": "Planícies de Chulak",
-  "biome.doomgate.destiny": "Destiny",
-  "biome.doomgate.lantean_deep_ocean": "Oceano Profundo Lanteano",
-  "biome.doomgate.milky_way_forest": "Floresta da Via Láctea",
-  "biome.doomgate.milky_way_plains": "Planícies da Via Láctea",
 
   "advancements.doomgate.adventure.root.title": "Stargate Journey",
   "advancements.doomgate.adventure.root.description": "Comece sua jornada no universo de Stargate encontrando um Ídolo Dourado",
@@ -349,37 +244,11 @@
   "advancements.doomgate.adventure.use_stargate.description": "Atravesse o Stargate pela primeira vez",
   "advancements.doomgate.adventure.travel_far.title": "Não exatamente anos-luz de distância",
   "advancements.doomgate.adventure.travel_far.description": "Viaje 50000 blocos através de um Stargate",
-  "advancements.doomgate.adventure.visit_abydos.title": "Mais longe do que nunca",
-  "advancements.doomgate.adventure.visit_abydos.description": "Visite Abydos",
-  "advancements.doomgate.adventure.visit_chulak.title": "Então, onde está esse tal de Apophis?",
-  "advancements.doomgate.adventure.visit_chulak.description": "Visite Chulak",
-  "advancements.doomgate.adventure.visit_unitas.title": "Tanto amarelo...",
-  "advancements.doomgate.adventure.visit_unitas.description": "Visite Unitas",
-  "advancements.doomgate.adventure.visit_rima.title": "Planícies estilhaçadas",
-  "advancements.doomgate.adventure.visit_rima.description": "Visite Rima",
-  "advancements.doomgate.adventure.visit_cavum_tenebrae.title": "Gravidade",
-  "advancements.doomgate.adventure.visit_cavum_tenebrae.description": "Visite Cavum Tenebrae",
-  "advancements.doomgate.adventure.visit_lantea.title": "Bem-vindo a Pegasus",
-  "advancements.doomgate.adventure.visit_lantea.description": "Visite Lantea",
 
   "advancements.doomgate.technology.root.title": "Tecnologia Stargate",
   "advancements.doomgate.technology.root.description": "Segure o Stargate",
   "advancements.doomgate.technology.obtain_basic_interface.title": "MacGyver ficaria orgulhoso",
   "advancements.doomgate.technology.obtain_basic_interface.description": "Improvise um dispositivo capaz de se conectar com o Stargate",
-  "advancements.doomgate.technology.mine_raw_naquadah.title": "Diferente de qualquer coisa na Terra...",
-  "advancements.doomgate.technology.mine_raw_naquadah.description": "Mine Naquadah Bruto",
-  "advancements.doomgate.technology.obtain_naquadah_alloy.title": "Bloco fundamental de toda tecnologia",
-  "advancements.doomgate.technology.obtain_naquadah_alloy.description": "Combine Naquadah Bruto com Ferro para criar Liga de Naquadah",
-  "advancements.doomgate.technology.obtain_matok.title": "Jaffa, Kree!",
-  "advancements.doomgate.technology.obtain_matok.description": "Obtenha um Cajado Ma'Tok",
-  "advancements.doomgate.technology.mine_pure_naquadah.title": "Um mineral semelhante ao quartzo",
-  "advancements.doomgate.technology.mine_pure_naquadah.description": "Mine Naquadah Puro",
-  "advancements.doomgate.technology.obtain_naquadah.title": "Grau militar!",
-  "advancements.doomgate.technology.obtain_naquadah.description": "Obtenha Naquadah para Armamento",
-  "advancements.doomgate.technology.obtain_naquadah_liquidizer.title": "Hora de liquidificar",
-  "advancements.doomgate.technology.obtain_naquadah_liquidizer.description": "Crie um Liquidificador de Naquadah",
-  "advancements.doomgate.technology.obtain_heavy_naquadah_liquidizer.title": "Vai ser pesado",
-  "advancements.doomgate.technology.obtain_heavy_naquadah_liquidizer.description": "Crie um Liquidificador de Naquadah Pesado",
   "advancements.doomgate.technology.obtain_crystallizer.title": "Kit de cultivo de cristais!",
   "advancements.doomgate.technology.obtain_crystallizer.description": "Crie um Cristalizador",
   "advancements.doomgate.technology.obtain_crystal.title": "Tecnologia de Cristal",
@@ -408,24 +277,9 @@
   "galaxy.doomgate.andromeda": "Andrômeda",
 
   "solar_system.doomgate.milky_way": "Terra",
-  "solar_system.doomgate.abydos": "Abydos",
-  "solar_system.doomgate.chulak": "Chulak",
-  "solar_system.doomgate.unitas": "Unitas",
-  "solar_system.doomgate.rima": "Rima",
-  "solar_system.doomgate.cavum_tenebrae": "Cavum Tenebrae",
-  "solar_system.doomgate.proxima_centauri": "Proxima Centauri",
   "solar_system.doomgate.nether": "Nether",
   "solar_system.doomgate.end": "End",
-  "solar_system.doomgate.lantea": "Lantea",
-  "solar_system.doomgate.athos": "Athos",
   
-  "planet.doomgate.abydos": "Abydos",
-  "planet.doomgate.chulak": "Chulak",
-  "planet.doomgate.unitas": "Unitas",
-  "planet.doomgate.rima": "Rima",
-  "planet.doomgate.cavum_tenebrae": "Cavum Tenebrae",
-  "planet.doomgate.lantea": "Lantea",
-  "planet.doomgate.athos": "Athos",
 
   "symbol_set.doomgate.universal": "Conjunto de Símbolos Universal",
   "symbol_set.doomgate.galaxy_milky_way": "Conjunto de Símbolos da Via Láctea",
@@ -447,30 +301,14 @@
 
   "symbols.doomgate.terra": "Terra",
   "symbols.doomgate.tauri": "Tau'ri",
-  "symbols.doomgate.abydos": "Abydos",
-  "symbols.doomgate.chulak": "Chulak",
-  "symbols.doomgate.unitas": "Unitas",
-  "symbols.doomgate.rima": "Rima",
-  "symbols.doomgate.cavum_tenebrae": "Cavum Tenebrae",
-  "symbols.doomgate.centauri": "Centauri",
-  "symbols.doomgate.lantea": "Lantea",
-  "symbols.doomgate.athos": "Athos",
-  "symbols.doomgate.othala": "Othala",
   "symbols.doomgate.nether": "Nether",
   "symbols.doomgate.end": "End",
 
   "point_of_origin.doomgate.terra": "Terra",
   "point_of_origin.doomgate.tauri": "Tau'ri",
   "point_of_origin.doomgate.giza": "Giza",
-  "point_of_origin.doomgate.abydos": "Abydos",
-  "point_of_origin.doomgate.chulak": "Chulak",
-  "point_of_origin.doomgate.unitas": "Unitas",
-  "point_of_origin.doomgate.rima": "Rima",
-  "point_of_origin.doomgate.cavum_tenebrae": "Cavum Tenebrae",
-  "point_of_origin.doomgate.centauri": "Centauri",
   "point_of_origin.doomgate.kaliem": "Kaliem",
   "point_of_origin.doomgate.subido": "Subido",
-  "point_of_origin.doomgate.destiny": "Destiny",
   "point_of_origin.doomgate.universal": "Universal",
   "point_of_origin.doomgate.eye_of_ra": "Olho de Rá",
   "point_of_origin.doomgate.eye_of_horus": "Olho de Hórus",
@@ -622,22 +460,7 @@
   "tooltip.doomgate.cable.zpm_transfer": "Pode lidar com transferência de Energia de um MPZ",
 
   "tooltip.doomgate.energy_transfer": "Transferência Máxima de Energia",
-  "tooltip.doomgate.naquadah_power_cell.description": "Dispositivo que converte Naquadah Líquido e Naquadah Líquido Pesado em Energia",
-  "tooltip.doomgate.naquadah_power_cell.reload": "Clique com o botão direito na mão secundária para Recarregar com Frasco de Naquadah na mão principal",
-  "tooltip.doomgate.matok.open": "Aberto",
-  "tooltip.doomgate.matok.closed": "Fechado",
-  "tooltip.doomgate.matok.open_close": "Shift + Clique Direito na Mão Principal para Abrir/Fechar",
-  "tooltip.doomgate.matok.reload": "Shift + Clique Direito na Mão Secundária para Recarregar com Frasco de Naquadah na Mão Principal",
-  "tooltip.doomgate.kara_kesh.terror": "Modo: Terror",
-  "tooltip.doomgate.kara_kesh.knockback": "Modo: Repulsão",
-  "tooltip.doomgate.kara_kesh.terror_knockback": "Shift + Clique Direito na Mão Principal para mudar os modos",
-  "tooltip.doomgate.kara_kesh.use": "Clique Direito em uma Entidade para usar",
   "tooltip.doomgate.pda.info": "Clique direito: Obtem informações sobre o alvo",
-  "tooltip.doomgate.syringe.contents": "Conteúdo",
-  "tooltip.doomgate.syringe.empty": "Vazio",
-  "tooltip.doomgate.syringe.blood": "Sangue",
-  "tooltip.doomgate.syringe.prototype_ata_gene": "Protótipo de Terapia Genética Antiga",
-  "tooltip.doomgate.syringe.ata_gene": "Terapia Genética Antiga",
   "tooltip.doomgate.zpm.description": "Dispositivo que extrai energia do vácuo de uma região artificial de espaço-tempo subspacial até atingir a entropia máxima",
 
   "tooltip.doomgate.gdo.idc": "CDI",
@@ -647,10 +470,6 @@
 
   "tooltip.doomgate.iris.durability": "Durabilidade",
 
-  "tooltip.doomgate.naquadah_fuel_rod.fuel": "Combustível",
-  "tooltip.doomgate.naquadah_fuel_rod.description": "Uma haste com combustível usado para alimentar Geradores de Naquadah",
-  "tooltip.doomgate.naquadah_generator_core.reaction_progress": "Progresso da Reação",
-  "tooltip.doomgate.naquadah_generator_core.description": "Fornece energia para o DHD",
   "tooltip.doomgate.fusion_core.fuel": "Combustível",
   "tooltip.doomgate.fusion_core.description": "Fornece energia para o DHD",
 
@@ -658,8 +477,6 @@
   "message.doomgate.ring_remote.error.no_transport_rings_nearby": "Erro: Nenhum Anel de Transporte Próximo",
   "message.doomgate.ring_remote.error.no_coordinates": "Erro: Sem Coordenadas",
 
-  "message.doomgate.syringe.got_ancient_gene": "Você agora tem o Gene Antigo",
-  "message.doomgate.syringe.has_ancient_gene": "Você já possui o Gene Antigo",
   "message.doomgate.pda.has_ancient_gene": "Possui Gene Antigo",
   "message.doomgate.pda.has_naquadah_in_bloodstream": "Possui Naquadah na corrente sanguínea",
 
@@ -776,11 +593,6 @@
   "gui.doomgate.stargate_full_sound_distance": "Distância de Som Completo",
   "gui.doomgate.stargate_max_sound_distance": "Distância Máxima de Som",
 
-  "gui.doomgate.config_sky": "Céu",
+  "gui.doomgate.config_sky": "Céu"
 
-  "gui.doomgate.custom_abydos_sky": "Céu personalizado de Abydos",
-  "gui.doomgate.custom_chulak_sky": "Céu personalizado de Chulak",
-  "gui.doomgate.custom_cavum_tenebrae_sky": "Céu personalizado de Cavum Tenebrae",
-  "gui.doomgate.custom_lantea_sky": "Céu personalizado de Lantea",
-  "gui.doomgate.custom_athos_sky": "Céu personalizado de Athos"
 }

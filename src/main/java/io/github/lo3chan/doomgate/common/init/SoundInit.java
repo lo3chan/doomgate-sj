@@ -39,13 +39,7 @@ public class SoundInit
 	
 	public static final DeferredHolder<SoundEvent, SoundEvent> RING_PANEL_PRESS = registerSoundEvent("ring_panel_press");
 	
-	public static final DeferredHolder<SoundEvent, SoundEvent> MATOK_FIRE = registerSoundEvent("matok_fire");
-	public static final DeferredHolder<SoundEvent, SoundEvent> MATOK_ATTACK = registerSoundEvent("matok_attack");
-	public static final DeferredHolder<SoundEvent, SoundEvent> MATOK_OPEN = registerSoundEvent("matok_open");
-	public static final DeferredHolder<SoundEvent, SoundEvent> MATOK_CLOSE = registerSoundEvent("matok_close");
 
-	public static final DeferredHolder<SoundEvent, SoundEvent> EQUIP_NAQUADAH_ARMOR = registerSoundEvent("equip_naquadah_armor");
-	public static final DeferredHolder<SoundEvent, SoundEvent> EQUIP_TRINIUM_ARMOR = registerSoundEvent("equip_trinium_armor");
 	
 	public static final DeferredHolder<SoundEvent, SoundEvent> GRAVER_ENGRAVE = registerSoundEvent("graver_engrave");
 	

@@ -1,15 +1,4 @@
 {
-    "block.doomgate.naquadah_ore": "ナクアダ鉱石",
-    "block.doomgate.nether_naquadah_ore": "ネザーのナクアダ鉱石",
-    "block.doomgate.deepslate_naquadah_ore": "深層ナクアダ鉱石",
-    "block.doomgate.raw_naquadah_block": "ナクアダの原石ブロック",
-    "block.doomgate.pure_naquadah_block": "高純度ナクアダブロック",
-    "block.doomgate.naquadah_block": "ナクアダブロック",
-    "block.doomgate.naquadah_stairs": "ナクアダの階段",
-    "block.doomgate.naquadah_slab": "ナクアダのハーフブロック",
-    "block.doomgate.cut_naquadah_block": "切り込み入りのナクアダブロック",
-    "block.doomgate.cut_naquadah_stairs": "切り込み入りのナクアダの階段",
-    "block.doomgate.cut_naquadah_slab": "切り込み入りのナクアダのハーフブロック",
     "block.doomgate.fire_pit": "篝火",
     "block.doomgate.archeology_table": "考古学作業台",
     "block.doomgate.golden_idol": "黄金の偶像",
@@ -53,7 +42,6 @@
     "block.doomgate.pegasus_shielding": "スターゲートのシールド",
     "block.doomgate.tollan_stargate": "トラン・スターゲート",
     "block.doomgate.tollan_ring": "トラン・スターゲート",
-    "block.doomgate.tollan_shielding": "スターゲートのシールド",
     "block.doomgate.classic_stargate": "クラシック・スターゲート",
     "block.doomgate.classic_ring": "クラシック・スターゲート",
     "block.doomgate.classic_shielding": "スターゲートのシールド",
@@ -75,13 +63,7 @@
     
     "block.doomgate.protected_permissions": "保護済み: この操作を行う権限がありません",
     
-    "block.doomgate.transport_rings": "トランスポートリング",
-    "block.doomgate.ring_panel": "リングパネル",
     
-    "block.doomgate.naquadah_generator_mark_i": "ナクアダ発電機 Mk-I",
-    "block.doomgate.naquadah_generator_mark_i.description.mode": "ブロックを Shift + 右クリックで起動/停止できる",
-    "block.doomgate.naquadah_generator_mark_ii": "ナクアダ発電機 Mk-II",
-    "block.doomgate.naquadah_generator_mark_ii.description.mode": "ブロックを Shift + 右クリックで起動/停止できる",
     
     "block.doomgate.basic_interface": "基本インターフェース",
     "block.doomgate.basic_interface.description": "異星技術をレッドストーンやコンピューターと接続するための装置",
@@ -104,41 +86,17 @@
     
     "block.doomgate.crystallizer": "クリスタライザー",
     "block.doomgate.advanced_crystallizer": "発展型クリスタライザー",
-    "block.doomgate.naquadah_liquidizer": "ナクアダ液化装置",
-    "block.doomgate.heavy_naquadah_liquidizer": "高濃度ナクアダ液化装置",
     
-    "block.doomgate.ancient_gene_detector": "古代遺伝子探知機",
     
-    "block.doomgate.zpm_hub": "ゼロポイントモジュール・ハブ",
-    "block.doomgate.zpm_port": "ゼロポイントモジュール・ポート",
-    "block.doomgate.zpm_plug": "ゼロポイントモジュール・プラグ",
     
     "block.doomgate.transceiver": "トランシーバー",
     "block.doomgate.transceiver.description": "他のトランシーバーやGDOからの信号を送受信する装置",
     
-    "block.doomgate.naquadah_wire": "ナクアダワイヤー",
-    "block.doomgate.small_naquadah_cable": "小型ナクアダケーブル",
-    "block.doomgate.medium_naquadah_cable": "中型ナクアダケーブル",
-    "block.doomgate.large_naquadah_cable": "大型ナクアダケーブル",
     
-    "block.doomgate.large_naquadah_battery": "大型ナクアダバッテリー",
     
-    "fluid_type.doomgate.liquid_naquadah": "ナクアダ流体",
-    "fluid_type.doomgate.heavy_liquid_naquadah": "高濃度ナクアダ流体",
     
-    "item.doomgate.raw_naquadah": "ナクアダの原石",
-    "item.doomgate.naquadah_alloy": "ナクアダ合金",
-    "item.doomgate.naquadah_alloy_nugget": "ナクアダ塊",
-    "item.doomgate.refined_naquadah": "精製ナクアダ",
-    "item.doomgate.pure_naquadah": "高純度ナクアダ",
-    "item.doomgate.naquadah": "軍用ナクアダ",
-    "item.doomgate.liquid_naquadah_bucket": "ナクアダ流体入りバケツ",
-    "item.doomgate.heavy_liquid_naquadah_bucket": "高濃度ナクアダ流体入りバケツ",
-    "item.doomgate.vial": "試薬瓶",
     
-    "item.doomgate.naquadah_rod": "ナクアダの棒",
     "item.doomgate.reaction_chamber": "リアクションチャンバー",
-    "item.doomgate.plasma_converter": "プラズマコンバーター",
     
     "item.doomgate.unity_shard": "ユニティの欠片",
     
@@ -165,49 +123,19 @@
     
     "item.doomgate.call_forwarding_device": "呼び出し転送装置",
         
-    "item.doomgate.naquadah_sword": "ナクアダの剣",
-    "item.doomgate.naquadah_pickaxe": "ナクアダのピッケル",
-    "item.doomgate.naquadah_axe": "ナクアダの斧",
-    "item.doomgate.naquadah_shovel": "ナクアダのシャベル",
-    "item.doomgate.naquadah_hoe": "ナクアダのクワ",
 
-    "item.doomgate.kara_kesh": "ハンドデバイス",
-    "item.doomgate.ring_remote": "リング操作デバイス",
     
-    "item.doomgate.jaffa_staff_head": "ジャファの杖の先端",
-    "item.doomgate.matok": "マ=トックのスタッフウェポン",
     
     "item.doomgate.pda": "PDA",
-    "item.doomgate.liquid_naquadah_reactor_core": "ナクアダ流体リアクターコア",
-    "item.doomgate.naquadah_generator_core": "ナクアダ発電機コア",
     "item.doomgate.fusion_core": "フュージョンコア",
     "item.doomgate.zero_point_module": "ゼロポイントモジュール",
-    "item.doomgate.personal_shield_emitter": "パーソナルシールドエミッター",
     
-    "item.doomgate.naquadah_fuel_rod": "ナクアダ燃料棒",
     
-    "item.doomgate.syringe": "注射器",
     
     "item.doomgate.archeologist_notebook": "考古学者のノート",
     
-    "item.doomgate.naquadah_helmet": "ナクアダのヘルメット",
-    "item.doomgate.naquadah_chestplate": "ナクアダのチェストプレート",
-    "item.doomgate.naquadah_leggings": "ナクアダのレギンス",
-    "item.doomgate.naquadah_boots": "ナクアダのブーツ",
-    "item.doomgate.jaffa_helmet": "ジャファのヘルメット",
-    "item.doomgate.jaffa_chestplate": "ジャファのチェストプレート",
-    "item.doomgate.jaffa_leggings": "ジャファのレギンス",
-    "item.doomgate.jaffa_boots": "ジャファのブーツ",
-    "item.doomgate.system_lord_helmet": "システムロードのヘルメット",
-    "item.doomgate.system_lord_chestplate": "システムロードのチェストプレート",
-    "item.doomgate.system_lord_leggings": "システムロードのレギンス",
-    "item.doomgate.system_lord_boots": "システムロードのブーツ",
     
-    "item.doomgate.jackal_helmet": "ジャッカルのヘルメット",
-    "item.doomgate.falcon_helmet": "ファルコンのヘルメット",
     
-    "item.doomgate.anubis_helmet": "アヌビスのヘルメット",
-    "item.doomgate.horus_helmet": "ホルスのヘルメット",
 
     "item.doomgate.gdo": "GDO",
 
@@ -222,12 +150,7 @@
     "item.doomgate.bronze_iris": "青銅製アイリス",
     "item.doomgate.steel_iris": "鋼製アイリス",
     
-    "item.doomgate.small_naquadah_battery": "小型ナクアダバッテリー",
-    "item.doomgate.naquadah_power_cell": "ナクアダパワーセル",
     
-    "entity.doomgate.goauld": "ゴアウルド",
-    "entity.doomgate.human": "人間",
-    "entity.doomgate.jaffa": "ジャファ",
     
     "sounds.doomgate.dial_start" : "スターゲートのダイヤル開始",
     "sounds.doomgate.ring_spin_start" : "スターゲートリングの回転開始",
@@ -249,10 +172,6 @@
     "sounds.doomgate.dhd_enter" : "ホームダイヤル装置入力",
     "sounds.doomgate.dhd_press" : "ホームダイヤル装置押下",
     
-    "sounds.doomgate.matok_fire" : "スタッフウェポンの発射",
-    "sounds.doomgate.matok_attack" : "スタッフウェポンの攻撃",
-    "sounds.doomgate.matok_open" : "スタッフウェポン展開",
-    "sounds.doomgate.matok_close" : "スタッフウェポン収納",
     
     "sounds.doomgate.nothing" : "なし",
     
@@ -283,19 +202,12 @@
     "screen.doomgate.crystal_interface": "クリスタルインターフェース",
     "screen.doomgate.advanced_crystal_interface": "発展型クリスタルインターフェース",
     "screen.doomgate.transport_rings": "トランスポートリング",
-    "screen.doomgate.naquadah_generator": "ナクアダ発電機",
     "screen.doomgate.dhd": "ホームダイヤル装置",
     
-    "screen.doomgate.zpm_hub": "ゼロポイントモジュール・ハブ",
-    "screen.doomgate.zpm_port": "ゼロポイントモジュール・ポート",
-    "screen.doomgate.zpm_plug": "ゼロポイントモジュール・プラグ",
     
     "screen.doomgate.crystallizer": "クリスタライザー",
     "screen.doomgate.advanced_crystallizer": "発展型クリスタライザー",
-    "screen.doomgate.naquadah_liquidizer": "ナクアダ液化装置",
-    "screen.doomgate.heavy_naquadah_liquidizer": "高濃度ナクアダ液化装置",
     
-    "screen.doomgate.naquadah_battery": "ナクアダバッテリー",
     
     "screen.doomgate.transceiver": "トランシーバー",
     "screen.doomgate.transceiver.symbol.toggle_frequency": "f",
@@ -312,17 +224,6 @@
     "screen.doomgate.gdo.symbol.delete": "←",
     "screen.doomgate.gdo.toggle_frequency": "周波数編集 / IDC編集切替",
     
-    "biome.doomgate.abydos_desert": "アビドス砂漠",
-    "biome.doomgate.abydos_oasis": "アビドスのオアシス",
-    "biome.doomgate.abydos_spires": "アビドスの尖塔群",
-    "biome.doomgate.athos_forest": "アトスの森林",
-    "biome.doomgate.cavum_tenebrae_shattered_crust": "破砕地殻",
-    "biome.doomgate.chulak_forest": "チュラクの森林",
-    "biome.doomgate.chulak_plains": "チュラクの平原",
-    "biome.doomgate.destiny": "デスティニー号",
-    "biome.doomgate.lantean_deep_ocean": "ランティアの深海",
-    "biome.doomgate.milky_way_forest": "天の川の森林",
-    "biome.doomgate.milky_way_plains": "天の川の平原",
 	
 	
     "advancements.doomgate.adventure.root.title": "Stargate Journey",
@@ -333,37 +234,11 @@
     "advancements.doomgate.adventure.use_stargate.description": "スターゲートを初めてくぐる",
     "advancements.doomgate.adventure.travel_far.title": "光年とまではいかないけど",
     "advancements.doomgate.adventure.travel_far.description": "スターゲートで50000ブロック移動する",
-    "advancements.doomgate.adventure.visit_abydos.title": "これまでで最も遠くへ",
-    "advancements.doomgate.adventure.visit_abydos.description": "アビドスを訪れる",
-    "advancements.doomgate.adventure.visit_chulak.title": "で、このアポフィスって誰？",
-    "advancements.doomgate.adventure.visit_chulak.description": "チュラクを訪れる",
-    "advancements.doomgate.adventure.visit_unitas.title": "黄色が多すぎる…",
-    "advancements.doomgate.adventure.visit_unitas.description": "ユニタスを訪れる",
-    "advancements.doomgate.adventure.visit_rima.title": "砕けた平原",
-    "advancements.doomgate.adventure.visit_rima.description": "リマを訪れる",
-    "advancements.doomgate.adventure.visit_cavum_tenebrae.title": "重力",
-    "advancements.doomgate.adventure.visit_cavum_tenebrae.description": "カヴム・テネブレを訪れる",
-    "advancements.doomgate.adventure.visit_lantea.title": "ようこそペガサスへ",
-    "advancements.doomgate.adventure.visit_lantea.description": "ランティアを訪れる",
 
     "advancements.doomgate.technology.root.title": "スターゲート・テクノロジー",
     "advancements.doomgate.technology.root.description": "スターゲートを手に入れる",
     "advancements.doomgate.technology.obtain_basic_interface.title": "マクガイバーもびっくり",
     "advancements.doomgate.technology.obtain_basic_interface.description": "スターゲートと接続可能な装置を即席で組み立てる",
-    "advancements.doomgate.technology.mine_raw_naquadah.title": "地球では見たことのない…",
-    "advancements.doomgate.technology.mine_raw_naquadah.description":"ナクアダの原石を採掘する",
-    "advancements.doomgate.technology.obtain_naquadah_alloy.title": "すべての技術の基礎",
-    "advancements.doomgate.technology.obtain_naquadah_alloy.description":"ナクアダの原石と鉄を組み合わせてナクアダ合金を作る",
-    "advancements.doomgate.technology.obtain_matok.title": "ジャファ、行け！",
-    "advancements.doomgate.technology.obtain_matok.description":"マ=トックのスタッフウェポンを手に入れる",
-    "advancements.doomgate.technology.mine_pure_naquadah.title": "水晶に似た鉱物",
-    "advancements.doomgate.technology.mine_pure_naquadah.description":"高純度ナクアダを採掘する",
-    "advancements.doomgate.technology.obtain_naquadah.title": "軍事転用！",
-    "advancements.doomgate.technology.obtain_naquadah.description":"軍用ナクアダを手に入れる",
-    "advancements.doomgate.technology.obtain_naquadah_liquidizer.title": "液化の時間",
-    "advancements.doomgate.technology.obtain_naquadah_liquidizer.description":"ナクアダ液化装置を作る",
-    "advancements.doomgate.technology.obtain_heavy_naquadah_liquidizer.title": "重くなるぞ",
-    "advancements.doomgate.technology.obtain_heavy_naquadah_liquidizer.description":"高濃度ナクアダ液化装置を作る",
     "advancements.doomgate.technology.obtain_crystallizer.title": "クリスタル育成キット！",
     "advancements.doomgate.technology.obtain_crystallizer.description":"クリスタライザーを作る",
     "advancements.doomgate.technology.obtain_crystal.title": "クリスタルテクノロジー",
@@ -393,24 +268,9 @@
     "galaxy.doomgate.andromeda": "アンドロメダ銀河",
 
     "solar_system.doomgate.terra": "地球",
-    "solar_system.doomgate.abydos": "アビドス",
-    "solar_system.doomgate.chulak": "チュラク",
-    "solar_system.doomgate.unitas": "ユニタス",
-    "solar_system.doomgate.rima": "リマ",
-    "solar_system.doomgate.cavum_tenebrae": "カヴム・テネブレ",
-    "solar_system.doomgate.proxima_centauri": "プロキシマ・ケンタウリ",
     "solar_system.doomgate.nether": "ネザー",
     "solar_system.doomgate.end": "エンド",
-    "solar_system.doomgate.lantea": "ランティア",
-    "solar_system.doomgate.athos": "アトス",
     
-    "planet.doomgate.abydos": "アビドス",
-    "planet.doomgate.chulak": "チュラク",
-    "planet.doomgate.unitas": "ユニタス",
-    "planet.doomgate.rima": "リマ",
-    "planet.doomgate.cavum_tenebrae": "カヴム・テネブレ",
-    "planet.doomgate.lantea": "ランティア",
-    "planet.doomgate.athos": "アトス",
         
     "symbol_set.doomgate.universal": "ユニバーサル記号セット",
     "symbol_set.doomgate.galaxy_milky_way": "天の川銀河記号セット",
@@ -432,15 +292,6 @@
 	
     "symbols.doomgate.terra": "地球",
     "symbols.doomgate.tauri": "タウリ",
-    "symbols.doomgate.abydos": "アビドス",
-    "symbols.doomgate.chulak": "チュラク",
-    "symbols.doomgate.unitas": "ユニタス",
-    "symbols.doomgate.rima": "リマ",
-    "symbols.doomgate.cavum_tenebrae": "カヴム・テネブレ",
-    "symbols.doomgate.centauri": "ケンタウリ",
-    "symbols.doomgate.lantea": "ランティア",
-    "symbols.doomgate.athos": "アトス",
-    "symbols.doomgate.othala": "オタラ",
     "symbols.doomgate.nether": "ネザー",
     "symbols.doomgate.end": "エンド",
         
@@ -448,15 +299,8 @@
     "point_of_origin.doomgate.terra": "地球",
     "point_of_origin.doomgate.tauri": "トーリ",
     "point_of_origin.doomgate.giza": "ギザ",
-    "point_of_origin.doomgate.abydos": "アビドス",
-    "point_of_origin.doomgate.chulak": "チュラク",
-    "point_of_origin.doomgate.unitas": "ユニタス",
-    "point_of_origin.doomgate.rima": "リマ",
-    "point_of_origin.doomgate.cavum_tenebrae": "カヴム・テネブレ",
-    "point_of_origin.doomgate.centauri": "ケンタウリ",
     "point_of_origin.doomgate.kaliem": "カリーム",
     "point_of_origin.doomgate.subido": "スビド",
-    "point_of_origin.doomgate.destiny": "デスティニー",
     "point_of_origin.doomgate.universal": "ユニバーサル",
     "point_of_origin.doomgate.eye_of_ra": "ラーの眼",
     "point_of_origin.doomgate.eye_of_horus": "ホルスの眼",
@@ -565,21 +409,7 @@
     "tooltip.doomgate.cable.zpm_transfer": "ゼロポイントモジュールからのエネルギー転送に対応",
 	
     "tooltip.doomgate.energy_transfer": "最大エネルギー転送",
-    "tooltip.doomgate.naquadah_power_cell.reload": "メインハンドでナクアダの入った試薬瓶を持って、オフハンドにこれを持ちながら右クリックで充填",
-    "tooltip.doomgate.matok.open": "開く",
-    "tooltip.doomgate.matok.closed": "閉じる",
-    "tooltip.doomgate.matok.open_close": "メインハンドで持ちながらShift + 右クリックで開閉",
-    "tooltip.doomgate.matok.reload": "メインハンドでナクアダの入った試薬瓶を持って、オフハンドにこれを持ちながらShift + 右クリックで充填",
-    "tooltip.doomgate.kara_kesh.terror": "モード: テラー",
-    "tooltip.doomgate.kara_kesh.knockback": "モード: ノックバック",
-    "tooltip.doomgate.kara_kesh.terror_knockback": "メインハンドで持ちながらShift + 右クリックでモード切替",
-    "tooltip.doomgate.kara_kesh.use": "エンティティに右クリックして使用",
     "tooltip.doomgate.pda.info": "右クリック: 対象の情報を取得",
-    "tooltip.doomgate.syringe.contents": "内容物",
-    "tooltip.doomgate.syringe.empty": "空",
-    "tooltip.doomgate.syringe.blood": "血液",
-    "tooltip.doomgate.syringe.prototype_ata_gene": "試作型古代遺伝子",
-    "tooltip.doomgate.syringe.ata_gene": "古代遺伝子",
 
     "tooltip.doomgate.gdo.idc": "IDC",
     "tooltip.doomgate.gdo.frequency": "周波数",
@@ -588,9 +418,6 @@
     
     "tooltip.doomgate.iris.durability": "耐久値",
     
-    "tooltip.doomgate.naquadah_fuel_rod.fuel": "燃料",
-    "tooltip.doomgate.naquadah_generator_core.reaction_progress": "反応進行度",
-    "tooltip.doomgate.naquadah_generator_core.description": "ホームダイヤル装置にエネルギーを供給",
     "tooltip.doomgate.fusion_core.fuel": "燃料",
     "tooltip.doomgate.fusion_core.description": "ホームダイヤル装置にエネルギーを供給",
 	
@@ -598,8 +425,6 @@
     "message.doomgate.ring_remote.error.no_transport_rings_nearby": "エラー: 近くにトランスポートリングがありません",
     "message.doomgate.ring_remote.error.no_coordinates": "エラー: 座標未設定",
     
-    "message.doomgate.syringe.got_ancient_gene": "古代遺伝子を入手しました",
-    "message.doomgate.syringe.has_ancient_gene": "既に古代遺伝子を所持しています",
     "message.doomgate.pda.has_ancient_gene": "古代遺伝子を所持",
     "message.doomgate.pda.has_naquadah_in_bloodstream": "血流中にナクアダあり",
     
@@ -716,11 +541,6 @@
     "gui.doomgate.stargate_full_sound_distance": "最大音量範囲",
     "gui.doomgate.stargate_max_sound_distance": "最大音量距離",
     
-    "gui.doomgate.config_sky": "空の設定",
+    "gui.doomgate.config_sky": "空の設定"
     
-    "gui.doomgate.custom_abydos_sky": "アビドス用の空",
-    "gui.doomgate.custom_chulak_sky": "チュラク用の空",
-    "gui.doomgate.custom_cavum_tenebrae_sky": "カブム・テネブレ用の空",
-    "gui.doomgate.custom_lantea_sky": "ランティア用の空",
-    "gui.doomgate.custom_athos_sky": "アトス用の空"
 }

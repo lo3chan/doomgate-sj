@@ -1,6 +1,0 @@
-{
-    "parent": "block/cube_all",
-    "textures": {
-        "all": "doomgate:block/nether_naquadria_ore_excited_low"
-    }
-}

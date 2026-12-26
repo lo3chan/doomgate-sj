@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/cube_column_horizontal",
-  "textures": {
-    "end": "doomgate:block/weathered_naquadah_copper_pillar_top",
-    "side": "doomgate:block/weathered_naquadah_copper_pillar"
-  }
-}

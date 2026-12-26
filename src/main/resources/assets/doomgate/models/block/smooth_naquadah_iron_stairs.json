@@ -1,9 +1,0 @@
-{
-	"parent": "minecraft:block/stairs",
-	"textures":
-	{
-		"bottom": "doomgate:block/smooth_naquadah_iron_block",
-		"side": "doomgate:block/smooth_naquadah_iron_block",
-		"top": "doomgate:block/smooth_naquadah_iron_block"
-	}
-}

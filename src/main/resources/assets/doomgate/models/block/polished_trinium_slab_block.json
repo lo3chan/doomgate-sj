@@ -1,8 +1,0 @@
-{
-	"parent": "minecraft:block/cube_column",
-	"textures":
-	{
-		"end": "doomgate:block/polished_trinium_block",
-		"side": "doomgate:block/polished_trinium_slab_side"
-	}
-}

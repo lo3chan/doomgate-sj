@@ -1,9 +1,0 @@
-{
-	"parent": "minecraft:block/slab_top",
-	"textures":
-	{
-		"bottom": "doomgate:block/polished_trinium_block",
-		"side": "doomgate:block/polished_trinium_slab_side",
-		"top": "doomgate:block/polished_trinium_block"
-	}
-}

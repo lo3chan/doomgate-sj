@@ -1,8 +1,0 @@
-{
-	"parent": "minecraft:block/cube",
-	"loader": "doomgate:cable_loader",
-	
-	"texture": "doomgate:block/small_naquadah_cable",
-	"particle_texture": "doomgate:item/small_naquadah_cable",
-	"thickness": 0.25
-}

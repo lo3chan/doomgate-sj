@@ -1,8 +1,0 @@
-{
-	"parent": "minecraft:block/cube_column",
-	"textures":
-	{
-		"end": "doomgate:block/oxidized_polished_naquadah_copper_block",
-		"side": "doomgate:block/oxidized_polished_naquadah_copper_slab_side"
-	}
-}

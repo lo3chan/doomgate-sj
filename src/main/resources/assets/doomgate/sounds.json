@@ -664,38 +664,6 @@
 		]
 	},
 	
-	"matok_fire":
-	{
-		"subtitle": "sounds.doomgate.matok_fire",
-		"sounds":
-		[
-			"doomgate:matok_fire"
-		]
-	},
-	"matok_attack":
-	{
-		"subtitle": "sounds.doomgate.matok_attack",
-		"sounds":
-		[
-			"doomgate:matok_engage"
-		]
-	},
-	"matok_open":
-	{
-		"subtitle": "sounds.doomgate.matok_open",
-		"sounds":
-		[
-			"doomgate:matok_engage"
-		]
-	},
-	"matok_close":
-	{
-		"subtitle": "sounds.doomgate.matok_close",
-		"sounds":
-		[
-			"doomgate:matok_holster"
-		]
-	},
 	
 	
 	
@@ -732,32 +700,6 @@
 		]
 	},
 
-	"equip_naquadah_armor":
-	{
-		"subtitle": "sounds.doomgate.equip_naquadah_armor",
-		"sounds":
-		[
-			"minecraft:item/armor/equip_iron1",
-			"minecraft:item/armor/equip_iron2",
-			"minecraft:item/armor/equip_iron3",
-			"minecraft:item/armor/equip_iron4",
-			"minecraft:item/armor/equip_iron5",
-			"minecraft:item/armor/equip_iron6"
-		]
-	},
-	"equip_trinium_armor":
-	{
-		"subtitle": "sounds.doomgate.equip_trinium_armor",
-		"sounds":
-		[
-			"minecraft:item/armor/equip_iron1",
-			"minecraft:item/armor/equip_iron2",
-			"minecraft:item/armor/equip_iron3",
-			"minecraft:item/armor/equip_iron4",
-			"minecraft:item/armor/equip_iron5",
-			"minecraft:item/armor/equip_iron6"
-		]
-	},
 	"graver_engrave":
 	{
 		"subtitle": "sounds.doomgate.graver_engrave",
