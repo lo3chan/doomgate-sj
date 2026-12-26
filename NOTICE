@@ -1,0 +1,23 @@
+NOTICE — Doomgate (modified fork of Stargate Journey)
+Original work: Stargate Journey (c) Povstalec (a.k.a. Woldericz_Junior)
+Source: https://github.com/Povstalec/StargateJourney
+License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International (CC BY-NC-SA 4.0)
+Legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+Deed: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Upstream LICENSE.txt defect (erratum)
+Upstream Stargate Journey shipped a defective CC BY-SA deed copy as its
+LICENSE.txt: it omitted the NonCommercial term and carried BY-SA
+"even commercially" wording, contradicting its declared CC BY-NC-SA 4.0
+license (gradle.properties, Modrinth metadata). This fork's LICENSE.txt
+is the unmodified canonical CC BY-NC-SA 4.0 legal code, which governs.
+(CC deeds are summaries and have no legal value.)
+
+Changes made (CC BY-NC-SA 4.0 §3(a))
+Names-only reskin ("Doomgate" display names / en_us text), mod ID and
+Java package rename sgjourney -> doomgate, and content strip (removed
+extra planet dimensions, mobs, weapons/armor, and ores). Other code,
+mechanics, and assets remain upstream's. Distributed under
+CC BY-NC-SA 4.0 for non-commercial use, with no additional restrictions;
+not endorsed by Povstalec. See README.md and CREDITS.txt.

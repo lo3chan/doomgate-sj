@@ -17,7 +17,7 @@ Doomgate is a **names-only reskin** of [Stargate Journey](https://github.com/Pov
 
 - Registry entry names (now under `doomgate:`, e.g. `doomgate:universe_stargate`), mechanics, recipes, loot, textures, and models are otherwise unchanged; only the namespace and package/class names were renamed.
 - Only `en_us.json` display values were reskinned; other locales (`fr_fr`, `de` etc. that exist) keep their original values (their keys were renamed to the `doomgate` namespace).
-- `CREDITS.txt` is preserved untouched. `LICENSE.txt` is the canonical CC BY-NC-SA 4.0 legal code plus a fork erratum (see below).
+- `CREDITS.txt` is preserved untouched. `LICENSE.txt` is the canonical CC BY-NC-SA 4.0 legal code; the fork erratum is in `NOTICE` (see below).
 - No texture rethemes. All gameplay, code, and assets are original Stargate Journey.
 
 ## Installation
@@ -36,7 +36,9 @@ The jar is produced in `build/libs/`. Run a dev server with `./gradlew runServer
 
 ## License and credit
 
-Original Stargate Journey © Povstalec (a.k.a. Woldericz_Junior), licensed under **CC BY-NC-SA 4.0** (Attribution-NonCommercial-ShareAlike 4.0 International; commercial use is not permitted). Upstream shipped a defective BY-SA deed copy as `LICENSE.txt` that omitted the NonCommercial term; this fork's `LICENSE.txt` carries a short fork erratum followed by the canonical CC BY-NC-SA 4.0 legal code, which governs the work. (CC deeds are summaries and have no legal value; the legal code is the license.) This reskin fork is distributed under the same license, with credit to the original author. Full original credits are in `CREDITS.txt`.
+SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
+Original Stargate Journey © Povstalec (a.k.a. Woldericz_Junior), licensed under **CC BY-NC-SA 4.0** (Attribution-NonCommercial-ShareAlike 4.0 International; commercial use is not permitted). Upstream shipped a defective BY-SA deed copy as `LICENSE.txt` that omitted the NonCommercial term; this fork's `LICENSE.txt` is the unmodified canonical CC BY-NC-SA 4.0 legal code, which governs the work, and the erratum is recorded in `NOTICE`. (CC deeds are summaries and have no legal value; the legal code is the license.) This reskin fork is distributed under the same license, with credit to the original author. Full original credits are in `CREDITS.txt`.
 
 - Original repository: https://github.com/Povstalec/StargateJourney
 - Reskin by lo3chan.

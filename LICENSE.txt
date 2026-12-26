@@ -1,7 +1,3 @@
-Doomgate fork note: upstream Stargate Journey shipped a defective BY-SA deed copy as LICENSE.txt (omitted the NonCommercial term).
-This fork ships the canonical CC BY-NC-SA 4.0 legal code that governs the work (see upstream gradle.properties mod_license and Modrinth listing).
-Original Stargate Journey (c) Povstalec, CC BY-NC-SA 4.0.
-
 Attribution-NonCommercial-ShareAlike 4.0 International
 
 =======================================================================
