@@ -6,16 +6,16 @@ SPDX-License-Identifier: CC-BY-NC-SA-4.0 — see [License and credit](#license-a
 
 ## What's in
 
-- **Buildable Doomgates** — the classic Stargate Journey multiblock: a 24-block ring in a vertical 7×7 plane (**14 ring blocks + 9 chevron/Rune Locksocket blocks + 1 base block**), assembled by right-clicking the base with an empty hand. The other cells (aperture and corners) must stay air.
+- **Buildable Doomgates** — the Doom Prime Stargate Journey multiblock: a 24-block ring in a vertical 7×7 plane (**14 ring blocks + 9 chevron/Rune Locksocket blocks + 1 base block**), assembled by right-clicking the base with an empty hand. The other cells (aperture and corners) must stay air.
 - **Doom Dialer** (Stargate Journey DHD) — right-click its top to open the 39-symbol dialing screen; select 6 symbols plus the Point of Origin (`0`) to encode a 7-chevron address, then press the centre dial button. With the default `randomize_addresses=false`, the known 7-chevron galactic addresses are:
 
   | Target dimension | Symbols (then PoO `0`) |
   |---|---|
   | Overworld | `27, 25, 4, 35, 10, 28, 0` |
   | Nether | `27, 23, 4, 34, 12, 28, 0` |
-  | End (common Milky Way address) | `13, 24, 2, 19, 3, 30, 0` |
+  | End (common Latverian address) | `13, 24, 2, 19, 3, 30, 0` |
 
-  (The End also has the Pegasus address `14, 30, 6, 13, 17, 23, 0`; 8-chevron extragalactic and 9-chevron direct gate addresses also work.) If `randomize_addresses` is enabled, these fixed sequences no longer apply.
+  (The End also has the Battleworld address `14, 30, 6, 13, 17, 23, 0`; 8-chevron extragalactic and 9-chevron direct gate addresses also work.) If `randomize_addresses` is enabled, these fixed sequences no longer apply.
 - **Kawoosh** — the lethal unstable-vortex surge phase when a gate opens. The Auto Dialer item stores an address with a kawoosh on/off toggle.
 - **Irises** — optional per-gate defense; all 11 iris variants ship with remapped metals (bronze→Create zinc, steel→Galosphere palladium, naquadah→Aether zanite, naquadah_copper→Create brass, naquadah_iron→Create andesite alloy, trinium→BetterEnd thallasium; copper/iron/gold/diamond/netherite unchanged). The naquadah/trinium iris *item names* are kept (their crafting ingredients are the substitutes above).
 - **Transporters** — transport rings and controllers (`matter_projector`, Go'auld/Ancient rings, ring panel/remote) ship and are remapped per the rebalance (brass/andesite alloy/zanite).
@@ -46,7 +46,7 @@ SPDX-License-Identifier: CC-BY-NC-SA-4.0 — see [License and credit](#license-a
 
 ## Crafting costs
 
-Rebalanced first gate pair (2 classic gates + 1 `classic_dhd`), per `SJ-BALANCE.md` §3.2 as shipped in the stripped recipes. The classic ring block recipe yields 2 (`iron_ingot`/`create:brass_ingot`/`create:polished_rose_quartz`), so each gate uses 7 ring crafts, 9 chevron crafts, and 1 base craft.
+Rebalanced first gate pair (2 Doom Prime gates + 1 `classic_dhd`), per `SJ-BALANCE.md` §3.2 as shipped in the stripped recipes. The Doom Prime ring block recipe yields 2 (`iron_ingot`/`create:brass_ingot`/`create:polished_rose_quartz`), so each gate uses 7 ring crafts, 9 chevron crafts, and 1 base craft.
 
 | Component | Direct items | Diamonds | Water |
 |---|---|---|---|
